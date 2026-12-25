@@ -2,7 +2,7 @@
 
 A personal, offline Android app that answers one question: **what is my next workout?**
 
-> **Status: planning.** There is no app code yet. See [PLAN.md](PLAN.md).
+> **Status: early development.** The app only shows a hello world screen so far. See [PLAN.md](PLAN.md).
 
 ## Planned features
 
@@ -12,6 +12,33 @@ A personal, offline Android app that answers one question: **what is my next wor
 - **Import and export** of plans as JSON or YAML, with a documented format
 
 Detailed logging is deliberately left out. That happens on pen and paper.
+
+## Building
+
+You need:
+
+- JDK 21, with `JAVA_HOME` pointing to it
+- Android SDK with platform 37.1 and build tools 36.0.0, with `ANDROID_HOME` pointing to it
+
+Gradle itself is downloaded by the wrapper. Library and plugin versions are in
+[`gradle/libs.versions.toml`](gradle/libs.versions.toml).
+
+```bash
+./gradlew build                # build, lint, formatting check and tests
+./gradlew ktlintFormat         # fix formatting
+./gradlew :app:installDebug    # install on a phone connected with USB debugging
+```
+
+The code is split into `app` (Android and UI) and `core` (plan logic in plain Kotlin,
+without Android dependencies).
+
+## Installing on a phone
+
+Requires Android 10 or newer. Open the latest run under
+[Actions](https://github.com/jafalter/liftplan/actions), download `liftplan-debug-apk`,
+unzip it and open the APK on the phone.
+
+Each CI build is signed with a new debug key, so uninstall the previous version first.
 
 ## Licences
 
