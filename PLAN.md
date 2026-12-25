@@ -1,35 +1,44 @@
-# LiftPlan: plan (draft)
+# LiftPlan: plan
 
-Personal, offline Android app that shows the next workout. Logging stays on pen and paper. No app code exists yet; items marked **(assumed)** are open for your decision.
+Personal, offline Android app that shows the next workout. Logging stays on pen and paper. No app code exists yet.
 
-## Media licence
-- MoveKit's metadata for 711 exercises is CC BY 4.0: bundle it and show the credit in the app.
-- MoveKit's animations are not open. The free ones are watermarked 480p previews for development and evaluation only.
-- Clean clips need a paid pack. Barbell squat, bench, deadlift and overhead press start at the Gym Pack (€239); Romanian deadlift needs Complete (€289).
-- **(assumed)** Debug builds stream previews. Release builds play clips from a pack you buy and import on the phone.
-- No clips, posters or MoveKit coaching text go in this public repo. Tips are our own text.
+## Exercises and media
+- MoveKit is dropped: its animations need a paid licence.
+- First choice: wger videos (93 exercises, all main lifts), CC BY-SA 4.0. Trimmed to one short loop, muted and compressed; the originals total 1.7 GB.
+- Fallback: Everkinetic start/end drawings (about 250 exercises), CC BY-SA 4.0, looped as two frames.
+- Everything is bundled in the app. `MEDIA_LICENSES.md` and an in-app credits screen list author, source and changes per file.
+- Library: search, filter by muscle or equipment. Detail view: looping media and bullet tips you can add, edit, reorder and reset. The starter tips are our own text.
 
-## Behaviour
-- Library: search and filter by muscle or equipment; detail view has the looping animation and editable bullet tips.
-- Plan structure: plan > weeks (A, B, C, repeating) > workouts (Lift I, II, III) > exercises. **(assumed)** "Lift I" is one training session.
-- Each exercise has sets, reps and intensity. **(assumed)** Intensity is % of 1RM; you enter your 1RM per lift and the app shows kg, rounded to 2.5.
-- Home: next workout, with Finished, Skipped and two deload buttons. Finished and Skipped both move to the next workout, with undo.
-- **(assumed)** Comeback deload: this workout only, same sets and reps, weight x 0.8.
-- **(assumed)** Deload week: the rest of the current week, half the sets, weight x 0.6; the rotation then continues.
-- Plans are edited in the app as well as by import. **(assumed)** Rotation follows order, not calendar days.
+## Plans
+- Plan > weeks (A, B, C, repeating) > sessions (Lift I, II, III) > exercises with sets, reps and % of 1RM.
+- You enter a 1RM per exercise; the app shows kg, rounded to 2.5 (adjustable). No 1RM means it shows only the %. Bodyweight exercises can omit the %.
+- Sessions follow order, not calendar days. Plans are edited in the app or by file.
+
+## Home screen
+- Shows the next session with sets, reps and kg. Tapping an exercise opens its detail view.
+- Finished and Skipped both move to the next session. The last action can be undone.
+- Comeback deload: this session only, same sets and reps, weight x 0.8.
+- Deload week: the rest of the current week, half the sets (rounded up), weight x 0.6; then the rotation continues.
+- Deloads can be switched off again before finishing. They never stack, and the percentages are adjustable.
 
 ## Import and export
-- One versioned schema for JSON and YAML, documented in `docs/plan-format.md` with examples, using MoveKit slugs as exercise ids.
-- Export includes custom tips; 1RMs are optional. Import validates first, reports the exact field at fault, and never overwrites a plan silently.
+- One versioned schema for JSON and YAML, documented with examples in `docs/plan-format.md`.
+- Files hold the plan and custom tips; 1RMs are an optional extra on export.
+- Import checks the whole file first, names the exact field at fault, and asks before replacing a plan.
 
 ## Technical
-- **(assumed)** Kotlin, Jetpack Compose, Room, Media3 and kotlinx.serialization; Android 10+; installed as an APK from GitHub Releases.
-- Plan logic (rotation, deload, kg) is a pure Kotlin module with unit tests. The app never needs an account.
-- This PC has no JDK on PATH and no Android SDK in the default location, so setup comes first.
+- Kotlin, Jetpack Compose, Room, Media3, kotlinx.serialization. Android 10+. No account, no network permission.
+- Rotation, deload and kg logic live in a pure Kotlin module with unit tests.
+- Code is MIT; media stays CC BY-SA 4.0. APKs are published on GitHub Releases.
 
 ## Milestones
-1. Toolchain, project skeleton, CI that builds and tests.
-2. Plan schema, JSON/YAML parser, rotation and deload logic, format README. Check: export then import gives an identical plan.
-3. Library and detail view with tips and animation. Check: works in flight mode with imported clips.
-4. Home screen with all four actions and undo. Check: a full A-B-C cycle, including after an app restart.
-5. Plan editor, import/export screens, signed release APK. Check: installed and used on your phone.
+1. Install JDK, Android SDK and ffmpeg; project skeleton; CI that builds and tests.
+2. Schema, parser, rotation and deload logic, format README. Check: export then import gives an identical plan.
+3. Media script, library and detail view. Check: main lifts play in flight mode, and every file has a credit.
+4. Home screen. Check: a full A-B-C cycle with both deloads and undo, including after an app restart.
+5. Plan editor and import/export screens. Check: a plan built on the phone survives export and import.
+6. Signed release APK. Check: installed and used on your phone.
+
+## Risks
+- I have not watched the wger videos yet. Milestone 3 starts by reviewing the main lifts; poor ones use the drawing.
+- Bundled video could make the app large. Target: under 150 MB, with drawings replacing less-used videos if needed.

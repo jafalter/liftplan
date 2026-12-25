@@ -14,7 +14,5 @@ local.properties
 *.keystore
 keystore.properties
 
-# Licensed MoveKit media: never commit
-/media/
-movekit/
-*.mp4
+# Original videos before processing
+/media-raw/
