@@ -1,0 +1,1667 @@
+{
+  "formatVersion": 1,
+  "name": "Sustain",
+  "weeks": [
+    {
+      "name": "Week 1 - Block A (X)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "single-arm-high-pulley-row",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II",
+          "exercises": [
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-reverse-lunge",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-deadlift",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "alternating-dumbbell-bench-press",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 60
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 60
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 60
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 2 - Block A (Y)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "romanian-deadlift",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "lat-pulldown",
+              "optional": true,
+              "note": "Race to 100",
+              "sets": [
+                {
+                  "totalReps": 100,
+                  "percent": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II",
+          "exercises": [
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-goblet-squat",
+              "optional": true,
+              "note": "Race to 100",
+              "sets": [
+                {
+                  "totalReps": 100,
+                  "percent": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "push-up-progression",
+              "optional": true,
+              "note": "Race to 100",
+              "sets": [
+                {
+                  "totalReps": 100
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 3 - Block A (X)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "single-arm-high-pulley-row",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II",
+          "exercises": [
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-reverse-lunge",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 65
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-deadlift",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "alternating-dumbbell-bench-press",
+              "optional": true,
+              "note": "15/10/5 ladder",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 15,
+                  "percent": 60
+                },
+                {
+                  "count": 1,
+                  "reps": 10,
+                  "percent": 60
+                },
+                {
+                  "count": 1,
+                  "reps": 5,
+                  "percent": 60
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 4 - Block A (Y) Deload",
+      "deload": true,
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "romanian-deadlift",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II",
+          "exercises": [
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III (or challenge)",
+          "exercises": [
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 3,
+                  "percent": 82
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 5 - Block B (X)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-deadlift",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II - Power Day",
+          "exercises": [
+            {
+              "exercise": "box-jump",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-hang-clean-and-press",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-dead-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 8,
+                  "percent": 60
+                }
+              ]
+            },
+            {
+              "exercise": "plyo-inverted-row",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "plyo-push-up",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "split-squat-jump",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 6 - Block B (Y)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "romanian-deadlift",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II - Power Day",
+          "exercises": [
+            {
+              "exercise": "box-jump",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 8
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-hang-clean-and-press",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-dead-row",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 6,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "plyo-kettlebell-gorilla-row",
+              "note": "Power ladder",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "kettlebell-speed-press",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "kettlebell-swing",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 7 - Block B (X)",
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-deadlift",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II - Power Day",
+          "exercises": [
+            {
+              "exercise": "box-jump",
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-hang-clean-and-press",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 4,
+                  "reps": 5
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-dead-row",
+              "sets": [
+                {
+                  "count": 5,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-renegade-row",
+              "note": "Power ladder",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-jump-squat",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 2
+                },
+                {
+                  "count": 2,
+                  "reps": 4
+                },
+                {
+                  "count": 2,
+                  "reps": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III",
+          "exercises": [
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 7,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 3,
+                  "reps": 10,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Week 8 - Block B (Y) Deload",
+      "deload": true,
+      "sessions": [
+        {
+          "name": "Lift I",
+          "exercises": [
+            {
+              "exercise": "barbell-reverse-lunge",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "lying-triceps-extension",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-high-pull",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "romanian-deadlift",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-bench-press",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-chin-up",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "rir": "1-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift II - Power Day",
+          "exercises": [
+            {
+              "exercise": "box-jump",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5
+                }
+              ]
+            },
+            {
+              "exercise": "dumbbell-hang-clean-and-press",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-dead-row",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 60
+                }
+              ]
+            },
+            {
+              "exercise": "single-arm-squat-row",
+              "note": "Power ladder",
+              "perSide": true,
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 2
+                },
+                {
+                  "count": 1,
+                  "reps": 4
+                },
+                {
+                  "count": 1,
+                  "reps": 6
+                }
+              ]
+            },
+            {
+              "exercise": "pulsing-triceps-plyo-push-up",
+              "note": "Power ladder",
+              "sets": [
+                {
+                  "count": 1,
+                  "reps": 2
+                },
+                {
+                  "count": 1,
+                  "reps": 4
+                },
+                {
+                  "count": 1,
+                  "reps": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lift III (or challenge)",
+          "exercises": [
+            {
+              "exercise": "barbell-hip-thrust",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "weighted-dip",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "rir": "1-2"
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-curl",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 5,
+                  "percent": 75
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-squat",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-overhead-press",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            },
+            {
+              "exercise": "barbell-row",
+              "sets": [
+                {
+                  "count": 2,
+                  "reps": 8,
+                  "percent": 70
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tips": {
+    "barbell-bench-press": [
+      "Dumbbells work too"
+    ],
+    "barbell-deadlift": [
+      "Stop 1-2 reps short of failure"
+    ],
+    "barbell-squat": [
+      "Stop 1-2 reps short of failure"
+    ],
+    "barbell-reverse-lunge": [
+      "Alternate legs; reps are per leg",
+      "Dumbbells are fine in a busy gym"
+    ],
+    "weighted-chin-up": [
+      "Add weight so the target reps leave 1-2 in reserve"
+    ],
+    "weighted-dip": [
+      "Add weight so the target reps leave 1-2 in reserve"
+    ],
+    "single-arm-high-pulley-row": [
+      "Ladder: 15 reps, rest 60 s, 10 reps, rest 30 s, 5 reps",
+      "Alternate arms each rep"
+    ],
+    "dumbbell-reverse-lunge": [
+      "Ladder: 15 reps, rest 60 s, 10 reps, rest 30 s, 5 reps",
+      "Alternate legs each rep"
+    ],
+    "alternating-dumbbell-bench-press": [
+      "Ladder: 15 reps, rest 60 s, 10 reps, rest 30 s, 5 reps",
+      "Reps per arm; the other arm holds at the top"
+    ],
+    "lat-pulldown": [
+      "Race to 100: total 100 reps in as few sets as possible, rest 10-15 breaths",
+      "Drop 2 pins when a set falls under 5 reps"
+    ],
+    "dumbbell-goblet-squat": [
+      "Race to 100: total 100 reps in as few sets as possible, rest 10-15 breaths"
+    ],
+    "push-up-progression": [
+      "Race to 100: decline, flat, flat kneeling, incline, incline kneeling",
+      "Switch to the next easier version at failure"
+    ],
+    "box-jump": [
+      "Step down; full reset between jumps",
+      "Stop the set when height or speed drops"
+    ],
+    "dumbbell-hang-clean-and-press": [
+      "Reps per arm; every rep fast"
+    ],
+    "barbell-dead-row": [
+      "Every rep explosive from the floor"
+    ],
+    "plyo-inverted-row": [
+      "Power ladder: 2, 4, 6 reps; rest twice as long as each tier took"
+    ],
+    "plyo-kettlebell-gorilla-row": [
+      "Reps per arm"
+    ],
+    "dumbbell-renegade-row": [
+      "Reps per side"
+    ],
+    "single-arm-squat-row": [
+      "Reps per side"
+    ]
+  }
+}
