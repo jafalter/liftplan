@@ -32,6 +32,13 @@ Gradle itself is downloaded by the wrapper. Library and plugin versions are in
 The code is split into `app` (Android and UI) and `core` (plan logic in plain Kotlin,
 without Android dependencies).
 
+## Exercise media
+
+The finished media is part of the repository, so you only need this to change it. The lists in
+[`tools/media`](tools/media) say which video or drawing belongs to each exercise. With Python and
+ffmpeg installed, `python tools/media/build_media.py` downloads the originals and writes the
+media, the catalogue and the credits. `find_loop.py` suggests where to cut a new video.
+
 ## Installing on a phone
 
 Requires Android 10 or newer. Open the latest run under
@@ -44,9 +51,9 @@ Each CI build is signed with a new debug key, so uninstall the previous version 
 
 The code is released under the [MIT License](LICENSE).
 
-Exercise media will come from the projects below and keeps its own licence,
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credits per file
-will be listed when the media is added.
+The exercise videos and drawings keep their own licence,
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Every file is credited in
+[MEDIA_LICENSES.md](MEDIA_LICENSES.md).
 
 - Videos: [wger](https://wger.de) contributors
 - Drawings: [Everkinetic](https://github.com/everkinetic/data)

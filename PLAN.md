@@ -4,8 +4,8 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 
 ## Exercises and media
 - MoveKit is dropped: its animations need a paid licence.
-- First choice: wger videos (93 exercises, all main lifts), CC BY-SA 4.0. Trimmed to one short loop, muted and compressed; the originals total 1.7 GB.
-- Fallback: Everkinetic start/end drawings (about 250 exercises), CC BY-SA 4.0, looped as two frames.
+- First choice: wger videos (79 exercises, all main lifts), CC BY-SA 4.0. Trimmed to one short loop, muted and compressed.
+- Fallback: Everkinetic start/end drawings (239 exercises), CC BY-SA 4.0, looped as two frames.
 - Everything is bundled in the app. `MEDIA_LICENSES.md` and an in-app credits screen list author, source and changes per file.
 - Exercises without media show tips only; you can add your own image or video on the phone.
 - Library: search, filter by muscle or equipment. Detail view: looping media and bullet tips you can add, edit, reorder and reset. The starter tips are our own text.
@@ -40,7 +40,3 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 4. Home screen. Check: a full A-B-C cycle with both deloads and undo, including after an app restart.
 5. Plan editor and import/export screens. Check: a plan built on the phone survives export and import.
 6. Signed release APK. Check: installed and used on your phone.
-
-## Risks
-- I have not watched the wger videos yet. Milestone 3 starts by reviewing the main lifts; poor ones use the drawing.
-- Bundled video could make the app large. Target: under 150 MB, with drawings replacing less-used videos if needed.

@@ -1,0 +1,80 @@
+id|name|muscles|equipment|aliases|wger video|start|duration
+barbell-bench-press|Barbell bench press|chest,triceps,shoulders|barbell||23|11.10|4.50
+dumbbell-bench-press|Dumbbell bench press|chest,triceps,shoulders|dumbbell||84|10.90|3.70
+dumbbell-incline-bench-press|Dumbbell incline bench press|chest,shoulders,triceps|dumbbell||200|7.50|2.90
+machine-flat-press|Machine flat press|chest,triceps|machine||87|19.80|2.40
+machine-incline-press|Machine incline press|chest,shoulders|machine||162|1.70|1.80
+cable-incline-press|Cable incline press|chest,triceps|cable||160|7.70|2.10
+dumbbell-fly|Dumbbell fly|chest|dumbbell||85|41.10|3.60
+cable-incline-fly|Cable incline fly|chest|cable||86|19.60|3.00
+cable-seated-fly|Cable seated fly|chest|cable||88|5.80|1.80
+dip|Dip|chest,triceps|bodyweight|weighted-dip|64|4.60|2.20
+barbell-squat|Barbell squat|quads,glutes|barbell||145|7.30|3.90
+smith-machine-squat|Smith machine squat|quads,glutes|smith-machine||148|5.40|2.70
+smith-machine-front-squat|Smith machine front squat|quads,glutes|smith-machine||218|5.50|1.50
+smith-machine-split-squat|Smith machine split squat|quads,glutes|smith-machine||150|7.60|2.70
+dumbbell-bulgarian-split-squat|Dumbbell Bulgarian split squat|quads,glutes|dumbbell|bulgarian-split-squat|155|7.40|6.20
+barbell-split-squat|Barbell split squat|quads,glutes|barbell|barbell-lunge|205|8.40|2.00
+barbell-hip-thrust|Barbell hip thrust|glutes,hamstrings|barbell|hip-thrust|246|3.00|3.80
+barbell-deadlift|Barbell deadlift|back,glutes,hamstrings|barbell||169|11.20|6.00
+barbell-sumo-deadlift|Barbell sumo deadlift|glutes,quads,back|barbell|sumo-deadlift|110|4.90|5.90
+romanian-deadlift|Romanian deadlift|hamstrings,glutes|dumbbell,barbell|barbell-romanian-deadlift,dumbbell-romanian-deadlift|181|5.60|4.60
+reverse-nordic-curl|Reverse Nordic curl|quads|bodyweight||156|8.70|5.00
+leg-press|Leg press|quads,glutes|machine||220|14.70|5.70
+leg-press-wide|Leg press (wide stance)|quads,glutes|machine||219|8.10|5.40
+machine-hack-press|Hack machine leg press|quads|machine||216|26.90|2.20
+leg-curl-lying|Lying leg curl|hamstrings|machine||211|3.30|1.80
+leg-curl-seated|Seated leg curl|hamstrings|machine||213|19.20|3.10
+leg-curl-standing|Standing leg curl|hamstrings|machine||214|0.70|2.30
+machine-hip-abduction|Machine hip abduction|abductors,glutes|machine||158|15.10|3.10
+machine-hip-adduction|Machine hip adduction|adductors|machine||247|4.60|3.00
+calf-raise-seated|Seated calf raise|calves|machine||190|8.10|2.70
+calf-raise-standing|Standing calf raise|calves|bodyweight||191|2.50|2.60
+barbell-overhead-press|Barbell overhead press|shoulders,triceps|barbell||118|4.90|1.50
+barbell-seated-shoulder-press|Barbell seated shoulder press|shoulders,triceps|barbell||120|3.90|1.50
+dumbbell-shoulder-press|Dumbbell shoulder press|shoulders,triceps|dumbbell||111|8.10|1.90
+machine-shoulder-press|Machine shoulder press|shoulders,triceps|machine||115|13.90|3.90
+dumbbell-lateral-raise|Dumbbell lateral raise|shoulders|dumbbell||184|3.00|1.80
+cable-lateral-raise|Cable lateral raise (one arm)|shoulders|cable||183|0.40|3.00
+machine-lateral-raise|Machine lateral raise|shoulders|machine||123|3.80|1.80
+dumbbell-front-raise|Dumbbell front raise|shoulders|dumbbell||80|3.80|2.00
+cable-front-raise|Cable front raise|shoulders|cable||122|0.80|6.00
+dumbbell-bent-over-lateral-raise|Dumbbell bent-over lateral raise|shoulders,back|dumbbell||178|3.50|1.70
+machine-reverse-fly|Machine reverse fly|shoulders,back|machine||124|5.20|2.10
+face-pull|Face pull|shoulders,traps|cable||251|3.00|1.50
+ez-bar-upright-row|EZ bar upright row|shoulders,traps|ez-bar||127|7.30|2.40
+dumbbell-shrug|Dumbbell shrug|traps|dumbbell||129|2.10|5.80
+smith-machine-shrug|Smith machine shrug|traps|smith-machine||241|7.90|2.00
+barbell-row|Barbell bent-over row|back,biceps|barbell|barbell-bent-over-row|93|5.40|1.50
+barbell-pendlay-row|Barbell Pendlay row|back,biceps|barbell|barbell-dead-row|163|11.40|1.70
+barbell-meadows-row|Barbell Meadows row|back,biceps|barbell||91|9.80|1.80
+dumbbell-single-arm-row|Dumbbell single-arm row|back,biceps|dumbbell||96|19.10|2.70
+dumbbell-bent-over-row|Dumbbell bent-over row|back,biceps|dumbbell||98|13.00|1.90
+machine-iso-row|Machine iso row|back,biceps|machine||100|4.60|1.90
+machine-seated-row|Machine seated row|back,biceps|machine||125|8.50|2.20
+cable-seated-row|Cable seated row|back,biceps|cable||105|0.00|7.00
+cable-seated-narrow-row|Cable seated row (narrow grip)|back,biceps|cable||179|0.10|2.50
+cable-v-grip-row|Cable row on bench (V grip)|back,biceps|cable||166|10.20|2.50
+lat-pulldown|Lat pulldown|back,biceps|cable||104|11.40|6.60
+machine-lat-pulldown|Machine lat pulldown|back,biceps|machine||101|14.00|2.50
+cable-incline-bench-pulldown|Cable pulldown on incline bench|back|cable||165|10.60|3.30
+cable-straight-arm-pulldown|Cable straight-arm pulldown|back|cable||107|2.90|4.20
+pull-up|Pull-up|back,biceps|bodyweight|weighted-pull-up|244|13.80|4.70
+barbell-curl|Barbell curl|biceps|barbell||131|7.60|1.80
+dumbbell-curl|Dumbbell curl|biceps|dumbbell||224|4.10|2.30
+dumbbell-alternating-curl|Dumbbell alternating curl|biceps|dumbbell||172|4.60|3.20
+dumbbell-hammer-curl|Dumbbell hammer curl|biceps,forearms|dumbbell||227|7.20|2.00
+cable-curl|Cable curl|biceps|cable||133|0.00|4.40
+cable-hammer-curl|Cable hammer curl|biceps,forearms|cable||134|3.20|2.00
+single-arm-preacher-curl|Single-arm preacher curl|biceps|machine||173|2.50|2.60
+ez-bar-skullcrusher|EZ bar skullcrusher|triceps|ez-bar|lying-triceps-extension,skullcrusher|61|11.40|2.80
+dumbbell-skullcrusher|Dumbbell skullcrusher|triceps|dumbbell||141|5.60|2.70
+dumbbell-overhead-triceps-extension|Dumbbell overhead triceps extension|triceps|dumbbell||140|1.50|1.60
+dumbbell-triceps-kickback|Dumbbell triceps kickback|triceps|dumbbell||97|11.10|2.00
+cable-triceps-kickback|Cable triceps kickback|triceps|cable||143|2.00|3.30
+cable-overhead-triceps-extension|Cable overhead triceps extension|triceps|cable||139|6.40|3.80
+cable-standing-triceps-extension|Cable triceps extension behind the head|triceps|cable||231|3.00|1.50
+cable-single-arm-overhead-extension|Cable single-arm overhead extension|triceps|cable||234|1.20|2.00
+cable-triceps-pushdown|Cable triceps pushdown (bar)|triceps|cable||135|1.40|2.60
+cable-rope-pushdown|Cable triceps pushdown (rope)|triceps|cable||136|4.80|1.80
+cable-single-arm-pushdown|Cable single-arm pushdown|triceps|cable||138|9.70|1.90

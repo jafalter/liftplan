@@ -1,0 +1,240 @@
+id|name|muscles|equipment|aliases|everkinetic image
+static-neck-flexion-extension|Static neck flexion and extension|traps|bodyweight||dist/png/0001-{}.png
+static-neck-side-flexion|Static neck side flexion|traps|bodyweight||dist/png/0002-{}.png
+seated-military-press|Seated military press|shoulders|barbell||dist/png/0004-{}.png
+arnold-press|Arnold press|shoulders|dumbbell||src/images-web/arnold-press-{}.png
+front-barbell-raises|Front barbell raises|shoulders|barbell||src/images-web/front-barbell-raises-{}.png
+cable-shoulder-shrugs|Cable shoulder shrugs|traps|cable||dist/png/0009-{}.png
+smith-machine-upright-row|Smith machine upright row|shoulders|smith-machine||dist/png/0013-{}.png
+upright-barbell-rows|Upright barbell rows|shoulders|barbell||dist/png/0014-{}.png
+upright-cable-row|Upright cable row|shoulders|cable||dist/png/0015-{}.png
+dumbbell-upright-rows|Dumbbell upright row|shoulders|dumbbell||dist/png/0016-{}.png
+bent-over-lateral-cable-raises|Bent-over lateral cable raises|shoulders|cable||dist/png/0017-{}.png
+ball-wall-circles|Ball wall circles|shoulders|other||dist/png/0019-{}.png
+back-flys-exercise-band|Back flyes with exercise band|shoulders|band||dist/png/0020-{}.png
+flat-bench-leg-raises|Flat bench leg raises|core|bodyweight||dist/png/0021-{}.png
+smith-machine-rear-deltoid-row|Smith machine rear deltoid row|shoulders|smith-machine||dist/png/0022-{}.png
+lying-rear-lateral-raise|Lying rear lateral raise|shoulders|dumbbell||dist/png/0023-{}.png
+rear-deltoid-row-dumbbell|Dumbbell rear deltoid row|shoulders|dumbbell||dist/png/0024-{}.png
+reverse-grips-bent-over-barbell-rows|Reverse grip bent over barbell row|back|barbell||dist/png/0026-{}.png
+stationary-abdominal-draw-in|Stationary abdominal draw in|core|bodyweight||dist/png/0027-{}.png
+rear-deltoid-row-barbell|Barbell rear deltoid row|shoulders|barbell||dist/png/0028-{}.png
+t-bar-rows|T-bar rows|back|machine||dist/png/0029-{}.png
+barbell-shrugs|Barbell shrugs|traps|barbell||dist/png/0030-{}.png
+incline-shoulder-press-dumbbell|Dumbbell incline shoulder press|shoulders|dumbbell||dist/png/0031-{}.png
+bent-over-rear-deltoid-raise-with-head-on-bench|Bent over rear deltoid raise with head on bench|shoulders|dumbbell||dist/png/0032-{}.png
+internal-cable-rotation|Internal cable rotation|shoulders|cable||dist/png/0034-{}.png
+seated-rear-lateral-cable-raise|Seated rear lateral cable raise|shoulders|cable||dist/png/0035-{}.png
+lying-one-arm-rear-lateral-raise|Lying one arm rear lateral raise|shoulders|dumbbell||dist/png/0037-{}.png
+one-arm-dumbbell-shoulder-press|One arm dumbbell shoulder press|shoulders|dumbbell||dist/png/0038-{}.png
+one-arm-upright-row|Dumbbell upright row (one arm)|shoulders|dumbbell||dist/png/0039-{}.png
+dumbbell-raise|Dumbbell raise|shoulders|dumbbell||src/images-web/dumbbell-raise-{}.png
+barbell-incline-bench-press|Barbell incline bench press|chest|barbell||dist/png/0043-{}.png
+incline-bench-press-with-bands|Band bench press (incline)|chest|band||dist/png/0044-{}.png
+bent-arm-pullover|Bent arm pullover|chest|barbell||dist/png/0045-{}.png
+dumbbell-bent-arm-pullover|Dumbbell bent arm pullover|chest|dumbbell||dist/png/0046-{}.png
+butterfly-machine|Butterfly machine|chest|machine||src/images-web/butterfly-machine-{}.png
+cable-crossover|Cable crossover|chest|cable||dist/png/0048-{}.png
+close-grip-barbell-bench-press|Barbell bench press (close grip)|chest|barbell||dist/png/0049-{}.png
+crossover-bands|Crossover with bands|chest|band||dist/png/0050-{}.png
+decline-barbell-bench-press|Barbell bench press (decline)|chest|barbell||dist/png/0051-{}.png
+decline-dumbbell-bench-press|Dumbbell bench press (decline)|chest|dumbbell||dist/png/0052-{}.png
+decline-dumbbell-flys|Decline dumbbell flyes|chest|dumbbell||dist/png/0053-{}.png
+flat-bench-cable-flys|Flat bench cable flyes|chest|cable||dist/png/0057-{}.png
+barbell-front-raise-pullover|Barbell front raise and pullover|chest|barbell||dist/png/0058-{}.png
+hammer-grip-incline-bench-press|Dumbbell bench press (incline, hammer grip)|chest|dumbbell||dist/png/0059-{}.png
+incline-cable-flys|Incline cable flyes|chest|cable||dist/png/0060-{}.png
+incline-dumbbell-flys|Incline dumbbell flyes|chest|dumbbell||dist/png/0062-{}.png
+incline-flys-twist|Incline flyes with a twist|chest|dumbbell||dist/png/0063-{}.png
+wide-grip-decline-barbell-pullover|Wide grip decline barbell pullover|chest|barbell||dist/png/0064-{}.png
+machine-bench-press|Machine bench press|chest|machine||dist/png/0066-{}.png
+barbell-neck-press|Barbell neck press|chest|barbell||dist/png/0067-{}.png
+one-arm-bench-press|Dumbbell bench press (one arm)|chest|dumbbell||dist/png/0068-{}.png
+bosu-ball-push-up|Bosu ball push up|chest|other||dist/png/0069-{}.png
+one-arm-barbell-floor-press|One arm barbell floor press|chest|barbell||dist/png/0070-{}.png
+one-arm-flat-bench-flys|One arm flat bench flyes|chest|dumbbell||dist/png/0071-{}.png
+one-armed-biased-push-up|One armed biased push up|chest|other||dist/png/0072-{}.png
+push-ups-close-and-wide-hand-versions|Close and wide hand push up|chest|bodyweight||src/images-web/push-ups-close-and-wide-hand-versions-{}.png
+push-up-feet-elevated|Push up (feet elevated)|chest,shoulders|bodyweight||dist/png/0075-{}.png
+push-ups-with-feet-on-exercise-ball|Exercise ball push up|chest|other||dist/png/0076-{}.png
+push-up|Push-up|chest|bodyweight||dist/png/0077-{}.png
+smith-machine-bench-press|Smith machine bench press|chest|smith-machine||dist/png/0078-{}.png
+straight-arm-dumbbell-pullover|Straight arm dumbbell pullover|chest|dumbbell||dist/png/0079-{}.png
+incline-dumbbell-press|Incline dumbbell press|chest|dumbbell||dist/png/0080-{}.png
+smith-machine-incline-bench-press|Smith machine bench press (incline)|chest|smith-machine||dist/png/0081-{}.png
+wide-grip-bench-press|Barbell bench press (wide grip)|chest|barbell||dist/png/0082-{}.png
+wide-grip-decline-bench-press|Barbell bench press (decline, wide grip)|chest|barbell||dist/png/0083-{}.png
+incline-chest-press|Incline chest press|chest|machine||src/images-web/incline-chest-press-{}.png
+decline-chest-press|Decline chest press|chest|machine||dist/png/0085-{}.png
+inverted-row|Inverted row|back,biceps|bodyweight||dist/png/0086-{}.png
+gironda-sternum-chins|Gironda sternum chins|back|bodyweight||src/images-web/gironda-sternum-chins-{}.png
+chin-up|Chin-up|back,biceps|bodyweight|weighted-chin-up|src/images-web/chin-ups-{}.png
+narrow-parallel-grip-chin-ups|Narrow parallel grip chin-ups|back,biceps|bodyweight||dist/png/0090-{}.png
+wide-grip-chin-up|Wide grip chin up|back,biceps|bodyweight||dist/png/0091-{}.png
+upright-band-rows|Upright band rows|shoulders,traps|band||dist/png/0094-{}.png
+underhand-pull-down|Underhand pulldown|back|cable||dist/png/0095-{}.png
+v-bar-pull-down|V bar pulldown|back|cable||dist/png/0096-{}.png
+pullover-stability-ball-weight|Pullover on stability ball with weight|back,chest|other,dumbbell||dist/png/0098-{}.png
+smith-machine-dead-lifts|Smith machine deadlift|lower-back|smith-machine||dist/png/0100-{}.png
+barbell-good-mornings|Barbell good mornings|lower-back|barbell||dist/png/0101-{}.png
+smith-machine-good-mornings|Smith machine good mornings|lower-back|smith-machine||dist/png/0102-{}.png
+hyperextensions|Hyperextensions|lower-back|bodyweight||dist/png/0103-{}.png
+back-extension-stability-ball|Back extension on stability ball|lower-back|other||dist/png/0104-{}.png
+supermans|Supermans|lower-back|bodyweight||dist/png/0105-{}.png
+dumbbell-deadlift|Dumbbell deadlift|lower-back|dumbbell||dist/png/0107-{}.png
+bridging|Bridging|glutes|bodyweight||dist/png/0109-{}.png
+body-leg-lifts|Body leg lifts|glutes|bodyweight||dist/png/0111-{}.png
+one-legged-cable-kickback|One legged cable kickback|glutes|cable||dist/png/0112-{}.png
+side-plank|Side plank|core|bodyweight||dist/png/0113-{}.png
+barbell-lunges|Barbell lunges|quads,glutes|barbell||dist/png/0114-{}.png
+dumbbell-lunge|Dumbbell lunge|quads,glutes|dumbbell||dist/png/0115-{}.png
+flutter-kicks|Flutter kicks|core,glutes|bodyweight||dist/png/0116-{}.png
+dumbbell-walking-lunge|Dumbbell walking lunge|quads,glutes|dumbbell||dist/png/0121-{}.png
+machine-hack-squat|Machine hack squat|quads|machine||dist/png/0123-{}.png
+hack-squat-with-barbell|Barbell hack squat|quads|barbell||dist/png/0125-{}.png
+smith-machine-hack-squat|Smith machine hack squat|quads|smith-machine||dist/png/0126-{}.png
+barbell-reverse-lunge|Barbell reverse lunge|quads,glutes|barbell||dist/png/0128-{}.png
+dumbbell-reverse-lunge|Dumbbell reverse lunge|quads,glutes|dumbbell||dist/png/0129-{}.png
+squats-using-dumbbells|Dumbbell squats|quads|dumbbell||dist/png/0130-{}.png
+side-squats-with-barbell|Barbell side squats|quads|barbell||dist/png/0131-{}.png
+single-leg-squat-with-barbell|Single leg squat with barbell|quads|barbell||dist/png/0132-{}.png
+squat-to-bench-with-barbell|Barbell squats (to bench)|quads|barbell||dist/png/0133-{}.png
+step-ups-with-barbell|Barbell step ups|quads|barbell||dist/png/0134-{}.png
+hip-adduction|Hip adduction|adductors|cable||dist/png/0135-{}.png
+squat-to-bench-with-dumbbells|Dumbbell squats (to bench)|quads|dumbbell||dist/png/0136-{}.png
+step-ups-with-dumbbells|Dumbbell step ups|quads|dumbbell||dist/png/0137-{}.png
+barbell-front-squat|Barbell front squat|quads|barbell||dist/png/0138-{}.png
+front-squat-to-bench-with-barbells|Front squat to bench with barbells|quads|barbell||dist/png/0139-{}.png
+iron-cross-with-dumbbells|Dumbbell iron cross|quads|dumbbell||dist/png/0140-{}.png
+jefferson-squats-with-barbell|Barbell Jefferson squats|quads,hamstrings|barbell||dist/png/0141-{}.png
+leg-extensions|Leg extensions|quads|machine||dist/png/0142-{}.png
+narrow-stance-leg-press|Narrow stance leg press|quads|machine||dist/png/0143-{}.png
+lying-squat|Lying squat|quads|machine||dist/png/0144-{}.png
+narrow-stance-hack-squats|Narrow stance hack squats|quads|machine||dist/png/0145-{}.png
+narrow-stance-squat-with-barbell|Narrow stance squat with barbell|quads|barbell||dist/png/0146-{}.png
+one-leg-squat-with-barbell|One leg squat with barbell|quads|barbell||dist/png/0147-{}.png
+one-arm-snatch-with-barbell|One arm snatch with barbell|quads|barbell||dist/png/0148-{}.png
+one-arm-side-deadlift-with-barbell|Barbell deadlift (one arm side)|quads|barbell||dist/png/0150-{}.png
+overhead-squat-with-barbell|Overhead squat with barbell|quads|barbell||dist/png/0151-{}.png
+dumbbell-plie-squat|Dumbbell plié squat|quads|dumbbell||dist/png/0152-{}.png
+speed-squats-with-barbell|Barbell speed squats|quads|barbell||dist/png/0154-{}.png
+squats-with-exercise-bands|Band squats|quads|band||dist/png/0155-{}.png
+weighted-sissy-squat-with-weight-plate|Weighted sissy squat with weight plate|quads|other||dist/png/0158-{}.png
+wide-stance-squat-with-barbell|Wide stance squat with barbell|quads|barbell||dist/png/0160-{}.png
+zercher-squat|Zercher squat|quads|barbell||dist/png/0161-{}.png
+bench-dips|Bench dips|triceps|bodyweight||dist/png/0162-{}.png
+incline-pushdown-with-cable|Incline pushdown with cable|triceps|cable||dist/png/0163-{}.png
+incline-triceps-extension-with-cable|Cable triceps extension (incline)|triceps|cable||dist/png/0164-{}.png
+lying-triceps-extension-with-cable|Lying triceps extension with cable|triceps|cable||dist/png/0165-{}.png
+one-arm-tricep-extension-with-cable|One arm triceps extension with cable|triceps|cable||dist/png/0166-{}.png
+decline-close-grip-bench-to-skull-crusher|Decline close grip bench to skull crusher|triceps|barbell||dist/png/0168-{}.png
+decline-triceps-extension-with-dumbbell|Dumbbell triceps extension (decline)|triceps|dumbbell||dist/png/0169-{}.png
+decline-ez-bar-triceps-extension-with-barbell|EZ bar triceps extension (decline)|triceps|ez-bar||dist/png/0170-{}.png
+tricep-dips|Machine triceps dips|triceps|machine||dist/png/0171-{}.png
+one-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (one arm)|triceps|dumbbell||dist/png/0173-{}.png
+incline-triceps-extension-with-barbell|Barbell triceps extension (incline)|triceps|barbell||dist/png/0174-{}.png
+jm-press|JM press|triceps|barbell||dist/png/0175-{}.png
+kneeling-triceps-extension-with-cable|Kneeling triceps concentration extension with cable|triceps|cable||dist/png/0176-{}.png
+kneeling-triceps-extension-with-cable-2|Cable triceps extension (kneeling)|triceps|cable||dist/png/0177-{}.png
+low-triceps-extension-with-cable|Cable triceps extension (low)|triceps|cable||dist/png/0178-{}.png
+lying-close-grip-triceps-extension-behind-the-head-with-barbell|Barbell triceps extension (lying, close grip, behind the head)|triceps|barbell||dist/png/0179-{}.png
+lying-close-grip-triceps-press-to-chin-with-barbell|Lying close grip triceps press to chin with barbell|triceps|barbell||dist/png/0180-{}.png
+lying-triceps-extension-with-dumbbells|Dumbbell triceps extension (lying)|triceps|dumbbell||dist/png/0181-{}.png
+lying-triceps-extension-across-face-with-dumbbell|Dumbbell triceps extension (lying, across face)|triceps|dumbbell||dist/png/0182-{}.png
+lying-triceps-press-with-barbell|Lying triceps press with barbell|triceps|barbell||dist/png/0183-{}.png
+old-school-reverse-extensions|Old school reverse extensions|triceps|barbell||dist/png/0185-{}.png
+single-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (single arm, pronated)|triceps|dumbbell||dist/png/0186-{}.png
+single-arm-supinated-triceps-extension-with-dumbbell|Dumbbell triceps extension (single arm, supinated)|triceps|dumbbell||dist/png/0187-{}.png
+close-triceps-pushup|Close triceps pushup|triceps|bodyweight||dist/png/0188-{}.png
+reverse-grip-triceps-pushdown|Reverse grip triceps pushdown|triceps|cable||dist/png/0189-{}.png
+reverse-triceps-bench-press-with-barbell|Barbell bench press (reverse triceps)|triceps|barbell||dist/png/0190-{}.png
+seated-one-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (seated, one arm)|triceps|dumbbell||dist/png/0191-{}.png
+seated-overhead-triceps-extension-with-barbell|Barbell triceps extension (seated, overhead)|triceps|barbell||dist/png/0193-{}.png
+seated-triceps-press-with-dumbbell|Seated triceps press with dumbbell|triceps|dumbbell||dist/png/0194-{}.png
+smith-machine-close-grip-bench-press|Smith machine bench press (close grip)|triceps|smith-machine||dist/png/0195-{}.png
+bent-over-one-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (bent-over, one arm)|triceps|dumbbell||dist/png/0196-{}.png
+bent-over-two-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (bent-over, two arm)|triceps|dumbbell||dist/png/0197-{}.png
+standing-triceps-extension-2|Dumbbell triceps extension (standing)|triceps|dumbbell||dist/png/0198-{}.png
+one-arm-low-pulley-triceps-extension-with-cable|Cable triceps extension (one arm, low-pulley)|triceps|cable||dist/png/0199-{}.png
+standing-one-arm-triceps-extension-with-dumbbell|Dumbbell triceps extension (standing, one arm)|triceps|dumbbell||src/images-web/standing-one-arm-triceps-extension-with-dumbbell-{}.png
+standing-overhead-triceps-extension-with-barbell|Barbell triceps extension (standing, overhead)|triceps|barbell||dist/png/0201-{}.png
+standing-triceps-extension-with-towel|Towel triceps extension (standing)|triceps|other||dist/png/0202-{}.png
+tate-press-with-dumbbell|Tate press with dumbbell|triceps|dumbbell||dist/png/0203-{}.png
+triceps-pushdown-with-v-bar-and-cable|Cable triceps pushdown (V-bar)|triceps|cable||dist/png/0207-{}.png
+weighted-ball-side-bend|Weighted ball side bend|core|other||dist/png/0208-{}.png
+incline-triceps-extensions-with-dumbbell|Dumbbell triceps extension (incline)|triceps|dumbbell||dist/png/0209-{}.png
+triceps-extensions-using-machine|Machine triceps extension|triceps|machine||dist/png/0210-{}.png
+alternating-hammer-curl-with-dumbbell|Alternating hammer curl with dumbbell|biceps|dumbbell||dist/png/0213-{}.png
+alternating-incline-curl-with-dumbbell|Alternating incline curl with dumbbell|biceps|dumbbell||dist/png/0214-{}.png
+lying-incline-curl-with-barbell|Lying incline curl with barbell|biceps|barbell||dist/png/0215-{}.png
+preacher-curl-with-cable|Cable preacher curl|biceps|cable||dist/png/0217-{}.png
+close-grip-ez-bar-curl-with-barbell|Close grip EZ bar curl|biceps|ez-bar||dist/png/0218-{}.png
+close-grip-standing-biceps-curls-with-barbell|Close grip standing biceps curls with barbell|biceps|barbell||dist/png/0219-{}.png
+concentration-curls-with-dumbbell|Concentration curls with dumbbell|biceps|dumbbell||dist/png/0220-{}.png
+cross-body-hammer-curl-with-dumbbell|Cross body hammer curl with dumbbell|biceps|dumbbell||dist/png/0221-{}.png
+drag-curl-with-barbell|Drag curl with barbell|biceps|barbell||dist/png/0222-{}.png
+prone-incline-biceps-curl-with-dumbbell|Prone incline biceps curl with dumbbell|biceps|dumbbell||dist/png/0225-{}.png
+ez-bar-curl-with-barbell|EZ bar curl|biceps|ez-bar||dist/png/0226-{}.png
+flexor-incline-curls-with-dumbbell|Flexor incline curls with dumbbell|biceps|dumbbell||dist/png/0228-{}.png
+high-cable-curls|High cable curls|biceps|cable||dist/png/0229-{}.png
+lying-bicep-cable-curl|Lying biceps cable curl|biceps|cable||dist/png/0232-{}.png
+lying-close-grip-biceps-curls-with-cable|Lying close grip biceps curls with cable|biceps|cable||dist/png/0233-{}.png
+lying-high-bench-biceps-curl-with-barbell|Lying high bench biceps curl with barbell|biceps|barbell||dist/png/0234-{}.png
+lying-supine-biceps-curl-with-dumbbell|Lying supine biceps curl with dumbbell|biceps|dumbbell||dist/png/0235-{}.png
+preacher-curl-with-machine|Machine preacher curl|biceps|machine||dist/png/0236-{}.png
+one-arm-preacher-curl-with-dumbbell|Dumbbell preacher curl (one arm)|biceps|dumbbell||dist/png/0237-{}.png
+overhead-curl-with-cable|Overhead curl with cable|biceps|cable||dist/png/0238-{}.png
+barbell-preacher-curl|Barbell preacher curl|biceps|barbell||dist/png/0239-{}.png
+preacher-hammer-curl-with-dumbbell|Dumbbell preacher curl (hammer)|biceps|dumbbell||dist/png/0240-{}.png
+reverse-plate-curls-with-weight|Reverse plate curls with weight|biceps|other||dist/png/0241-{}.png
+seated-close-grip-concentration-curls-with-barbell|Seated close grip concentration curls with barbell|biceps|barbell||dist/png/0242-{}.png
+seated-biceps-curl-with-dumbbell|Seated biceps curl with dumbbell|biceps|dumbbell||dist/png/0243-{}.png
+seated-inner-biceps-curl-with-dumbbell|Seated inner biceps curl with dumbbell|biceps|dumbbell||dist/png/0244-{}.png
+spider-curl-with-barbell|Spider curl with barbell|biceps|barbell||dist/png/0245-{}.png
+standing-inner-biceps-curl-with-dumbbell|Standing inner biceps curl with dumbbell|biceps|dumbbell||dist/png/0246-{}.png
+standing-one-arm-biceps-curl-with-cable|Standing one arm biceps curl with cable|biceps|cable||dist/png/0247-{}.png
+standing-one-arm-curl-over-incline-bench-with-dumbbell|Standing one arm curl over incline bench with dumbbell|biceps|dumbbell||dist/png/0248-{}.png
+two-arm-preacher-curl-with-dumbbell|Dumbbell preacher curl (two arm)|biceps|dumbbell||dist/png/0249-{}.png
+wide-grip-standing-biceps-curl-with-barbell|Wide grip standing biceps curl with barbell|biceps|barbell||dist/png/0250-{}.png
+zottman-curl-with-dumbbells|Zottman curl with dumbbells|biceps|dumbbell||dist/png/0251-{}.png
+zottman-preacher-curl-with-dumbbells|Dumbbell preacher curl (Zottman)|biceps|dumbbell||dist/png/0252-{}.png
+biceps-curl-with-machine|Machine biceps curl|biceps|machine||dist/png/0253-{}.png
+one-arm-biceps-curl-with-olympic-bar-or-barbell|One arm biceps curl with Olympic bar or barbell|biceps|barbell||dist/png/0254-{}.png
+biceps-curl-seated-on-stability-ball-with-dumbbell|Dumbbell biceps curl on stability ball (seated)|biceps|dumbbell||dist/png/0255-{}.png
+biceps-curl-squat-with-dumbbell|Squat with dumbbell curl|biceps|dumbbell||dist/png/0256-{}.png
+biceps-curl-reverse-with-dumbbells|Dumbbell biceps curl (reverse)|biceps|dumbbell||dist/png/0257-{}.png
+one-arm-bicep-concentration-on-stability-ball-with-dumbbell|One arm biceps concentration on stability ball with dumbbell|biceps|dumbbell||dist/png/0258-{}.png
+biceps-curl-with-deadlift-with-barbell|Barbell deadlift with biceps curl|biceps|barbell||dist/png/0259-{}.png
+biceps-curl-with-overhead-extension-using-dumbbells-on-stability-ball|Dumbbell biceps curl on stability ball (overhead extension)|triceps,biceps|dumbbell||dist/png/0260-{}.png
+quick-alternating-biceps-curls-with-band|Quick alternating biceps curls with band|biceps|band||dist/png/0261-{}.png
+biceps-curl-lunge-with-bowling-motion|Medicine ball biceps curl (lunge, bowling motion)|biceps|other||dist/png/0262-{}.png
+biceps-curl-on-stability-ball-with-leg-raised|Dumbbell biceps curl on stability ball (leg raised)|biceps|dumbbell,other||dist/png/0263-{}.png
+lateral-lunge-with-biceps-curl-with-dumbbell|Lateral lunge with biceps curl with dumbbell|quads,biceps|dumbbell||dist/png/0264-{}.png
+forward-lunge-with-biceps-curl-using-dumbbell|Forward lunge with biceps curl using dumbbell|biceps|dumbbell||dist/png/0265-{}.png
+step-up-single-leg-balance-with-biceps-curl-using-dumbbells|Dumbbell step up (biceps curl, single leg balance)|biceps|dumbbell||dist/png/0266-{}.png
+medicine-ball-biceps-curl-on-stability-ball|Medicine ball biceps curl on stability ball|biceps|other||dist/png/0267-{}.png
+stork-stance-biceps-curl-with-dumbbells|Stork stance biceps curl with dumbbells|biceps|dumbbell||dist/png/0268-{}.png
+biceps-curl-v-sit-on-dome-with-dumbbells|V-sit dumbbell curl on dome|biceps|dumbbell,other||dist/png/0269-{}.png
+seated-calf-raise-with-barbell|Seated calf raise with barbell|calves|barbell||dist/png/0272-{}.png
+calves-press-on-leg-machine|Calves press on leg machine|calves|machine||dist/png/0273-{}.png
+calf-raises-with-band|Calf raises with band|calves|band||dist/png/0274-{}.png
+donkey-calf-raises|Donkey calf raises|calves|bodyweight||dist/png/0275-{}.png
+seated-one-leg-calf-raise-with-dumbbell|Seated one leg calf raise with dumbbell|calves|dumbbell||dist/png/0276-{}.png
+rocking-standing-calf-raise-with-barbell|Rocking standing calf raise with barbell|calves|barbell||dist/png/0278-{}.png
+smith-machine-reverse-calf-raises|Smith machine reverse calf raises|calves|smith-machine||dist/png/0280-{}.png
+standing-barbell-calf-raise|Standing barbell calf raise|calves|barbell||dist/png/0281-{}.png
+standing-calf-raises-using-machine|Standing calf raises using machine|calves|machine||dist/png/0282-{}.png
+air-bike|Air bike|core|bodyweight||dist/png/0284-{}.png
+ab-rollout-with-barbell|Ab rollout with barbell|core|barbell||dist/png/0285-{}.png
+ab-rollout-on-knees-with-barbell|Ab rollout on knees with barbell|core|barbell||dist/png/0286-{}.png
+bent-knee-hip-raise|Bent knee hip raise|core|bodyweight||dist/png/0287-{}.png
+seated-ab-crunch-with-cable|Seated ab crunch with cable|core|cable||dist/png/0288-{}.png
+cross-body-crunch|Cross body crunch|core|bodyweight||dist/png/0289-{}.png
+crunches-with-legs-on-stability-ball|Crunches with legs on stability ball|core|other||dist/png/0290-{}.png
+crunch|Crunch|core|bodyweight||dist/png/0291-{}.png
+decline-crunch|Decline crunch|core|bodyweight||dist/png/0292-{}.png
+decline-oblique-crunch|Decline oblique crunch|core|bodyweight||dist/png/0293-{}.png
+side-bend-with-dumbbell|Side bend with dumbbell|core|dumbbell||dist/png/0294-{}.png
+stability-ball-abdominal-crunch|Stability ball abdominal crunch|core|bodyweight||dist/png/0295-{}.png
+exercise-ball-pull-in|Exercise ball pull in|core|bodyweight||dist/png/0296-{}.png
+cuban-dumbbell-press|Cuban dumbbell press|shoulders|dumbbell||src/images-web/cuban-dumbbell-press-{}.png
