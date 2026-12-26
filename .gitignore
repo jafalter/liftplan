@@ -16,3 +16,6 @@ keystore.properties
 
 # Original videos before processing
 /media-raw/
+
+# Kotlin
+.kotlin/
