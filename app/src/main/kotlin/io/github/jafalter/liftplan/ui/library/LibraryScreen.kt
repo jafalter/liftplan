@@ -41,7 +41,12 @@ import io.github.jafalter.liftplan.core.library.Muscle
 import io.github.jafalter.liftplan.ui.ScreenTitleBar
 
 @Composable
-fun LibraryScreen(catalogue: ExerciseCatalogue, onOpenExercise: (Exercise) -> Unit, onOpenCredits: () -> Unit) {
+fun LibraryScreen(
+    catalogue: ExerciseCatalogue,
+    onBack: () -> Unit,
+    onOpenExercise: (Exercise) -> Unit,
+    onOpenCredits: () -> Unit
+) {
     var query by rememberSaveable { mutableStateOf("") }
     var muscle by rememberSaveable { mutableStateOf<Muscle?>(null) }
     var equipment by rememberSaveable { mutableStateOf<Equipment?>(null) }
@@ -49,7 +54,7 @@ fun LibraryScreen(catalogue: ExerciseCatalogue, onOpenExercise: (Exercise) -> Un
 
     Scaffold(
         topBar = {
-            ScreenTitleBar(stringResource(R.string.library_title)) {
+            ScreenTitleBar(stringResource(R.string.library_title), onBack) {
                 IconButton(onClick = onOpenCredits) {
                     Icon(painterResource(R.drawable.ic_info), stringResource(R.string.credits_title))
                 }
