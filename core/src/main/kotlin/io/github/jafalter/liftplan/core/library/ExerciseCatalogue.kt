@@ -111,3 +111,7 @@ private val ACCENTS = Regex("\\p{Mn}+")
 /** Makes "Pull-up" and "pull up", or "plié" and "plie", the same. */
 private fun simplify(text: String) =
     Normalizer.normalize(text, Normalizer.Form.NFD).replace(ACCENTS, "").lowercase().replace('-', ' ')
+
+/** Reads the starter tips: a list of short texts per exercise id. */
+fun parseTips(json: String): Map<String, List<String>> = Json.parseToJsonElement(json).jsonObject
+    .mapValues { (_, tips) -> tips.jsonArray.map { it.jsonPrimitive.content } }
