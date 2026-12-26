@@ -1,0 +1,97 @@
+{
+  "barbell-bench-press": [
+    "Pull your shoulder blades back and down before you unrack",
+    "Lower the bar to your mid-chest, forearms upright",
+    "Keep both feet planted and push through the floor"
+  ],
+  "dumbbell-bench-press": [
+    "Pull your shoulder blades back and down",
+    "Lower until your elbows are just below the bench",
+    "Keep your wrists stacked over your elbows"
+  ],
+  "push-up": [
+    "Keep a straight line from head to heels",
+    "Let your elbows point back at an angle, not straight out",
+    "Touch the floor with your chest, not your hips"
+  ],
+  "dip": [
+    "Start with straight arms and shoulders pushed down",
+    "Lower until your upper arms are about level with the floor",
+    "Lean forward a little for more chest"
+  ],
+  "barbell-squat": [
+    "Take a deep breath and brace before you go down",
+    "Let your knees follow the direction of your toes",
+    "Keep the bar over the middle of your feet"
+  ],
+  "barbell-reverse-lunge": [
+    "Step back far enough that your front heel stays down",
+    "Lower straight down instead of drifting forward",
+    "Push up through your front foot"
+  ],
+  "dumbbell-reverse-lunge": [
+    "Step back far enough that your front heel stays down",
+    "Let the dumbbells hang still at your sides",
+    "Push up through your front foot"
+  ],
+  "barbell-hip-thrust": [
+    "Rest your shoulder blades on the edge of the bench",
+    "Keep your chin tucked and ribs down",
+    "Finish with your hips straight, without arching your back"
+  ],
+  "barbell-deadlift": [
+    "Start with the bar over the middle of your feet",
+    "Take the slack out of the bar before you pull",
+    "Keep the bar close to your legs all the way"
+  ],
+  "romanian-deadlift": [
+    "Push your hips back with a slight bend in your knees",
+    "Keep the weight close to your legs",
+    "Stop when your hamstrings are tight or your back starts to round"
+  ],
+  "barbell-overhead-press": [
+    "Squeeze your glutes and keep your ribs down",
+    "Move your head back slightly to let the bar pass",
+    "Finish with the bar over the middle of your feet"
+  ],
+  "dumbbell-lateral-raise": [
+    "Lead with your elbows, slightly bent",
+    "Stop at about shoulder height",
+    "Lower slowly instead of dropping the weight"
+  ],
+  "barbell-row": [
+    "Hinge at the hips and keep your back flat",
+    "Pull the bar towards your lower ribs",
+    "Keep your torso still instead of swinging"
+  ],
+  "barbell-pendlay-row": [
+    "Start every rep from a dead stop on the floor",
+    "Keep your back flat and about level with the floor",
+    "Pull fast and lower under control"
+  ],
+  "lat-pulldown": [
+    "Pull your shoulders down before you bend your arms",
+    "Bring the bar to your upper chest",
+    "Avoid leaning far back to move the weight"
+  ],
+  "pull-up": [
+    "Start each rep from a full hang",
+    "Pull your elbows down towards your ribs",
+    "Lower under control"
+  ],
+  "chin-up": [
+    "Use an underhand grip at about shoulder width",
+    "Start each rep from a full hang",
+    "Pull until your chin is over the bar without kicking"
+  ],
+  "barbell-curl": [
+    "Keep your elbows at your sides",
+    "Avoid swinging with your back",
+    "Straighten your arms fully at the bottom"
+  ],
+  "ez-bar-skullcrusher": [
+    "Keep your upper arms still and only bend your elbows",
+    "Lower the bar towards your forehead or just behind it",
+    "Keep your elbows from flaring out"
+  ]
+}

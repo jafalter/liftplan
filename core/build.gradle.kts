@@ -38,6 +38,6 @@ tasks.test {
     useJUnitPlatform()
     // The tests also check the exercise catalogue that is bundled with the app.
     systemProperty("liftplan.root", rootDir.path)
-    inputs.dir(rootDir.resolve("app/src/main/assets/exercises")).withPathSensitivity(PathSensitivity.RELATIVE)
+    inputs.dir(rootDir.resolve("app/src/main/assets")).withPathSensitivity(PathSensitivity.RELATIVE)
     inputs.file(rootDir.resolve("MEDIA_LICENSES.md")).withPathSensitivity(PathSensitivity.RELATIVE)
 }

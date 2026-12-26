@@ -1,5 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">LiftPlan</string>
-    <string name="hello">Hello, LiftPlan!</string>
+    <string name="back">Back</string>
+
+    <string name="library_title">Exercises</string>
+    <string name="library_search">Search exercises</string>
+    <string name="library_clear_search">Clear search</string>
+    <string name="library_any_muscle">Any muscle</string>
+    <string name="library_any_equipment">Any equipment</string>
+    <string name="library_empty">No exercise matches your search.</string>
+    <plurals name="library_count">
+        <item quantity="one">%d exercise</item>
+        <item quantity="other">%d exercises</item>
+    </plurals>
+
+    <string name="exercise_demonstration">Demonstration of %s</string>
+    <string name="exercise_play">Play</string>
+    <string name="exercise_pause">Pause</string>
+    <string name="exercise_media_error">The demonstration cannot be shown.</string>
+    <string name="exercise_muscles">Muscles</string>
+    <string name="exercise_equipment">Equipment</string>
+    <string name="exercise_tips">Tips</string>
+    <string name="exercise_no_tips">No tips yet.</string>
+    <string name="exercise_credit">Media: %1$s, CC BY-SA 4.0</string>
+
+    <string name="credits_title">Credits</string>
+    <string name="credits_intro">All videos and drawings are licensed under CC BY-SA 4.0. Tap an entry to see the original.</string>
+    <string name="credits_license">Read the licence</string>
+    <string name="credits_videos">Videos from wger</string>
+    <string name="credits_drawings">Drawings from Everkinetic</string>
+    <string name="credits_changes">Changes: %s.</string>
+
+    <string name="muscle_chest">Chest</string>
+    <string name="muscle_back">Back</string>
+    <string name="muscle_lower_back">Lower back</string>
+    <string name="muscle_traps">Traps</string>
+    <string name="muscle_shoulders">Shoulders</string>
+    <string name="muscle_biceps">Biceps</string>
+    <string name="muscle_triceps">Triceps</string>
+    <string name="muscle_forearms">Forearms</string>
+    <string name="muscle_core">Core</string>
+    <string name="muscle_glutes">Glutes</string>
+    <string name="muscle_quads">Quads</string>
+    <string name="muscle_hamstrings">Hamstrings</string>
+    <string name="muscle_adductors">Adductors</string>
+    <string name="muscle_abductors">Abductors</string>
+    <string name="muscle_calves">Calves</string>
+
+    <string name="equipment_barbell">Barbell</string>
+    <string name="equipment_ez_bar">EZ bar</string>
+    <string name="equipment_dumbbell">Dumbbell</string>
+    <string name="equipment_cable">Cable</string>
+    <string name="equipment_machine">Machine</string>
+    <string name="equipment_smith_machine">Smith machine</string>
+    <string name="equipment_bodyweight">Bodyweight</string>
+    <string name="equipment_band">Band</string>
+    <string name="equipment_other">Other</string>
 </resources>

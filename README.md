@@ -2,7 +2,7 @@
 
 A personal, offline Android app that answers one question: **what is my next workout?**
 
-> **Status: early development.** The app only shows a hello world screen so far. See [PLAN.md](PLAN.md).
+> **Status: early development.** The exercise library works; workout plans are not in the app yet. See [PLAN.md](PLAN.md).
 
 ## Planned features
 

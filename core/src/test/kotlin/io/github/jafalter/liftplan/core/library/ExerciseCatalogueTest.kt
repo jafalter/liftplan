@@ -101,6 +101,16 @@ class ExerciseCatalogueTest {
     }
 
     @Test
+    fun `starter tips belong to an exercise`() {
+        val tips = parseTips(File(folder.parentFile, "tips.json").readText())
+        assertTrue(tips.isNotEmpty())
+        for ((id, texts) in tips) {
+            assertEquals(id, catalogue.find(id)?.id)
+            assertTrue(texts.size in 2..5 && texts.none { it.isBlank() }, id)
+        }
+    }
+
+    @Test
     fun `finds exercises by id and alias`() {
         assertEquals("dip", catalogue.find("dip")?.id)
         assertEquals("dip", catalogue.find("weighted-dip")?.id)
