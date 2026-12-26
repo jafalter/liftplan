@@ -12,7 +12,7 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 
 ## Plans
 - Plan > weeks (A, B, C, repeating) > sessions (Lift I, II, III) > exercises with sets, reps and % of 1RM.
-- Also supported: total-rep targets, optional exercises, notes, reps per side, reps in reserve and planned deload weeks. Details are in issue #2.
+- Also supported: total-rep targets, optional exercises, notes, reps per side, reps in reserve and planned deload weeks. Format version 2 adds timed and distance work, fixed kg, bands, rest times, groups, intervals, ladders, choose-one blocks, routines and week templates. Details are in `docs/plan-format.md`.
 - You enter a 1RM per exercise; the app shows kg, rounded to 2.5 (adjustable). No 1RM means it shows only the %. Bodyweight exercises can omit the %.
 - Sessions follow order, not calendar days. Plans are edited in the app or by file.
 

@@ -80,10 +80,20 @@ internal fun writeYaml(document: Any?): String {
     return Dump(settings, PlanRepresenter(settings)).dumpToString(document)
 }
 
-/** Keeps each set on one line, like `- {count: 4, reps: 5}`. */
+/** Keeps short parts on one line, like `- {count: 4, reps: 5}` and `steps: [15, 10, 5]`. */
 private class PlanRepresenter(settings: DumpSettings) : StandardRepresenter(settings) {
     override fun representMapping(tag: Tag, mapping: Map<*, *>, flowStyle: FlowStyle): Node {
-        val isSet = Keys.COUNT in mapping || Keys.TOTAL_REPS in mapping
-        return super.representMapping(tag, mapping, if (isSet) FlowStyle.FLOW else flowStyle)
+        val isShort = SHORT_PARTS.any { it in mapping }
+        return super.representMapping(tag, mapping, if (isShort) FlowStyle.FLOW else flowStyle)
+    }
+
+    override fun representSequence(tag: Tag, sequence: Iterable<*>, flowStyle: FlowStyle): Node {
+        val isShort = sequence.all { it is Number }
+        return super.representSequence(tag, sequence, if (isShort) FlowStyle.FLOW else flowStyle)
+    }
+
+    private companion object {
+        /** Fields that only sets, intervals and the settings of a group have. */
+        val SHORT_PARTS = listOf(Keys.COUNT, Keys.TOTAL_REPS, Keys.ROUNDS)
     }
 }

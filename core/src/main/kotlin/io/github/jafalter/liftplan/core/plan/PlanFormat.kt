@@ -2,8 +2,8 @@ package io.github.jafalter.liftplan.core.plan
 
 enum class PlanFormat { JSON, YAML }
 
-/** The only `formatVersion` this app reads and writes. */
-const val PLAN_FORMAT_VERSION = 1
+/** The `formatVersion` this app writes. It reads this one and all earlier ones. */
+const val PLAN_FORMAT_VERSION = 2
 
 /** @property path where the problem is, for example `weeks[0].sessions[1].name`. Empty for the file as a whole. */
 data class PlanIssue(val path: String, val message: String) {
