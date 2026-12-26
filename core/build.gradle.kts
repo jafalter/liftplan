@@ -20,7 +20,15 @@ ktlint {
     version = libs.versions.ktlint
 }
 
+// The tests read the published examples and the code samples in the docs, so those stay correct.
+sourceSets.test {
+    resources.srcDirs(rootDir.resolve("examples"), rootDir.resolve("docs"))
+}
+
 dependencies {
+    implementation(libs.kotlinx.serialization.json)
+    implementation(libs.snakeyaml.engine)
+
     testImplementation(platform(libs.junit.bom))
     testImplementation(libs.junit.jupiter)
     testRuntimeOnly(libs.junit.platform.launcher)

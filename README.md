@@ -9,7 +9,7 @@ A personal, offline Android app that answers one question: **what is my next wor
 - **Exercise library** with looping demonstrations and short, editable tips
 - **Workout plans** with sets, reps and % of 1RM per exercise, across rotating weeks (A / B / C)
 - **Next workout at a glance**, with buttons for finished, skipped, 80% comeback deload and deload week
-- **Import and export** of plans as JSON or YAML, with a documented format
+- **Import and export** of plans as JSON or YAML, with a [documented format](docs/plan-format.md)
 
 Detailed logging is deliberately left out. That happens on pen and paper.
 
