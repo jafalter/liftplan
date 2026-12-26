@@ -1,0 +1,6695 @@
+{
+ "exercises": [
+  {
+   "id": "ab-rollout-on-knees-with-barbell",
+   "name": "Ab rollout on knees with barbell",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "ab-rollout-on-knees-with-barbell-1.webp",
+     "ab-rollout-on-knees-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0286-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "ab-rollout-with-barbell",
+   "name": "Ab rollout with barbell",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "ab-rollout-with-barbell-1.webp",
+     "ab-rollout-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0285-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "air-bike",
+   "name": "Air bike",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "air-bike-1.webp",
+     "air-bike-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0284-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "alternating-hammer-curl-with-dumbbell",
+   "name": "Alternating hammer curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "alternating-hammer-curl-with-dumbbell-1.webp",
+     "alternating-hammer-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0213-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "alternating-incline-curl-with-dumbbell",
+   "name": "Alternating incline curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "alternating-incline-curl-with-dumbbell-1.webp",
+     "alternating-incline-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0214-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "arnold-press",
+   "name": "Arnold press",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "arnold-press-1.webp",
+     "arnold-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/arnold-press-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "back-extension-stability-ball",
+   "name": "Back extension on stability ball",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "back-extension-stability-ball-1.webp",
+     "back-extension-stability-ball-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0104-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "back-flys-exercise-band",
+   "name": "Back flyes with exercise band",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "back-flys-exercise-band-1.webp",
+     "back-flys-exercise-band-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0020-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "ball-wall-circles",
+   "name": "Ball wall circles",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "ball-wall-circles-1.webp",
+     "ball-wall-circles-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0019-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-bench-press-with-bands",
+   "name": "Band bench press (incline)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-bench-press-with-bands-1.webp",
+     "incline-bench-press-with-bands-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0044-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "squats-with-exercise-bands",
+   "name": "Band squats",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "squats-with-exercise-bands-1.webp",
+     "squats-with-exercise-bands-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0155-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-bench-press",
+   "name": "Barbell bench press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "triceps",
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-bench-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/73/cfb72002-898f-443a-a124-a0bce8a2e6ad.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "close-grip-barbell-bench-press",
+   "name": "Barbell bench press (close grip)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "close-grip-barbell-bench-press-1.webp",
+     "close-grip-barbell-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0049-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-barbell-bench-press",
+   "name": "Barbell bench press (decline)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-barbell-bench-press-1.webp",
+     "decline-barbell-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0051-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-grip-decline-bench-press",
+   "name": "Barbell bench press (decline, wide grip)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-grip-decline-bench-press-1.webp",
+     "wide-grip-decline-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0083-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "reverse-triceps-bench-press-with-barbell",
+   "name": "Barbell bench press (reverse triceps)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "reverse-triceps-bench-press-with-barbell-1.webp",
+     "reverse-triceps-bench-press-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0190-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-grip-bench-press",
+   "name": "Barbell bench press (wide grip)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-grip-bench-press-1.webp",
+     "wide-grip-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0082-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-row",
+   "name": "Barbell bent-over row",
+   "aliases": [
+    "barbell-bent-over-row"
+   ],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/83/3719fa1a-33f3-44f8-a521-44f26731f7cf.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-curl",
+   "name": "Barbell curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/91/116bd377-03f1-4cbb-b766-0e7b71fedc77.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-deadlift",
+   "name": "Barbell deadlift",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "glutes",
+    "hamstrings"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-deadlift.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/184/264851ae-0fa3-4ff8-9f55-4208c7fe1f2d.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "one-arm-side-deadlift-with-barbell",
+   "name": "Barbell deadlift (one arm side)",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-side-deadlift-with-barbell-1.webp",
+     "one-arm-side-deadlift-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0150-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-with-deadlift-with-barbell",
+   "name": "Barbell deadlift with biceps curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-with-deadlift-with-barbell-1.webp",
+     "biceps-curl-with-deadlift-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0259-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-front-raise-pullover",
+   "name": "Barbell front raise and pullover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-front-raise-pullover-1.webp",
+     "barbell-front-raise-pullover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0058-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-front-squat",
+   "name": "Barbell front squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-front-squat-1.webp",
+     "barbell-front-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0138-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-good-mornings",
+   "name": "Barbell good mornings",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-good-mornings-1.webp",
+     "barbell-good-mornings-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0101-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "hack-squat-with-barbell",
+   "name": "Barbell hack squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "hack-squat-with-barbell-1.webp",
+     "hack-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0125-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-hip-thrust",
+   "name": "Barbell hip thrust",
+   "aliases": [
+    "hip-thrust"
+   ],
+   "muscles": [
+    "glutes",
+    "hamstrings"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-hip-thrust.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/294/c6cf78b8-25b8-4afe-854b-6d29af10fcc9.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-incline-bench-press",
+   "name": "Barbell incline bench press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-incline-bench-press-1.webp",
+     "barbell-incline-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0043-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "jefferson-squats-with-barbell",
+   "name": "Barbell Jefferson squats",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "hamstrings"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "jefferson-squats-with-barbell-1.webp",
+     "jefferson-squats-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0141-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-lunges",
+   "name": "Barbell lunges",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-lunges-1.webp",
+     "barbell-lunges-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0114-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-meadows-row",
+   "name": "Barbell Meadows row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-meadows-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1304/ce88956b-bc16-499d-a71d-7cf4d7147906.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-neck-press",
+   "name": "Barbell neck press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-neck-press-1.webp",
+     "barbell-neck-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0067-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-overhead-press",
+   "name": "Barbell overhead press",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-overhead-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/687/736a5e12-013b-4fdc-a053-c855757f706d.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-pendlay-row",
+   "name": "Barbell Pendlay row",
+   "aliases": [
+    "barbell-dead-row"
+   ],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-pendlay-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/448/00aeec11-15ff-4ce0-a880-b0f411632987.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-preacher-curl",
+   "name": "Barbell preacher curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-preacher-curl-1.webp",
+     "barbell-preacher-curl-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0239-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "rear-deltoid-row-barbell",
+   "name": "Barbell rear deltoid row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "rear-deltoid-row-barbell-1.webp",
+     "rear-deltoid-row-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0028-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-reverse-lunge",
+   "name": "Barbell reverse lunge",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-reverse-lunge-1.webp",
+     "barbell-reverse-lunge-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0128-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-seated-shoulder-press",
+   "name": "Barbell seated shoulder press",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-seated-shoulder-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/566/7e0d9484-1226-486c-9c57-990fac0e258a.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-shrugs",
+   "name": "Barbell shrugs",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "barbell-shrugs-1.webp",
+     "barbell-shrugs-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0030-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "side-squats-with-barbell",
+   "name": "Barbell side squats",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "side-squats-with-barbell-1.webp",
+     "side-squats-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0131-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "speed-squats-with-barbell",
+   "name": "Barbell speed squats",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "speed-squats-with-barbell-1.webp",
+     "speed-squats-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0154-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-split-squat",
+   "name": "Barbell split squat",
+   "aliases": [
+    "barbell-lunge"
+   ],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-split-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/46/c029b425-3331-480e-9c40-a68a7fc39c15.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "barbell-squat",
+   "name": "Barbell squat",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/615/341081aa-218d-4011-8e71-fe3ffde3a20e.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "squat-to-bench-with-barbell",
+   "name": "Barbell squats (to bench)",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "squat-to-bench-with-barbell-1.webp",
+     "squat-to-bench-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0133-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "step-ups-with-barbell",
+   "name": "Barbell step ups",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "step-ups-with-barbell-1.webp",
+     "step-ups-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0134-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "barbell-sumo-deadlift",
+   "name": "Barbell sumo deadlift",
+   "aliases": [
+    "sumo-deadlift"
+   ],
+   "muscles": [
+    "glutes",
+    "quads",
+    "back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "barbell-sumo-deadlift.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/630/f5e3c55a-d660-446d-90ae-692b07cfaec0.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "incline-triceps-extension-with-barbell",
+   "name": "Barbell triceps extension (incline)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-triceps-extension-with-barbell-1.webp",
+     "incline-triceps-extension-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0174-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-close-grip-triceps-extension-behind-the-head-with-barbell",
+   "name": "Barbell triceps extension (lying, close grip, behind the head)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-close-grip-triceps-extension-behind-the-head-with-barbell-1.webp",
+     "lying-close-grip-triceps-extension-behind-the-head-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0179-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-overhead-triceps-extension-with-barbell",
+   "name": "Barbell triceps extension (seated, overhead)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-overhead-triceps-extension-with-barbell-1.webp",
+     "seated-overhead-triceps-extension-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0193-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-overhead-triceps-extension-with-barbell",
+   "name": "Barbell triceps extension (standing, overhead)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-overhead-triceps-extension-with-barbell-1.webp",
+     "standing-overhead-triceps-extension-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0201-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bench-dips",
+   "name": "Bench dips",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bench-dips-1.webp",
+     "bench-dips-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0162-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-arm-pullover",
+   "name": "Bent arm pullover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-arm-pullover-1.webp",
+     "bent-arm-pullover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0045-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-knee-hip-raise",
+   "name": "Bent knee hip raise",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-knee-hip-raise-1.webp",
+     "bent-knee-hip-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0287-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-over-rear-deltoid-raise-with-head-on-bench",
+   "name": "Bent over rear deltoid raise with head on bench",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-over-rear-deltoid-raise-with-head-on-bench-1.webp",
+     "bent-over-rear-deltoid-raise-with-head-on-bench-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0032-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-over-lateral-cable-raises",
+   "name": "Bent-over lateral cable raises",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-over-lateral-cable-raises-1.webp",
+     "bent-over-lateral-cable-raises-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0017-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "body-leg-lifts",
+   "name": "Body leg lifts",
+   "aliases": [],
+   "muscles": [
+    "glutes"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "body-leg-lifts-1.webp",
+     "body-leg-lifts-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0111-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bosu-ball-push-up",
+   "name": "Bosu ball push up",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bosu-ball-push-up-1.webp",
+     "bosu-ball-push-up-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0069-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bridging",
+   "name": "Bridging",
+   "aliases": [],
+   "muscles": [
+    "glutes"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bridging-1.webp",
+     "bridging-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0109-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "butterfly-machine",
+   "name": "Butterfly machine",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "butterfly-machine-1.webp",
+     "butterfly-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/butterfly-machine-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cable-crossover",
+   "name": "Cable crossover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "cable-crossover-1.webp",
+     "cable-crossover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0048-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cable-curl",
+   "name": "Cable curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/95/8294680f-3e56-4947-af14-9d66645dd8e2.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-front-raise",
+   "name": "Cable front raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-front-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1731/9b6c6282-b62a-43aa-98a4-98f236e3a7ee.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-hammer-curl",
+   "name": "Cable hammer curl",
+   "aliases": [],
+   "muscles": [
+    "biceps",
+    "forearms"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-hammer-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/275/aa8b1e86-f7ab-45c1-8bc7-19275b47cacb.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-incline-fly",
+   "name": "Cable incline fly",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-incline-fly.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1690/b1e020da-fd83-4953-b3b0-248cdfae675b.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-incline-press",
+   "name": "Cable incline press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-incline-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1660/af97b9ee-c20c-48d1-9618-c660cf9627c3.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-lateral-raise",
+   "name": "Cable lateral raise (one arm)",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-lateral-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/349/c4f0a4e3-fac5-427e-952e-32f68f759730.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-overhead-triceps-extension",
+   "name": "Cable overhead triceps extension",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-overhead-triceps-extension.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1513/fd300c18-73e5-4441-a863-833e5bde49a2.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "preacher-curl-with-cable",
+   "name": "Cable preacher curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "preacher-curl-with-cable-1.webp",
+     "preacher-curl-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0217-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cable-incline-bench-pulldown",
+   "name": "Cable pulldown on incline bench",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-incline-bench-pulldown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1138/2000c007-1e08-4999-9515-da5b84f277b9.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-v-grip-row",
+   "name": "Cable row on bench (V grip)",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-v-grip-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1928/8548f3aa-ea45-46ed-99d0-ebdf1b5c2dd1.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-seated-fly",
+   "name": "Cable seated fly",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-seated-fly.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1922/ca41bcdc-e07b-40d3-a8c5-49cc59713710.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-seated-row",
+   "name": "Cable seated row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-seated-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1117/164a6d0d-dacf-44f3-81f1-8e74a35b0300.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-seated-narrow-row",
+   "name": "Cable seated row (narrow grip)",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-seated-narrow-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/512/ab5212dc-7bd7-499e-9cc1-c6449948fe1b.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-shoulder-shrugs",
+   "name": "Cable shoulder shrugs",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "cable-shoulder-shrugs-1.webp",
+     "cable-shoulder-shrugs-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0009-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cable-single-arm-overhead-extension",
+   "name": "Cable single-arm overhead extension",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-single-arm-overhead-extension.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/803/1fddad2d-5db2-410c-bab4-e7de13de676b.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-single-arm-pushdown",
+   "name": "Cable single-arm pushdown",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-single-arm-pushdown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1969/27402ef5-fc94-4302-a913-f6dc17dec9a5.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-straight-arm-pulldown",
+   "name": "Cable straight-arm pulldown",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-straight-arm-pulldown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1726/5be24e07-c686-41e5-ba99-09155223bf89.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "incline-triceps-extension-with-cable",
+   "name": "Cable triceps extension (incline)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-triceps-extension-with-cable-1.webp",
+     "incline-triceps-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0164-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "kneeling-triceps-extension-with-cable-2",
+   "name": "Cable triceps extension (kneeling)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "kneeling-triceps-extension-with-cable-2-1.webp",
+     "kneeling-triceps-extension-with-cable-2-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0177-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "low-triceps-extension-with-cable",
+   "name": "Cable triceps extension (low)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "low-triceps-extension-with-cable-1.webp",
+     "low-triceps-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0178-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-low-pulley-triceps-extension-with-cable",
+   "name": "Cable triceps extension (one arm, low-pulley)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-low-pulley-triceps-extension-with-cable-1.webp",
+     "one-arm-low-pulley-triceps-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0199-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cable-standing-triceps-extension",
+   "name": "Cable triceps extension behind the head",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-standing-triceps-extension.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/659/79051f8d-83b4-47e5-8397-234f6a7fde22.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-triceps-kickback",
+   "name": "Cable triceps kickback",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-triceps-kickback.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1509/2a423950-1004-4f5c-a36c-a94d66e40749.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-triceps-pushdown",
+   "name": "Cable triceps pushdown (bar)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-triceps-pushdown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/660/8dd24e01-ea03-4140-9ffd-361f74ebe38f.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "cable-rope-pushdown",
+   "name": "Cable triceps pushdown (rope)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "cable-rope-pushdown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1900/f7a3e1ae-0cc7-4988-a82e-58e7a5a8e215.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "triceps-pushdown-with-v-bar-and-cable",
+   "name": "Cable triceps pushdown (V-bar)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "triceps-pushdown-with-v-bar-and-cable-1.webp",
+     "triceps-pushdown-with-v-bar-and-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0207-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "calf-raises-with-band",
+   "name": "Calf raises with band",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "calf-raises-with-band-1.webp",
+     "calf-raises-with-band-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0274-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "calves-press-on-leg-machine",
+   "name": "Calves press on leg machine",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "calves-press-on-leg-machine-1.webp",
+     "calves-press-on-leg-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0273-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "chin-up",
+   "name": "Chin-up",
+   "aliases": [
+    "weighted-chin-up"
+   ],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "chin-up-1.webp",
+     "chin-up-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/chin-ups-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "push-ups-close-and-wide-hand-versions",
+   "name": "Close and wide hand push up",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "push-ups-close-and-wide-hand-versions-1.webp",
+     "push-ups-close-and-wide-hand-versions-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/push-ups-close-and-wide-hand-versions-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "close-grip-ez-bar-curl-with-barbell",
+   "name": "Close grip EZ bar curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "ez-bar"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "close-grip-ez-bar-curl-with-barbell-1.webp",
+     "close-grip-ez-bar-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0218-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "close-grip-standing-biceps-curls-with-barbell",
+   "name": "Close grip standing biceps curls with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "close-grip-standing-biceps-curls-with-barbell-1.webp",
+     "close-grip-standing-biceps-curls-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0219-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "close-triceps-pushup",
+   "name": "Close triceps pushup",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "close-triceps-pushup-1.webp",
+     "close-triceps-pushup-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0188-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "concentration-curls-with-dumbbell",
+   "name": "Concentration curls with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "concentration-curls-with-dumbbell-1.webp",
+     "concentration-curls-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0220-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cross-body-crunch",
+   "name": "Cross body crunch",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "cross-body-crunch-1.webp",
+     "cross-body-crunch-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0289-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cross-body-hammer-curl-with-dumbbell",
+   "name": "Cross body hammer curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "cross-body-hammer-curl-with-dumbbell-1.webp",
+     "cross-body-hammer-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0221-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "crossover-bands",
+   "name": "Crossover with bands",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "crossover-bands-1.webp",
+     "crossover-bands-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0050-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "crunch",
+   "name": "Crunch",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "crunch-1.webp",
+     "crunch-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0291-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "crunches-with-legs-on-stability-ball",
+   "name": "Crunches with legs on stability ball",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "crunches-with-legs-on-stability-ball-1.webp",
+     "crunches-with-legs-on-stability-ball-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0290-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "cuban-dumbbell-press",
+   "name": "Cuban dumbbell press",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "cuban-dumbbell-press-1.webp",
+     "cuban-dumbbell-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/cuban-dumbbell-press-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-chest-press",
+   "name": "Decline chest press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-chest-press-1.webp",
+     "decline-chest-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0085-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-close-grip-bench-to-skull-crusher",
+   "name": "Decline close grip bench to skull crusher",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-close-grip-bench-to-skull-crusher-1.webp",
+     "decline-close-grip-bench-to-skull-crusher-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0168-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-crunch",
+   "name": "Decline crunch",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-crunch-1.webp",
+     "decline-crunch-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0292-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-dumbbell-flys",
+   "name": "Decline dumbbell flyes",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-dumbbell-flys-1.webp",
+     "decline-dumbbell-flys-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0053-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-oblique-crunch",
+   "name": "Decline oblique crunch",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-oblique-crunch-1.webp",
+     "decline-oblique-crunch-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0293-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dip",
+   "name": "Dip",
+   "aliases": [
+    "weighted-dip"
+   ],
+   "muscles": [
+    "chest",
+    "triceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dip.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/194/d039ec90-474d-47a9-a3ad-bf0b00828c82.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "donkey-calf-raises",
+   "name": "Donkey calf raises",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "donkey-calf-raises-1.webp",
+     "donkey-calf-raises-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0275-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "drag-curl-with-barbell",
+   "name": "Drag curl with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "drag-curl-with-barbell-1.webp",
+     "drag-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0222-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-alternating-curl",
+   "name": "Dumbbell alternating curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-alternating-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1192/83e33344-7543-4e0f-81b4-43990d38e7f3.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-bench-press",
+   "name": "Dumbbell bench press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "triceps",
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-bench-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/75/80b9ff28-2c65-4c3d-8dfd-ed573ed60d2c.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "decline-dumbbell-bench-press",
+   "name": "Dumbbell bench press (decline)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-dumbbell-bench-press-1.webp",
+     "decline-dumbbell-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0052-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "hammer-grip-incline-bench-press",
+   "name": "Dumbbell bench press (incline, hammer grip)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "hammer-grip-incline-bench-press-1.webp",
+     "hammer-grip-incline-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0059-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-bench-press",
+   "name": "Dumbbell bench press (one arm)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-bench-press-1.webp",
+     "one-arm-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0068-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-bent-arm-pullover",
+   "name": "Dumbbell bent arm pullover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-bent-arm-pullover-1.webp",
+     "dumbbell-bent-arm-pullover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0046-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-bent-over-lateral-raise",
+   "name": "Dumbbell bent-over lateral raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "back"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-bent-over-lateral-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/82/47041d26-85e6-427c-93c0-2c8991aa32c1.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-bent-over-row",
+   "name": "Dumbbell bent-over row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-bent-over-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/2669/812acc12-bc73-4fed-b00f-732c43dcf369.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "biceps-curl-reverse-with-dumbbells",
+   "name": "Dumbbell biceps curl (reverse)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-reverse-with-dumbbells-1.webp",
+     "biceps-curl-reverse-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0257-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-on-stability-ball-with-leg-raised",
+   "name": "Dumbbell biceps curl on stability ball (leg raised)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell",
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-on-stability-ball-with-leg-raised-1.webp",
+     "biceps-curl-on-stability-ball-with-leg-raised-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0263-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-with-overhead-extension-using-dumbbells-on-stability-ball",
+   "name": "Dumbbell biceps curl on stability ball (overhead extension)",
+   "aliases": [],
+   "muscles": [
+    "triceps",
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-with-overhead-extension-using-dumbbells-on-stability-ball-1.webp",
+     "biceps-curl-with-overhead-extension-using-dumbbells-on-stability-ball-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0260-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-seated-on-stability-ball-with-dumbbell",
+   "name": "Dumbbell biceps curl on stability ball (seated)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-seated-on-stability-ball-with-dumbbell-1.webp",
+     "biceps-curl-seated-on-stability-ball-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0255-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-bulgarian-split-squat",
+   "name": "Dumbbell Bulgarian split squat",
+   "aliases": [
+    "bulgarian-split-squat"
+   ],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-bulgarian-split-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1706/b49070e3-e460-4ad5-be17-fbcaa13ba6e9.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-curl",
+   "name": "Dumbbell curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/92/4b2bd6aa-6104-48c1-a7db-4a333dc2aff0.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-deadlift",
+   "name": "Dumbbell deadlift",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-deadlift-1.webp",
+     "dumbbell-deadlift-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0107-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-fly",
+   "name": "Dumbbell fly",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-fly.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/238/8b5935a2-0cfb-4579-9e8f-40b6218d1d25.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-front-raise",
+   "name": "Dumbbell front raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-front-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/256/c45375e3-e0a6-4d1b-ac0d-0364c97e399f.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-hammer-curl",
+   "name": "Dumbbell hammer curl",
+   "aliases": [],
+   "muscles": [
+    "biceps",
+    "forearms"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-hammer-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/272/90caa959-13da-4620-94cb-d99212158bb8.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-incline-bench-press",
+   "name": "Dumbbell incline bench press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-incline-bench-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/537/e8987644-a057-43e4-a404-b9794dfe23ad.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "incline-shoulder-press-dumbbell",
+   "name": "Dumbbell incline shoulder press",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-shoulder-press-dumbbell-1.webp",
+     "incline-shoulder-press-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0031-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "iron-cross-with-dumbbells",
+   "name": "Dumbbell iron cross",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "iron-cross-with-dumbbells-1.webp",
+     "iron-cross-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0140-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-lateral-raise",
+   "name": "Dumbbell lateral raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-lateral-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/348/db747ec0-6f38-4735-a0e4-5e5048a7536c.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-lunge",
+   "name": "Dumbbell lunge",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-lunge-1.webp",
+     "dumbbell-lunge-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0115-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-overhead-triceps-extension",
+   "name": "Dumbbell overhead triceps extension",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-overhead-triceps-extension.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/211/12fa59a1-5578-4b5c-bb23-f71bc98afa09.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-plie-squat",
+   "name": "Dumbbell plié squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-plie-squat-1.webp",
+     "dumbbell-plie-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0152-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "preacher-hammer-curl-with-dumbbell",
+   "name": "Dumbbell preacher curl (hammer)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "preacher-hammer-curl-with-dumbbell-1.webp",
+     "preacher-hammer-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0240-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-preacher-curl-with-dumbbell",
+   "name": "Dumbbell preacher curl (one arm)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-preacher-curl-with-dumbbell-1.webp",
+     "one-arm-preacher-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0237-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "two-arm-preacher-curl-with-dumbbell",
+   "name": "Dumbbell preacher curl (two arm)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "two-arm-preacher-curl-with-dumbbell-1.webp",
+     "two-arm-preacher-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0249-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "zottman-preacher-curl-with-dumbbells",
+   "name": "Dumbbell preacher curl (Zottman)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "zottman-preacher-curl-with-dumbbells-1.webp",
+     "zottman-preacher-curl-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0252-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-raise",
+   "name": "Dumbbell raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-raise-1.webp",
+     "dumbbell-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/dumbbell-raise-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "rear-deltoid-row-dumbbell",
+   "name": "Dumbbell rear deltoid row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "rear-deltoid-row-dumbbell-1.webp",
+     "rear-deltoid-row-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0024-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-reverse-lunge",
+   "name": "Dumbbell reverse lunge",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-reverse-lunge-1.webp",
+     "dumbbell-reverse-lunge-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0129-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-shoulder-press",
+   "name": "Dumbbell shoulder press",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-shoulder-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/567/ba7c85db-40f6-4dde-87f2-c44bc4ff2616.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-shrug",
+   "name": "Dumbbell shrug",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-shrug.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/572/06aa0297-4619-45d5-bc25-90cce4979d1a.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-single-arm-row",
+   "name": "Dumbbell single-arm row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-single-arm-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/81/e77555c7-8165-44c9-904d-2007471d8232.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-skullcrusher",
+   "name": "Dumbbell skullcrusher",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-skullcrusher.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/245/dc3e5939-7f95-44a1-8329-a62941d04a84.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "squats-using-dumbbells",
+   "name": "Dumbbell squats",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "squats-using-dumbbells-1.webp",
+     "squats-using-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0130-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "squat-to-bench-with-dumbbells",
+   "name": "Dumbbell squats (to bench)",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "squat-to-bench-with-dumbbells-1.webp",
+     "squat-to-bench-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0136-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "step-up-single-leg-balance-with-biceps-curl-using-dumbbells",
+   "name": "Dumbbell step up (biceps curl, single leg balance)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "step-up-single-leg-balance-with-biceps-curl-using-dumbbells-1.webp",
+     "step-up-single-leg-balance-with-biceps-curl-using-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0266-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "step-ups-with-dumbbells",
+   "name": "Dumbbell step ups",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "step-ups-with-dumbbells-1.webp",
+     "step-ups-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0137-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-over-one-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (bent-over, one arm)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-over-one-arm-triceps-extension-with-dumbbell-1.webp",
+     "bent-over-one-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0196-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "bent-over-two-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (bent-over, two arm)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "bent-over-two-arm-triceps-extension-with-dumbbell-1.webp",
+     "bent-over-two-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0197-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "decline-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (decline)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-triceps-extension-with-dumbbell-1.webp",
+     "decline-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0169-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-triceps-extensions-with-dumbbell",
+   "name": "Dumbbell triceps extension (incline)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-triceps-extensions-with-dumbbell-1.webp",
+     "incline-triceps-extensions-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0209-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-triceps-extension-with-dumbbells",
+   "name": "Dumbbell triceps extension (lying)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-triceps-extension-with-dumbbells-1.webp",
+     "lying-triceps-extension-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0181-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-triceps-extension-across-face-with-dumbbell",
+   "name": "Dumbbell triceps extension (lying, across face)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-triceps-extension-across-face-with-dumbbell-1.webp",
+     "lying-triceps-extension-across-face-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0182-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (one arm)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-triceps-extension-with-dumbbell-1.webp",
+     "one-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0173-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-one-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (seated, one arm)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-one-arm-triceps-extension-with-dumbbell-1.webp",
+     "seated-one-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0191-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "single-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (single arm, pronated)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "single-arm-triceps-extension-with-dumbbell-1.webp",
+     "single-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0186-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "single-arm-supinated-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (single arm, supinated)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "single-arm-supinated-triceps-extension-with-dumbbell-1.webp",
+     "single-arm-supinated-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0187-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-triceps-extension-2",
+   "name": "Dumbbell triceps extension (standing)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-triceps-extension-2-1.webp",
+     "standing-triceps-extension-2-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0198-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-one-arm-triceps-extension-with-dumbbell",
+   "name": "Dumbbell triceps extension (standing, one arm)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-one-arm-triceps-extension-with-dumbbell-1.webp",
+     "standing-one-arm-triceps-extension-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/standing-one-arm-triceps-extension-with-dumbbell-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-triceps-kickback",
+   "name": "Dumbbell triceps kickback",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "dumbbell-triceps-kickback.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/655/e5cf126f-aec4-46af-9dc7-045a60c22def.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "dumbbell-upright-rows",
+   "name": "Dumbbell upright row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-upright-rows-1.webp",
+     "dumbbell-upright-rows-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0016-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-upright-row",
+   "name": "Dumbbell upright row (one arm)",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-upright-row-1.webp",
+     "one-arm-upright-row-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0039-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "dumbbell-walking-lunge",
+   "name": "Dumbbell walking lunge",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "dumbbell-walking-lunge-1.webp",
+     "dumbbell-walking-lunge-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0121-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "exercise-ball-pull-in",
+   "name": "Exercise ball pull in",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "exercise-ball-pull-in-1.webp",
+     "exercise-ball-pull-in-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0296-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "push-ups-with-feet-on-exercise-ball",
+   "name": "Exercise ball push up",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "push-ups-with-feet-on-exercise-ball-1.webp",
+     "push-ups-with-feet-on-exercise-ball-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0076-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "ez-bar-curl-with-barbell",
+   "name": "EZ bar curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "ez-bar"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "ez-bar-curl-with-barbell-1.webp",
+     "ez-bar-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0226-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "ez-bar-skullcrusher",
+   "name": "EZ bar skullcrusher",
+   "aliases": [
+    "lying-triceps-extension",
+    "skullcrusher"
+   ],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "ez-bar"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "ez-bar-skullcrusher.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/246/75eb8c88-922e-45c5-8be3-ac073f62b63f.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "decline-ez-bar-triceps-extension-with-barbell",
+   "name": "EZ bar triceps extension (decline)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "ez-bar"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "decline-ez-bar-triceps-extension-with-barbell-1.webp",
+     "decline-ez-bar-triceps-extension-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0170-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "ez-bar-upright-row",
+   "name": "EZ bar upright row",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "traps"
+   ],
+   "equipment": [
+    "ez-bar"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "ez-bar-upright-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/693/61140d65-3014-49b6-9d18-f98f71153e03.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "face-pull",
+   "name": "Face pull",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "traps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "face-pull.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/222/8cce1853-e034-4953-8c41-0ba52b4442e7.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "flat-bench-cable-flys",
+   "name": "Flat bench cable flyes",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "flat-bench-cable-flys-1.webp",
+     "flat-bench-cable-flys-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0057-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "flat-bench-leg-raises",
+   "name": "Flat bench leg raises",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "flat-bench-leg-raises-1.webp",
+     "flat-bench-leg-raises-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0021-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "flexor-incline-curls-with-dumbbell",
+   "name": "Flexor incline curls with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "flexor-incline-curls-with-dumbbell-1.webp",
+     "flexor-incline-curls-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0228-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "flutter-kicks",
+   "name": "Flutter kicks",
+   "aliases": [],
+   "muscles": [
+    "core",
+    "glutes"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "flutter-kicks-1.webp",
+     "flutter-kicks-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0116-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "forward-lunge-with-biceps-curl-using-dumbbell",
+   "name": "Forward lunge with biceps curl using dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "forward-lunge-with-biceps-curl-using-dumbbell-1.webp",
+     "forward-lunge-with-biceps-curl-using-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0265-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "front-barbell-raises",
+   "name": "Front barbell raises",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "front-barbell-raises-1.webp",
+     "front-barbell-raises-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/front-barbell-raises-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "front-squat-to-bench-with-barbells",
+   "name": "Front squat to bench with barbells",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "front-squat-to-bench-with-barbells-1.webp",
+     "front-squat-to-bench-with-barbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0139-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "gironda-sternum-chins",
+   "name": "Gironda sternum chins",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "gironda-sternum-chins-1.webp",
+     "gironda-sternum-chins-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/gironda-sternum-chins-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "machine-hack-press",
+   "name": "Hack machine leg press",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-hack-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/375/1fcfdc66-ccf4-4561-aa19-d0713a0bb262.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "high-cable-curls",
+   "name": "High cable curls",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "high-cable-curls-1.webp",
+     "high-cable-curls-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0229-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "hip-adduction",
+   "name": "Hip adduction",
+   "aliases": [],
+   "muscles": [
+    "adductors"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "hip-adduction-1.webp",
+     "hip-adduction-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0135-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "hyperextensions",
+   "name": "Hyperextensions",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "hyperextensions-1.webp",
+     "hyperextensions-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0103-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-cable-flys",
+   "name": "Incline cable flyes",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-cable-flys-1.webp",
+     "incline-cable-flys-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0060-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-chest-press",
+   "name": "Incline chest press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-chest-press-1.webp",
+     "incline-chest-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/src/images-web/incline-chest-press-1.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-dumbbell-flys",
+   "name": "Incline dumbbell flyes",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-dumbbell-flys-1.webp",
+     "incline-dumbbell-flys-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0062-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-dumbbell-press",
+   "name": "Incline dumbbell press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-dumbbell-press-1.webp",
+     "incline-dumbbell-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0080-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-flys-twist",
+   "name": "Incline flyes with a twist",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-flys-twist-1.webp",
+     "incline-flys-twist-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0063-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "incline-pushdown-with-cable",
+   "name": "Incline pushdown with cable",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "incline-pushdown-with-cable-1.webp",
+     "incline-pushdown-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0163-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "internal-cable-rotation",
+   "name": "Internal cable rotation",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "internal-cable-rotation-1.webp",
+     "internal-cable-rotation-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0034-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "inverted-row",
+   "name": "Inverted row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "inverted-row-1.webp",
+     "inverted-row-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0086-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "jm-press",
+   "name": "JM press",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "jm-press-1.webp",
+     "jm-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0175-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "kneeling-triceps-extension-with-cable",
+   "name": "Kneeling triceps concentration extension with cable",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "kneeling-triceps-extension-with-cable-1.webp",
+     "kneeling-triceps-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0176-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lat-pulldown",
+   "name": "Lat pulldown",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "lat-pulldown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/355/f4e760e3-bc34-4aa1-a1b4-650a07338377.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "lateral-lunge-with-biceps-curl-with-dumbbell",
+   "name": "Lateral lunge with biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lateral-lunge-with-biceps-curl-with-dumbbell-1.webp",
+     "lateral-lunge-with-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0264-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "leg-extensions",
+   "name": "Leg extensions",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "leg-extensions-1.webp",
+     "leg-extensions-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0142-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "leg-press",
+   "name": "Leg press",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "leg-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/371/bbc36231-27d3-4038-97eb-29c8c28b4c42.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "leg-press-wide",
+   "name": "Leg press (wide stance)",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "leg-press-wide.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/374/4f1ab810-83fd-44c7-9587-71b569781102.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "lying-bicep-cable-curl",
+   "name": "Lying biceps cable curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-bicep-cable-curl-1.webp",
+     "lying-bicep-cable-curl-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0232-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-close-grip-biceps-curls-with-cable",
+   "name": "Lying close grip biceps curls with cable",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-close-grip-biceps-curls-with-cable-1.webp",
+     "lying-close-grip-biceps-curls-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0233-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-close-grip-triceps-press-to-chin-with-barbell",
+   "name": "Lying close grip triceps press to chin with barbell",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-close-grip-triceps-press-to-chin-with-barbell-1.webp",
+     "lying-close-grip-triceps-press-to-chin-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0180-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-high-bench-biceps-curl-with-barbell",
+   "name": "Lying high bench biceps curl with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-high-bench-biceps-curl-with-barbell-1.webp",
+     "lying-high-bench-biceps-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0234-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-incline-curl-with-barbell",
+   "name": "Lying incline curl with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-incline-curl-with-barbell-1.webp",
+     "lying-incline-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0215-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "leg-curl-lying",
+   "name": "Lying leg curl",
+   "aliases": [],
+   "muscles": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "leg-curl-lying.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/365/61c8c988-2a61-4254-b992-52f68b822eff.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "lying-one-arm-rear-lateral-raise",
+   "name": "Lying one arm rear lateral raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-one-arm-rear-lateral-raise-1.webp",
+     "lying-one-arm-rear-lateral-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0037-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-rear-lateral-raise",
+   "name": "Lying rear lateral raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-rear-lateral-raise-1.webp",
+     "lying-rear-lateral-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0023-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-squat",
+   "name": "Lying squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-squat-1.webp",
+     "lying-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0144-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-supine-biceps-curl-with-dumbbell",
+   "name": "Lying supine biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-supine-biceps-curl-with-dumbbell-1.webp",
+     "lying-supine-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0235-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-triceps-extension-with-cable",
+   "name": "Lying triceps extension with cable",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-triceps-extension-with-cable-1.webp",
+     "lying-triceps-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0165-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "lying-triceps-press-with-barbell",
+   "name": "Lying triceps press with barbell",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "lying-triceps-press-with-barbell-1.webp",
+     "lying-triceps-press-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0183-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "machine-bench-press",
+   "name": "Machine bench press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "machine-bench-press-1.webp",
+     "machine-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0066-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-with-machine",
+   "name": "Machine biceps curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-with-machine-1.webp",
+     "biceps-curl-with-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0253-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "machine-flat-press",
+   "name": "Machine flat press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "triceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-flat-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1694/f6e35627-9e39-4feb-92be-21e7837afe0c.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-hack-squat",
+   "name": "Machine hack squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "machine-hack-squat-1.webp",
+     "machine-hack-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0123-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "machine-hip-abduction",
+   "name": "Machine hip abduction",
+   "aliases": [],
+   "muscles": [
+    "abductors",
+    "glutes"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-hip-abduction.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1748/a98aa4e6-59be-44f0-83a6-f389e7395d8a.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-hip-adduction",
+   "name": "Machine hip adduction",
+   "aliases": [],
+   "muscles": [
+    "adductors"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-hip-adduction.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/12/a79a9c84-d84f-4152-a8f1-8c524343f0c3.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-incline-press",
+   "name": "Machine incline press",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "shoulders"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-incline-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1773/616c91f9-2970-4632-958f-a41a4a699bdd.MP4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-iso-row",
+   "name": "Machine iso row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-iso-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/380/ecf00a6d-4f92-4ee6-88eb-dbc4ba613120.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-lat-pulldown",
+   "name": "Machine lat pulldown",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-lat-pulldown.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/2623/a04b82ad-1c7f-4d11-92d1-45984f343f39.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-lateral-raise",
+   "name": "Machine lateral raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-lateral-raise.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1744/252137db-e041-426c-8445-dc1278283e1d.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "preacher-curl-with-machine",
+   "name": "Machine preacher curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "preacher-curl-with-machine-1.webp",
+     "preacher-curl-with-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0236-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "machine-reverse-fly",
+   "name": "Machine reverse fly",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "back"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-reverse-fly.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-seated-row",
+   "name": "Machine seated row",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-seated-row.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1725/e5b7deff-3201-4e96-a6f9-64f0a316dd02.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "machine-shoulder-press",
+   "name": "Machine shoulder press",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "triceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "machine-shoulder-press.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/543/4f3465ab-8ff8-445b-960e-8ac67ca53772.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "tricep-dips",
+   "name": "Machine triceps dips",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "tricep-dips-1.webp",
+     "tricep-dips-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0171-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "triceps-extensions-using-machine",
+   "name": "Machine triceps extension",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "triceps-extensions-using-machine-1.webp",
+     "triceps-extensions-using-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0210-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-lunge-with-bowling-motion",
+   "name": "Medicine ball biceps curl (lunge, bowling motion)",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-lunge-with-bowling-motion-1.webp",
+     "biceps-curl-lunge-with-bowling-motion-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0262-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "medicine-ball-biceps-curl-on-stability-ball",
+   "name": "Medicine ball biceps curl on stability ball",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "medicine-ball-biceps-curl-on-stability-ball-1.webp",
+     "medicine-ball-biceps-curl-on-stability-ball-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0267-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "narrow-parallel-grip-chin-ups",
+   "name": "Narrow parallel grip chin-ups",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "narrow-parallel-grip-chin-ups-1.webp",
+     "narrow-parallel-grip-chin-ups-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0090-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "narrow-stance-hack-squats",
+   "name": "Narrow stance hack squats",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "narrow-stance-hack-squats-1.webp",
+     "narrow-stance-hack-squats-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0145-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "narrow-stance-leg-press",
+   "name": "Narrow stance leg press",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "narrow-stance-leg-press-1.webp",
+     "narrow-stance-leg-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0143-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "narrow-stance-squat-with-barbell",
+   "name": "Narrow stance squat with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "narrow-stance-squat-with-barbell-1.webp",
+     "narrow-stance-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0146-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "old-school-reverse-extensions",
+   "name": "Old school reverse extensions",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "old-school-reverse-extensions-1.webp",
+     "old-school-reverse-extensions-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0185-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-barbell-floor-press",
+   "name": "One arm barbell floor press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-barbell-floor-press-1.webp",
+     "one-arm-barbell-floor-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0070-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-bicep-concentration-on-stability-ball-with-dumbbell",
+   "name": "One arm biceps concentration on stability ball with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-bicep-concentration-on-stability-ball-with-dumbbell-1.webp",
+     "one-arm-bicep-concentration-on-stability-ball-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0258-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-biceps-curl-with-olympic-bar-or-barbell",
+   "name": "One arm biceps curl with Olympic bar or barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-biceps-curl-with-olympic-bar-or-barbell-1.webp",
+     "one-arm-biceps-curl-with-olympic-bar-or-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0254-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-dumbbell-shoulder-press",
+   "name": "One arm dumbbell shoulder press",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-dumbbell-shoulder-press-1.webp",
+     "one-arm-dumbbell-shoulder-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0038-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-flat-bench-flys",
+   "name": "One arm flat bench flyes",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-flat-bench-flys-1.webp",
+     "one-arm-flat-bench-flys-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0071-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-snatch-with-barbell",
+   "name": "One arm snatch with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-snatch-with-barbell-1.webp",
+     "one-arm-snatch-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0148-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-arm-tricep-extension-with-cable",
+   "name": "One arm triceps extension with cable",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-arm-tricep-extension-with-cable-1.webp",
+     "one-arm-tricep-extension-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0166-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-armed-biased-push-up",
+   "name": "One armed biased push up",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-armed-biased-push-up-1.webp",
+     "one-armed-biased-push-up-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0072-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-leg-squat-with-barbell",
+   "name": "One leg squat with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-leg-squat-with-barbell-1.webp",
+     "one-leg-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0147-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "one-legged-cable-kickback",
+   "name": "One legged cable kickback",
+   "aliases": [],
+   "muscles": [
+    "glutes"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "one-legged-cable-kickback-1.webp",
+     "one-legged-cable-kickback-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0112-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "overhead-curl-with-cable",
+   "name": "Overhead curl with cable",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "overhead-curl-with-cable-1.webp",
+     "overhead-curl-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0238-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "overhead-squat-with-barbell",
+   "name": "Overhead squat with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "overhead-squat-with-barbell-1.webp",
+     "overhead-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0151-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "prone-incline-biceps-curl-with-dumbbell",
+   "name": "Prone incline biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "prone-incline-biceps-curl-with-dumbbell-1.webp",
+     "prone-incline-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0225-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "pull-up",
+   "name": "Pull-up",
+   "aliases": [
+    "weighted-pull-up"
+   ],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "pull-up.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/475/11ab2a25-ca6b-481f-9161-1043c17e2534.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "pullover-stability-ball-weight",
+   "name": "Pullover on stability ball with weight",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "chest"
+   ],
+   "equipment": [
+    "other",
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "pullover-stability-ball-weight-1.webp",
+     "pullover-stability-ball-weight-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0098-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "push-up-feet-elevated",
+   "name": "Push up (feet elevated)",
+   "aliases": [],
+   "muscles": [
+    "chest",
+    "shoulders"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "push-up-feet-elevated-1.webp",
+     "push-up-feet-elevated-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0075-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "push-up",
+   "name": "Push-up",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "push-up-1.webp",
+     "push-up-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0077-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "quick-alternating-biceps-curls-with-band",
+   "name": "Quick alternating biceps curls with band",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "quick-alternating-biceps-curls-with-band-1.webp",
+     "quick-alternating-biceps-curls-with-band-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0261-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "reverse-grips-bent-over-barbell-rows",
+   "name": "Reverse grip bent over barbell row",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "reverse-grips-bent-over-barbell-rows-1.webp",
+     "reverse-grips-bent-over-barbell-rows-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0026-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "reverse-grip-triceps-pushdown",
+   "name": "Reverse grip triceps pushdown",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "reverse-grip-triceps-pushdown-1.webp",
+     "reverse-grip-triceps-pushdown-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0189-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "reverse-nordic-curl",
+   "name": "Reverse Nordic curl",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "reverse-nordic-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/909/2ba309a0-451a-4cd5-bc4e-72c075ab70b2.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "reverse-plate-curls-with-weight",
+   "name": "Reverse plate curls with weight",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "reverse-plate-curls-with-weight-1.webp",
+     "reverse-plate-curls-with-weight-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0241-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "rocking-standing-calf-raise-with-barbell",
+   "name": "Rocking standing calf raise with barbell",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "rocking-standing-calf-raise-with-barbell-1.webp",
+     "rocking-standing-calf-raise-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0278-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "romanian-deadlift",
+   "name": "Romanian deadlift",
+   "aliases": [
+    "barbell-romanian-deadlift",
+    "dumbbell-romanian-deadlift"
+   ],
+   "muscles": [
+    "hamstrings",
+    "glutes"
+   ],
+   "equipment": [
+    "dumbbell",
+    "barbell"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "romanian-deadlift.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/507/7dbdf3ed-cd14-4a1a-8906-3f8bde7b87f1.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "seated-ab-crunch-with-cable",
+   "name": "Seated ab crunch with cable",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-ab-crunch-with-cable-1.webp",
+     "seated-ab-crunch-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0288-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-biceps-curl-with-dumbbell",
+   "name": "Seated biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-biceps-curl-with-dumbbell-1.webp",
+     "seated-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0243-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "calf-raise-seated",
+   "name": "Seated calf raise",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "calf-raise-seated.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/590/aced4d22-1d08-49a0-90e8-09b2c07b7f00.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "seated-calf-raise-with-barbell",
+   "name": "Seated calf raise with barbell",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-calf-raise-with-barbell-1.webp",
+     "seated-calf-raise-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0272-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-close-grip-concentration-curls-with-barbell",
+   "name": "Seated close grip concentration curls with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-close-grip-concentration-curls-with-barbell-1.webp",
+     "seated-close-grip-concentration-curls-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0242-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-inner-biceps-curl-with-dumbbell",
+   "name": "Seated inner biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-inner-biceps-curl-with-dumbbell-1.webp",
+     "seated-inner-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0244-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "leg-curl-seated",
+   "name": "Seated leg curl",
+   "aliases": [],
+   "muscles": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "leg-curl-seated.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/366/b230ec0b-1c08-4578-9d27-7e7fd5ff6392.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "seated-military-press",
+   "name": "Seated military press",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-military-press-1.webp",
+     "seated-military-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0004-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-one-leg-calf-raise-with-dumbbell",
+   "name": "Seated one leg calf raise with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-one-leg-calf-raise-with-dumbbell-1.webp",
+     "seated-one-leg-calf-raise-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0276-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-rear-lateral-cable-raise",
+   "name": "Seated rear lateral cable raise",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-rear-lateral-cable-raise-1.webp",
+     "seated-rear-lateral-cable-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0035-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "seated-triceps-press-with-dumbbell",
+   "name": "Seated triceps press with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "seated-triceps-press-with-dumbbell-1.webp",
+     "seated-triceps-press-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0194-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "side-bend-with-dumbbell",
+   "name": "Side bend with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "side-bend-with-dumbbell-1.webp",
+     "side-bend-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0294-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "side-plank",
+   "name": "Side plank",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "side-plank-1.webp",
+     "side-plank-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0113-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "single-leg-squat-with-barbell",
+   "name": "Single leg squat with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "single-leg-squat-with-barbell-1.webp",
+     "single-leg-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0132-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "single-arm-preacher-curl",
+   "name": "Single-arm preacher curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "single-arm-preacher-curl.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/584/b9e771b9-0a63-4157-9aa2-6c3ccbeccfc3.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "smith-machine-bench-press",
+   "name": "Smith machine bench press",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-bench-press-1.webp",
+     "smith-machine-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0078-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-close-grip-bench-press",
+   "name": "Smith machine bench press (close grip)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-close-grip-bench-press-1.webp",
+     "smith-machine-close-grip-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0195-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-incline-bench-press",
+   "name": "Smith machine bench press (incline)",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-incline-bench-press-1.webp",
+     "smith-machine-incline-bench-press-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0081-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-dead-lifts",
+   "name": "Smith machine deadlift",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-dead-lifts-1.webp",
+     "smith-machine-dead-lifts-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0100-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-front-squat",
+   "name": "Smith machine front squat",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "smith-machine-front-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/341/cef007d0-38a1-4534-a7f9-bed5309e0c95.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "smith-machine-good-mornings",
+   "name": "Smith machine good mornings",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-good-mornings-1.webp",
+     "smith-machine-good-mornings-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0102-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-hack-squat",
+   "name": "Smith machine hack squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-hack-squat-1.webp",
+     "smith-machine-hack-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0126-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-rear-deltoid-row",
+   "name": "Smith machine rear deltoid row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-rear-deltoid-row-1.webp",
+     "smith-machine-rear-deltoid-row-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0022-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-reverse-calf-raises",
+   "name": "Smith machine reverse calf raises",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-reverse-calf-raises-1.webp",
+     "smith-machine-reverse-calf-raises-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0280-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "smith-machine-shrug",
+   "name": "Smith machine shrug",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "smith-machine-shrug.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/575/412b58c0-b11a-4f05-9a3b-f57076ad3082.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "smith-machine-split-squat",
+   "name": "Smith machine split squat",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "smith-machine-split-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1593/96717c9e-b249-48dd-a344-68752dffcce4.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "smith-machine-squat",
+   "name": "Smith machine squat",
+   "aliases": [],
+   "muscles": [
+    "quads",
+    "glutes"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "smith-machine-squat.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/1747/7af1d939-4e91-40ad-85f0-07cd809597c9.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "smith-machine-upright-row",
+   "name": "Smith machine upright row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "smith-machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "smith-machine-upright-row-1.webp",
+     "smith-machine-upright-row-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0013-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "spider-curl-with-barbell",
+   "name": "Spider curl with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "spider-curl-with-barbell-1.webp",
+     "spider-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0245-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-squat-with-dumbbell",
+   "name": "Squat with dumbbell curl",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-squat-with-dumbbell-1.webp",
+     "biceps-curl-squat-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0256-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "stability-ball-abdominal-crunch",
+   "name": "Stability ball abdominal crunch",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "stability-ball-abdominal-crunch-1.webp",
+     "stability-ball-abdominal-crunch-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0295-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-barbell-calf-raise",
+   "name": "Standing barbell calf raise",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-barbell-calf-raise-1.webp",
+     "standing-barbell-calf-raise-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0281-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "calf-raise-standing",
+   "name": "Standing calf raise",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "calf-raise-standing.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/622/53776e4d-a2f3-4042-b3c1-b0f2be2d99af.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "standing-calf-raises-using-machine",
+   "name": "Standing calf raises using machine",
+   "aliases": [],
+   "muscles": [
+    "calves"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-calf-raises-using-machine-1.webp",
+     "standing-calf-raises-using-machine-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0282-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-inner-biceps-curl-with-dumbbell",
+   "name": "Standing inner biceps curl with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-inner-biceps-curl-with-dumbbell-1.webp",
+     "standing-inner-biceps-curl-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0246-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "leg-curl-standing",
+   "name": "Standing leg curl",
+   "aliases": [],
+   "muscles": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "video",
+    "files": [
+     "leg-curl-standing.mp4"
+    ],
+    "source": "https://wger.de/media/exercise-video/367/0ddd1e5c-678d-46da-b732-989e19504ed8.mp4",
+    "author": "Goulart",
+    "changes": "cut to a loop, sound removed, scaled to 480p, compressed"
+   }
+  },
+  {
+   "id": "standing-one-arm-biceps-curl-with-cable",
+   "name": "Standing one arm biceps curl with cable",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-one-arm-biceps-curl-with-cable-1.webp",
+     "standing-one-arm-biceps-curl-with-cable-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0247-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-one-arm-curl-over-incline-bench-with-dumbbell",
+   "name": "Standing one arm curl over incline bench with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-one-arm-curl-over-incline-bench-with-dumbbell-1.webp",
+     "standing-one-arm-curl-over-incline-bench-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0248-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "static-neck-flexion-extension",
+   "name": "Static neck flexion and extension",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "static-neck-flexion-extension-1.webp",
+     "static-neck-flexion-extension-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0001-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "static-neck-side-flexion",
+   "name": "Static neck side flexion",
+   "aliases": [],
+   "muscles": [
+    "traps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "static-neck-side-flexion-1.webp",
+     "static-neck-side-flexion-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0002-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "stationary-abdominal-draw-in",
+   "name": "Stationary abdominal draw in",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "stationary-abdominal-draw-in-1.webp",
+     "stationary-abdominal-draw-in-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0027-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "stork-stance-biceps-curl-with-dumbbells",
+   "name": "Stork stance biceps curl with dumbbells",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "stork-stance-biceps-curl-with-dumbbells-1.webp",
+     "stork-stance-biceps-curl-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0268-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "straight-arm-dumbbell-pullover",
+   "name": "Straight arm dumbbell pullover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "straight-arm-dumbbell-pullover-1.webp",
+     "straight-arm-dumbbell-pullover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0079-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "supermans",
+   "name": "Supermans",
+   "aliases": [],
+   "muscles": [
+    "lower-back"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "supermans-1.webp",
+     "supermans-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0105-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "t-bar-rows",
+   "name": "T-bar rows",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "machine"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "t-bar-rows-1.webp",
+     "t-bar-rows-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0029-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "tate-press-with-dumbbell",
+   "name": "Tate press with dumbbell",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "tate-press-with-dumbbell-1.webp",
+     "tate-press-with-dumbbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0203-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "standing-triceps-extension-with-towel",
+   "name": "Towel triceps extension (standing)",
+   "aliases": [],
+   "muscles": [
+    "triceps"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "standing-triceps-extension-with-towel-1.webp",
+     "standing-triceps-extension-with-towel-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0202-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "underhand-pull-down",
+   "name": "Underhand pulldown",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "underhand-pull-down-1.webp",
+     "underhand-pull-down-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0095-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "upright-band-rows",
+   "name": "Upright band rows",
+   "aliases": [],
+   "muscles": [
+    "shoulders",
+    "traps"
+   ],
+   "equipment": [
+    "band"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "upright-band-rows-1.webp",
+     "upright-band-rows-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0094-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "upright-barbell-rows",
+   "name": "Upright barbell rows",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "upright-barbell-rows-1.webp",
+     "upright-barbell-rows-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0014-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "upright-cable-row",
+   "name": "Upright cable row",
+   "aliases": [],
+   "muscles": [
+    "shoulders"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "upright-cable-row-1.webp",
+     "upright-cable-row-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0015-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "v-bar-pull-down",
+   "name": "V bar pulldown",
+   "aliases": [],
+   "muscles": [
+    "back"
+   ],
+   "equipment": [
+    "cable"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "v-bar-pull-down-1.webp",
+     "v-bar-pull-down-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0096-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "biceps-curl-v-sit-on-dome-with-dumbbells",
+   "name": "V-sit dumbbell curl on dome",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell",
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "biceps-curl-v-sit-on-dome-with-dumbbells-1.webp",
+     "biceps-curl-v-sit-on-dome-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0269-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "weighted-ball-side-bend",
+   "name": "Weighted ball side bend",
+   "aliases": [],
+   "muscles": [
+    "core"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "weighted-ball-side-bend-1.webp",
+     "weighted-ball-side-bend-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0208-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "weighted-sissy-squat-with-weight-plate",
+   "name": "Weighted sissy squat with weight plate",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "other"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "weighted-sissy-squat-with-weight-plate-1.webp",
+     "weighted-sissy-squat-with-weight-plate-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0158-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-grip-chin-up",
+   "name": "Wide grip chin up",
+   "aliases": [],
+   "muscles": [
+    "back",
+    "biceps"
+   ],
+   "equipment": [
+    "bodyweight"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-grip-chin-up-1.webp",
+     "wide-grip-chin-up-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0091-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-grip-decline-barbell-pullover",
+   "name": "Wide grip decline barbell pullover",
+   "aliases": [],
+   "muscles": [
+    "chest"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-grip-decline-barbell-pullover-1.webp",
+     "wide-grip-decline-barbell-pullover-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0064-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-grip-standing-biceps-curl-with-barbell",
+   "name": "Wide grip standing biceps curl with barbell",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-grip-standing-biceps-curl-with-barbell-1.webp",
+     "wide-grip-standing-biceps-curl-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0250-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "wide-stance-squat-with-barbell",
+   "name": "Wide stance squat with barbell",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "wide-stance-squat-with-barbell-1.webp",
+     "wide-stance-squat-with-barbell-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0160-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "zercher-squat",
+   "name": "Zercher squat",
+   "aliases": [],
+   "muscles": [
+    "quads"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "zercher-squat-1.webp",
+     "zercher-squat-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0161-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  },
+  {
+   "id": "zottman-curl-with-dumbbells",
+   "name": "Zottman curl with dumbbells",
+   "aliases": [],
+   "muscles": [
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbell"
+   ],
+   "media": {
+    "type": "drawing",
+    "files": [
+     "zottman-curl-with-dumbbells-1.webp",
+     "zottman-curl-with-dumbbells-2.webp"
+    ],
+    "source": "https://github.com/everkinetic/data/blob/446bb9a3d0c3beb6b84f7c9d77dfc8af707a2ab6/dist/png/0251-relaxation.png",
+    "author": "Everkinetic (Greg Priday)",
+    "changes": "scaled down, converted to WebP"
+   }
+  }
+ ]
+}
