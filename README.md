@@ -42,11 +42,15 @@ media, the catalogue and the credits. `find_loop.py` suggests where to cut a new
 
 ## Installing on a phone
 
-Requires Android 10 or newer. Open the latest run under
-[Actions](https://github.com/jafalter/liftplan/actions), download `liftplan-debug-apk`,
-unzip it and open the APK on the phone.
+Requires Android 10 or newer. Open the latest successful run under
+[Actions](https://github.com/jafalter/liftplan/actions), download `liftplan-apk`, unzip it and
+open the APK on the phone.
 
-Each CI build is signed with a new debug key, so uninstall the previous version first.
+New versions install over the old one and keep your data, because they are signed with a permanent
+key. Versions called `liftplan-debug-apk` were not, so uninstall those once before switching.
+
+The key is kept outside the repository. CI reads it from the secrets `SIGNING_KEYSTORE_BASE64` and
+`SIGNING_KEY_PASSWORD`. Pull requests from forks cannot read them and get a debug APK.
 
 ## Licences
 

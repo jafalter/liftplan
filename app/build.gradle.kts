@@ -20,6 +20,20 @@ android {
         versionName = "0.1.0"
     }
 
+    // Without these variables the release APK is not signed. CI sets them, see .github/workflows/ci.yml.
+    val signingKeystore = providers.environmentVariable("SIGNING_KEYSTORE").orNull
+    if (signingKeystore != null) {
+        val permanentKey = signingConfigs.create("permanent") {
+            storeFile = file(signingKeystore)
+            storePassword = providers.environmentVariable("SIGNING_KEY_PASSWORD").get()
+            keyAlias = "liftplan"
+            keyPassword = storePassword
+        }
+        buildTypes.named("release") {
+            signingConfig = permanentKey
+        }
+    }
+
     buildFeatures {
         compose = true
     }
