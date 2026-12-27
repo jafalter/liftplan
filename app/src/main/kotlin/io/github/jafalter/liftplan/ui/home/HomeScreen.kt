@@ -1,6 +1,7 @@
 package io.github.jafalter.liftplan.ui.home
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -9,6 +10,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -43,7 +46,12 @@ import kotlinx.coroutines.delay
 private const val DOUBLE_TAP_MILLIS = 500L
 
 @Composable
-fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibrary: () -> Unit) {
+fun HomeScreen(
+    training: Training,
+    onOpenExercise: (String) -> Unit,
+    onOpenLibrary: () -> Unit,
+    onOpenImport: () -> Unit
+) {
     val progress = training.progress
     val session = remember(training.plan, progress) { nextSession(training.plan, progress) }
 
@@ -54,6 +62,7 @@ fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibra
                     Icon(painterResource(R.drawable.ic_undo), stringResource(R.string.home_undo))
                 }
                 TextButton(onClick = onOpenLibrary) { Text(stringResource(R.string.library_title)) }
+                MoreMenu(onOpenImport)
             }
         },
         bottomBar = {
@@ -68,6 +77,25 @@ fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibra
                     SessionItemView(item, session, training::nameOf, onOpenExercise)
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun MoreMenu(onOpenImport: () -> Unit) {
+    var open by remember { mutableStateOf(false) }
+    Box {
+        IconButton(onClick = { open = true }) {
+            Icon(painterResource(R.drawable.ic_more), stringResource(R.string.home_more))
+        }
+        DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.import_title)) },
+                onClick = {
+                    open = false
+                    onOpenImport()
+                }
+            )
         }
     }
 }

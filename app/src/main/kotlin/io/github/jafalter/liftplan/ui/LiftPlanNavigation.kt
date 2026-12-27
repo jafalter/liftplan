@@ -12,8 +12,10 @@ import io.github.jafalter.liftplan.ui.home.HomeScreen
 import io.github.jafalter.liftplan.ui.library.CreditsScreen
 import io.github.jafalter.liftplan.ui.library.ExerciseScreen
 import io.github.jafalter.liftplan.ui.library.LibraryScreen
+import io.github.jafalter.liftplan.ui.planimport.ImportScreen
 
 private const val HOME = "home"
+private const val IMPORT = "import"
 private const val LIBRARY = "library"
 private const val CREDITS = "credits"
 private const val EXERCISE = "exercise"
@@ -28,7 +30,16 @@ fun LiftPlanNavigation(library: Library, training: Training) {
             HomeScreen(
                 training = training,
                 onOpenExercise = { entry.ifCurrent { navigation.navigate("$EXERCISE/$it") } },
-                onOpenLibrary = { entry.ifCurrent { navigation.navigate(LIBRARY) } }
+                onOpenLibrary = { entry.ifCurrent { navigation.navigate(LIBRARY) } },
+                onOpenImport = { entry.ifCurrent { navigation.navigate(IMPORT) } }
+            )
+        }
+        composable(IMPORT) { entry ->
+            ImportScreen(
+                training = training,
+                knownExercises = library.catalogue.ids,
+                onBack = { entry.ifCurrent { navigation.popBackStack() } },
+                onImported = { entry.ifCurrent { navigation.popBackStack() } }
             )
         }
         composable(LIBRARY) { entry ->

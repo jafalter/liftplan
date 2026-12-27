@@ -7,6 +7,7 @@ import io.github.jafalter.liftplan.Library
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
 import io.github.jafalter.liftplan.core.plan.readableId
 import io.github.jafalter.liftplan.core.rotation.Deload
+import io.github.jafalter.liftplan.core.rotation.PlanState
 import io.github.jafalter.liftplan.core.rotation.Progress
 import io.github.jafalter.liftplan.core.rotation.Rotation
 
@@ -30,6 +31,25 @@ class Training(private val files: TrainingFiles, private val library: Library, s
     fun startDeload(deload: Deload) = update(rotation.start(deload, progress))
 
     fun stopDeload() = update(rotation.stopDeload(progress))
+
+    /** The session that [newPlan] has at the current place. Gives null if it has none. */
+    fun placeIn(newPlan: WorkoutPlan): Place? {
+        val week = newPlan.weeks.getOrNull(progress.current.week) ?: return null
+        val session = newPlan.sessionsOf(week).getOrNull(progress.current.session) ?: return null
+        return Place(week.name, session.name)
+    }
+
+    /**
+     * Replaces the plan. One-rep maxes that the new plan does not set are kept.
+     *
+     * @param keepPlace false starts at the first session.
+     */
+    fun replacePlan(newPlan: WorkoutPlan, keepPlace: Boolean) {
+        plan = newPlan.copy(oneRepMaxKg = plan.oneRepMaxKg + newPlan.oneRepMaxKg)
+        files.savePlan(plan)
+        // The last action belongs to the old plan, so it cannot be undone any more.
+        update(Progress(current = if (keepPlace) progress.current else PlanState()))
+    }
 
     /** The name from the library, or one made from the id, so that `weighted-dip` is not shown as "Dip". */
     fun nameOf(id: String): String = library.catalogue.find(id)?.takeIf { it.id == id }?.name
@@ -73,3 +93,6 @@ class Training(private val files: TrainingFiles, private val library: Library, s
         files.saveProgress(newProgress)
     }
 }
+
+/** The names of a week and a session in it. */
+data class Place(val week: String, val session: String)

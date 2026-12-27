@@ -52,6 +52,36 @@
     <string name="home_skip">Skip</string>
     <string name="home_finished">Finished</string>
 
+    <string name="home_more">More</string>
+
+    <string name="import_title">Import plan</string>
+    <string name="import_current">Current plan: %s</string>
+    <string name="import_explanation">Choose a YAML or JSON file with a workout plan. It is checked first, and nothing changes until you confirm.</string>
+    <string name="import_choose">Choose file</string>
+    <string name="import_choose_another">Choose another file</string>
+    <string name="import_unreadable">The file cannot be opened. Please choose it again.</string>
+    <string name="import_too_big">The file is too big to be a workout plan.</string>
+    <plurals name="import_errors">
+        <item quantity="one">%d problem in the file</item>
+        <item quantity="other">%d problems in the file</item>
+    </plurals>
+    <string name="import_nothing_changed">Nothing was imported. Correct the file and choose it again.</string>
+    <plurals name="import_weeks">
+        <item quantity="one">%d week</item>
+        <item quantity="other">%d weeks</item>
+    </plurals>
+    <plurals name="import_sessions">
+        <item quantity="one">%d session</item>
+        <item quantity="other">%d sessions</item>
+    </plurals>
+    <plurals name="import_warnings">
+        <item quantity="one">%d exercise has no video or drawing:</item>
+        <item quantity="other">%d exercises have no video or drawing:</item>
+    </plurals>
+    <string name="import_keep_place">Keep my current place</string>
+    <string name="import_replaces">This replaces “%s”. One-rep maxes that the new plan does not set are kept.</string>
+    <string name="import_confirm">Use this plan</string>
+
     <string name="library_title">Exercises</string>
     <string name="library_search">Search exercises</string>
     <string name="library_clear_search">Clear search</string>

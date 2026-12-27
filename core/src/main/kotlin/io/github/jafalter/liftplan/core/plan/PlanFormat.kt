@@ -5,6 +5,9 @@ enum class PlanFormat { JSON, YAML }
 /** The `formatVersion` this app writes. It reads this one and all earlier ones. */
 const val PLAN_FORMAT_VERSION = 2
 
+/** Some Windows programs put this invisible character at the start of a file. */
+private const val BYTE_ORDER_MARK = "\uFEFF"
+
 /** @property path where the problem is, for example `weeks[0].sessions[1].name`. Empty for the file as a whole. */
 data class PlanIssue(val path: String, val message: String) {
     override fun toString() = if (path.isEmpty()) message else "$path: $message"
@@ -24,14 +27,18 @@ sealed interface PlanParseResult {
 fun parsePlan(text: String, format: PlanFormat, knownExercises: Set<String>? = null): PlanParseResult {
     val document = try {
         when (format) {
-            PlanFormat.JSON -> readJson(text)
-            PlanFormat.YAML -> readYaml(text)
+            PlanFormat.JSON -> readJson(text.removePrefix(BYTE_ORDER_MARK))
+            PlanFormat.YAML -> readYaml(text.removePrefix(BYTE_ORDER_MARK))
         }
     } catch (e: PlanSyntaxException) {
         return PlanParseResult.Failure(listOf(PlanIssue("", e.message)))
     }
     return PlanDecoder(knownExercises).decode(document)
 }
+
+/** JSON plans start with a brace. The name of a file is no help, because phones often hide or change the ending. */
+fun guessFormat(text: String): PlanFormat =
+    if (text.removePrefix(BYTE_ORDER_MARK).trimStart().startsWith('{')) PlanFormat.JSON else PlanFormat.YAML
 
 /** Writes a plan so that [parsePlan] gives back an equal one. */
 fun writePlan(plan: WorkoutPlan, format: PlanFormat): String {

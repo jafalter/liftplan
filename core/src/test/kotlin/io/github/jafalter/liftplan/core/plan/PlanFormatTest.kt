@@ -243,6 +243,15 @@ class PlanFormatTest {
         assertEquals(everyField, parse(writePlan(everyField, format), format))
     }
 
+    @ParameterizedTest
+    @EnumSource
+    fun `recognises the format, also with a byte order mark`(format: PlanFormat) {
+        val text = "\uFEFF" + sustain.getValue(format)
+        assertEquals(format, guessFormat(text))
+        assertEquals(format, guessFormat("\n  " + sustain.getValue(format)))
+        assertEquals("Sustain", parse(text, format).name)
+    }
+
     @Test
     fun `writes compact YAML without default values`() {
         val plan = WorkoutPlan(
