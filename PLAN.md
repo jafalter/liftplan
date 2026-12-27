@@ -25,7 +25,7 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 
 ## Import and export
 - One versioned schema for JSON and YAML, documented with examples in `docs/plan-format.md`.
-- Files hold the plan and custom tips; 1RMs are an optional extra on export.
+- Files hold the plan with its tips. 1RMs, edited tips and own exercises are an optional extra on export, as a backup.
 - Import checks the whole file first, names the exact field at fault, and asks before replacing a plan.
 
 ## Technical

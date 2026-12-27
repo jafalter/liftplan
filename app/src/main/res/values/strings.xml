@@ -81,7 +81,23 @@
     </plurals>
     <string name="import_keep_place">Keep my current place</string>
     <string name="import_replaces">This replaces “%s”. One-rep maxes that the new plan does not set are kept.</string>
+    <plurals name="import_own_exercises">
+        <item quantity="one">Adds %d own exercise to the library.</item>
+        <item quantity="other">Adds %d own exercises to the library.</item>
+    </plurals>
+    <plurals name="import_own_tips">
+        <item quantity="one">Replaces your tips for %d exercise.</item>
+        <item quantity="other">Replaces your tips for %d exercises.</item>
+    </plurals>
     <string name="import_confirm">Use this plan</string>
+
+    <string name="export_title">Export plan</string>
+    <string name="export_own_data">Include my own data</string>
+    <string name="export_own_data_details">One-rep maxes, edited tips and own exercises. Leave this out to share the plan.</string>
+    <string name="export_not_included">Your images and videos and your current place in the plan are not in the file.</string>
+    <string name="export_save">Save file</string>
+    <string name="export_saved">The plan was saved.</string>
+    <string name="export_failed">The file could not be saved. Please try again, or choose another place.</string>
 
     <string name="library_title">Exercises</string>
     <string name="library_search">Search exercises</string>

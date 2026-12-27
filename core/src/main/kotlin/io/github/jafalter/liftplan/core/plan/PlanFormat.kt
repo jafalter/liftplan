@@ -1,5 +1,8 @@
 package io.github.jafalter.liftplan.core.plan
 
+import io.github.jafalter.liftplan.core.library.OwnLibrary
+import io.github.jafalter.liftplan.core.library.idFrom
+
 enum class PlanFormat { JSON, YAML }
 
 /** The `formatVersion` this app writes. It reads this one and all earlier ones. */
@@ -14,7 +17,9 @@ data class PlanIssue(val path: String, val message: String) {
 }
 
 sealed interface PlanParseResult {
-    data class Success(val plan: WorkoutPlan, val warnings: List<PlanIssue>) : PlanParseResult
+    /** @property library own exercises and tips from a backup. Never has media. */
+    data class Success(val plan: WorkoutPlan, val warnings: List<PlanIssue>, val library: OwnLibrary = OwnLibrary()) :
+        PlanParseResult
 
     data class Failure(val errors: List<PlanIssue>) : PlanParseResult
 }
@@ -40,9 +45,17 @@ fun parsePlan(text: String, format: PlanFormat, knownExercises: Set<String>? = n
 fun guessFormat(text: String): PlanFormat =
     if (text.removePrefix(BYTE_ORDER_MARK).trimStart().startsWith('{')) PlanFormat.JSON else PlanFormat.YAML
 
-/** Writes a plan so that [parsePlan] gives back an equal one. */
-fun writePlan(plan: WorkoutPlan, format: PlanFormat): String {
-    val document = encodePlan(plan)
+/** A name for an exported file, for example `my-plan.yaml`. */
+fun planFileName(plan: WorkoutPlan, format: PlanFormat): String =
+    "${idFrom(plan.name).ifEmpty { "plan" }}.${format.name.lowercase()}"
+
+/**
+ * Writes a plan so that [parsePlan] gives back an equal one.
+ *
+ * @param library own exercises and tips to add as a backup. Media are left out.
+ */
+fun writePlan(plan: WorkoutPlan, format: PlanFormat, library: OwnLibrary = OwnLibrary()): String {
+    val document = encodePlan(plan, library)
     return when (format) {
         PlanFormat.JSON -> writeJson(document)
         PlanFormat.YAML -> writeYaml(document)

@@ -1,5 +1,10 @@
 package io.github.jafalter.liftplan.core.plan
 
+import io.github.jafalter.liftplan.core.library.Equipment
+import io.github.jafalter.liftplan.core.library.Exercise
+import io.github.jafalter.liftplan.core.library.Muscle
+import io.github.jafalter.liftplan.core.library.OwnLibrary
+import io.github.jafalter.liftplan.core.library.OwnMedia
 import org.junit.jupiter.api.Assertions.assertEquals
 import org.junit.jupiter.api.Assertions.assertInstanceOf
 import org.junit.jupiter.api.Assertions.assertTrue
@@ -225,6 +230,35 @@ class PlanFormatTest {
     @Test
     fun `writes version 2 as compactly as it was written by hand`() {
         assertEquals(version2, writePlan(parse(version2, PlanFormat.YAML), PlanFormat.YAML))
+    }
+
+    @ParameterizedTest
+    @EnumSource
+    fun `a backup keeps own exercises and tips`(format: PlanFormat) {
+        val plan = parse(version2, PlanFormat.YAML)
+        val library = OwnLibrary(
+            tips = mapOf("dip" to listOf("Lean: forward"), "push-up" to emptyList()),
+            exercises = listOf(
+                Exercise("rowing", "Rowing: 2 km", emptyList(), listOf(Muscle.LOWER_BACK), listOf(Equipment.OTHER)),
+                Exercise("sled", "Sled", emptyList(), emptyList(), emptyList())
+            )
+        )
+        val withMedia = library.copy(media = mapOf("dip" to OwnMedia(OwnMedia.Type.IMAGE, "x")))
+
+        val text = writePlan(plan, format, withMedia)
+        val result = parsePlan(text, format, knownExercises = setOf("dip")) as PlanParseResult.Success
+
+        assertEquals(plan, result.plan)
+        assertEquals(library, result.library)
+        assertTrue(result.warnings.none { "rowing" in it.message || "sled" in it.message })
+        assertTrue(result.warnings.any { "inchworm" in it.message })
+    }
+
+    @Test
+    fun `names the exported file after the plan`() {
+        val plan = parse(version2, PlanFormat.YAML)
+        assertEquals("new-types.yaml", planFileName(plan, PlanFormat.YAML))
+        assertEquals("plan.json", planFileName(plan.copy(name = "計画"), PlanFormat.JSON))
     }
 
     @Test

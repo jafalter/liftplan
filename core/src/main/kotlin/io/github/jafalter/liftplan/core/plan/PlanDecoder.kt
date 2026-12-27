@@ -1,5 +1,11 @@
 package io.github.jafalter.liftplan.core.plan
 
+import io.github.jafalter.liftplan.core.library.Equipment
+import io.github.jafalter.liftplan.core.library.Exercise
+import io.github.jafalter.liftplan.core.library.Muscle
+import io.github.jafalter.liftplan.core.library.OwnLibrary
+import io.github.jafalter.liftplan.core.library.jsonName
+
 private const val MAX_PERCENT = 200.0
 private const val MAX_WEIGHT_KG = 1000.0
 private const val MAX_REPS_IN_RESERVE = 10
@@ -15,6 +21,7 @@ private val TARGET_KEYS = listOf(Keys.REPS, Keys.SECONDS, Keys.METERS, Keys.TOTA
 private val LOAD_KEYS = listOf(Keys.PERCENT, Keys.KG, Keys.BAND, Keys.RM)
 
 private val VERSION_2_KEYS = setOf(
+    Keys.LIBRARY,
     Keys.ROUTINES,
     Keys.WEEK_TEMPLATES,
     Keys.TEMPLATE,
@@ -41,7 +48,9 @@ private val VERSION_2_KEYS = setOf(
  * Every problem is added to [errors] and decoding goes on with a stand-in value, so one pass finds them all. The
  * stand-ins never leave this class, because a plan is only returned when there are no errors.
  */
-internal class PlanDecoder(private val knownExercises: Set<String>?) {
+internal class PlanDecoder(knownExercises: Set<String>?) {
+    /** The exercises in the file itself are added when they are read. */
+    private val knownExercises = knownExercises?.toMutableSet()
     private val errors = mutableListOf<PlanIssue>()
     private val warnings = mutableListOf<PlanIssue>()
     private val unknownExercises = mutableSetOf<String>()
@@ -64,6 +73,8 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
             return PlanParseResult.Failure(listOf(PlanIssue(Keys.FORMAT_VERSION, message)))
         }
 
+        val library = root.optional(Keys.LIBRARY)?.let { library(it, Keys.LIBRARY) } ?: OwnLibrary()
+        library.exercises.forEach { knownExercises?.add(it.id) }
         val plan = WorkoutPlan(
             name = root.text(Keys.NAME),
             routines = root.byId(Keys.ROUTINES, ::routine),
@@ -83,7 +94,28 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
         root.rejectOthers()
         checkIsDefined(usedRoutines, plan.routines.keys, Keys.ROUTINES)
         checkIsDefined(usedTemplates, plan.weekTemplates.keys, Keys.WEEK_TEMPLATES)
-        return if (errors.isEmpty()) PlanParseResult.Success(plan, warnings) else PlanParseResult.Failure(errors)
+        if (errors.isNotEmpty()) return PlanParseResult.Failure(errors)
+        return PlanParseResult.Success(plan, warnings, library)
+    }
+
+    private fun library(value: Any?, path: String) = decodeObject(value, path) {
+        OwnLibrary(
+            exercises = byId(Keys.EXERCISES, ::ownExercise).values.toList(),
+            tips = byId(Keys.TIPS) { _, tips, tipsPath ->
+                // No tips at all is a valid choice here.
+                if (tips is List<*> && tips.isEmpty()) emptyList() else list(tips, tipsPath, ::text)
+            }
+        )
+    }
+
+    private fun ownExercise(id: String, value: Any?, path: String) = decodeObject(value, path) {
+        Exercise(
+            id = id,
+            name = text(Keys.NAME),
+            aliases = emptyList(),
+            muscles = choices<Muscle>(Keys.MUSCLES),
+            equipment = choices<Equipment>(Keys.EQUIPMENT)
+        )
     }
 
     private fun week(value: Any?, path: String) = decodeObject(value, path) {
@@ -323,6 +355,14 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
 
     private fun needsVersion2(path: String) = error(path, "needs formatVersion: 2")
 
+    private fun <E : Enum<E>> choice(value: Any?, path: String, options: Array<E>): E? {
+        val choice = options.firstOrNull { jsonName(it) == value }
+        if (choice == null) {
+            error(path, "must be ${enumerate(options.map(::jsonName), "or")}, but is ${describe(value)}")
+        }
+        return choice
+    }
+
     private fun <T> list(value: Any?, path: String, item: (Any?, String) -> T): List<T> {
         if (value is List<*> && value.isNotEmpty()) return value.mapIndexed { i, entry -> item(entry, "$path[$i]") }
         error(path, if (value is List<*>) "must not be empty" else "must be a list, but is ${describe(value)}")
@@ -394,14 +434,13 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
             return value == true
         }
 
-        inline fun <reified E : Enum<E>> choice(key: String): E? = optional(key)?.let { value ->
-            val options = enumValues<E>()
-            val choice = options.firstOrNull { encode(it) == value }
-            if (choice == null) {
-                error(pathOf(key), "must be ${enumerate(options.map(::encode), "or")}, but is ${describe(value)}")
-            }
-            choice
-        }
+        inline fun <reified E : Enum<E>> choice(key: String): E? =
+            optional(key)?.let { choice(it, pathOf(key), enumValues<E>()) }
+
+        /** An empty list if the field is missing. */
+        inline fun <reified E : Enum<E>> choices(key: String): List<E> = optional(key)?.let { value ->
+            list(value, pathOf(key)) { entry, path -> choice(entry, path, enumValues<E>()) }
+        }.orEmpty().filterNotNull().distinct()
 
         inline fun <reified E : Enum<E>> requiredChoice(key: String, standIn: E): E {
             required(key)

@@ -49,7 +49,8 @@ fun HomeScreen(
     training: Training,
     onOpenExercise: (String) -> Unit,
     onOpenLibrary: () -> Unit,
-    onOpenImport: () -> Unit
+    onOpenImport: () -> Unit,
+    onOpenExport: () -> Unit
 ) {
     val progress = training.progress
     val session = remember(training.plan, progress) { nextSession(training.plan, progress) }
@@ -61,7 +62,12 @@ fun HomeScreen(
                     Icon(painterResource(R.drawable.ic_undo), stringResource(R.string.home_undo))
                 }
                 TextButton(onClick = onOpenLibrary) { Text(stringResource(R.string.library_title)) }
-                MoreMenu(listOf(MenuEntry(stringResource(R.string.import_title), onOpenImport)))
+                MoreMenu(
+                    listOf(
+                        MenuEntry(stringResource(R.string.import_title), onOpenImport),
+                        MenuEntry(stringResource(R.string.export_title), onOpenExport)
+                    )
+                )
             }
         },
         bottomBar = {

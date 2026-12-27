@@ -114,6 +114,32 @@ class PlanValidationTest {
     }
 
     @Test
+    fun `reports a wrong library`() {
+        val library = """
+            library:
+              exercises:
+                Bad Id: { name: A }
+                clamshell: { muscles: [glutes, leg], equipment: [] }
+              tips: { dip: [""] }
+              media: {}
+        """.trimIndent()
+        val muscles = "chest, back, lower-back, traps, shoulders, biceps, triceps, forearms, core, glutes, quads, " +
+            "hamstrings, adductors, abductors or calves"
+        assertEquals(
+            listOf(
+                "library.exercises.Bad Id: must be an id such as barbell-squat, but is \"Bad Id\"",
+                "library.exercises.clamshell.name: is missing",
+                "library.exercises.clamshell.muscles[1]: must be $muscles, but is \"leg\"",
+                "library.exercises.clamshell.equipment: must not be empty",
+                "library.tips.dip[0]: must not be empty",
+                "library.media: is not a known field"
+            ),
+            errors(version2("{ routine: flow }") + "\n" + library)
+        )
+        assertEquals(listOf("library: needs formatVersion: 2"), errors(plan(extra = "library: { tips: { dip: [A] } }")))
+    }
+
+    @Test
     fun `says when a version 1 file uses something new`() {
         val path = "weeks[0].sessions[0].exercises[0].sets[0]"
         assertEquals(listOf("$path.seconds: needs formatVersion: 2"), errors(plan("{ count: 3, seconds: 30 }")))

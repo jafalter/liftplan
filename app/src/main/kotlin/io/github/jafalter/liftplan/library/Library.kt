@@ -29,7 +29,8 @@ class Library(
     /** Where the copies of your own images and videos are. */
     val mediaFolder = File(folder, "media")
 
-    private var own by mutableStateOf(file.load() ?: OwnLibrary())
+    var own by mutableStateOf(file.load() ?: OwnLibrary())
+        private set
 
     var catalogue by mutableStateOf(mergedCatalogue())
         private set
@@ -63,6 +64,17 @@ class Library(
     /** Adds one of your own exercises, or replaces the one with the same id. */
     fun saveExercise(exercise: Exercise) =
         updateExercises(own.copy(exercises = own.exercises.filter { it.id != exercise.id } + exercise))
+
+    /** Adds the exercises and tips of a backup. They replace yours for the same exercises. */
+    fun addFrom(backup: OwnLibrary) {
+        val ids = backup.exercises.map { it.id }.toSet()
+        updateExercises(
+            own.copy(
+                tips = own.tips + backup.tips,
+                exercises = own.exercises.filter { it.id !in ids } + backup.exercises
+            )
+        )
+    }
 
     /** Deletes one of your own exercises with its tips and media. */
     fun deleteExercise(id: String) {

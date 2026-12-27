@@ -177,6 +177,7 @@ An **id** consists of lowercase letters, digits and single hyphens, for example 
 | `weekTemplates` | no | [Week templates](#week-templates) by id |
 | `tips` | no | Your tips per exercise id, each a list of short texts |
 | `oneRepMaxKg` | no | Your one-rep max in kg per exercise id, above 0 and up to 1000 |
+| `library` | no | [Your own exercises and tips](#library), for a backup |
 
 ### Week
 
@@ -312,6 +313,34 @@ weeks:
   - { name: Week 3, template: rotation-x }
 ```
 
+### Library
+
+An export with your own data has this section. It changes the exercise library of the app, not only
+this plan.
+
+```yaml
+library:
+  exercises:
+    clamshell:
+      name: Clamshell
+      muscles: [glutes]
+      equipment: [band]
+  tips:
+    barbell-squat:
+      - Belt from 100 kg
+```
+
+| Field | Meaning |
+| --- | --- |
+| `exercises` | Own exercises by id. `name` is required |
+| `tips` | Edited tips by exercise id. They replace all other tips for the exercise, also those in the `tips` of the plan. An empty list means no tips |
+
+`muscles` lists the main one first: `chest`, `back`, `lower-back`, `traps`, `shoulders`, `biceps`,
+`triceps`, `forearms`, `core`, `glutes`, `quads`, `hamstrings`, `adductors`, `abductors`, `calves`.
+
+`equipment`: `barbell`, `ez-bar`, `dumbbell`, `cable`, `machine`, `smith-machine`, `bodyweight`,
+`band`, `other`.
+
 ## Deloads
 
 | | Comeback | Deload week |
@@ -332,8 +361,9 @@ Reps in reserve are not shown during a deload.
 - An exercise id that is not in the app's library gives a warning only. The exercise is imported
   and shown without a demonstration. You can add your own image or video to it in the app.
 - Tips that you edited in the app stay as they are, also if the plan has other `tips` for the same
-  exercise. "Bring back the original tips" shows those of the plan.
-- Lists must have at least one entry, and texts must not be empty.
+  exercise. Only a file with a `library` replaces them. "Bring back the original tips" shows those of the plan.
+- Lists must have at least one entry, and texts must not be empty. Only the tips in `library` can be
+  an empty list.
 
 ## Good to know
 
