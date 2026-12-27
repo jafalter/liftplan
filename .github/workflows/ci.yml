@@ -5,6 +5,10 @@ on:
     branches: [main]
   pull_request:
 
+env:
+  # The SHA-256 fingerprint of the permanent key. It is public, as every APK contains it.
+  SIGNING_CERTIFICATE: dbd82caf3385500e62eaa99fef5613147b858b35376a15b98944010a3eaf1f02
+
 permissions:
   contents: read
 
@@ -23,10 +27,28 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v6
+      # Pull requests from forks have no access to the key. They only get a debug APK.
       - name: Build, lint and test
-        run: ./gradlew build
+        env:
+          SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: |
+          if [ -n "$SIGNING_KEYSTORE_BASE64" ]; then
+            export SIGNING_KEYSTORE="$RUNNER_TEMP/signing.jks"
+            trap 'rm -f "$SIGNING_KEYSTORE"' EXIT
+            printf '%s' "$SIGNING_KEYSTORE_BASE64" | base64 --decode > "$SIGNING_KEYSTORE"
+          fi
+          ./gradlew build
+          if [ -n "$SIGNING_KEYSTORE_BASE64" ]; then
+            "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs \
+              app/build/outputs/apk/release/app-release.apk | tee signer.txt
+            grep -q "$SIGNING_CERTIFICATE" signer.txt
+            cp app/build/outputs/apk/release/app-release.apk liftplan.apk
+          else
+            cp app/build/outputs/apk/debug/app-debug.apk liftplan.apk
+          fi
       - uses: actions/upload-artifact@v7
         with:
-          name: liftplan-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          name: liftplan-apk
+          path: liftplan.apk
           if-no-files-found: error
