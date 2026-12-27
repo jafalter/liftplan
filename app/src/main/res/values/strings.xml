@@ -2,6 +2,26 @@
 <resources>
     <string name="app_name">LiftPlan</string>
     <string name="back">Back</string>
+    <string name="kg">kg</string>
+
+    <string name="home_undo">Undo last action</string>
+    <string name="home_comeback">Comeback</string>
+    <string name="home_deload_week">Deload week</string>
+    <string name="home_comeback_explanation">This session with %s%% of the usual weight. Where no weight is shown, go lighter too.</string>
+    <string name="home_deload_week_explanation">Half the sets and %s%% of the usual weight for the rest of this week. Where no weight is shown, go lighter too.</string>
+    <string name="home_planned_deload">Deload week, already lighter in your plan.</string>
+    <string name="home_optional">%s (optional)</string>
+    <string name="home_sets">%1$d × %2$d</string>
+    <plurals name="home_total_reps">
+        <item quantity="one">%d rep in total</item>
+        <item quantity="other">%d reps in total</item>
+    </plurals>
+    <string name="home_per_side">%s per side</string>
+    <string name="home_weight">%1$s kg (%2$s%%)</string>
+    <string name="home_percent">%s%% of 1RM</string>
+    <string name="home_reps_in_reserve">%s reps in reserve</string>
+    <string name="home_skip">Skip</string>
+    <string name="home_finished">Finished</string>
 
     <string name="library_title">Exercises</string>
     <string name="library_search">Search exercises</string>
@@ -18,6 +38,10 @@
     <string name="exercise_play">Play</string>
     <string name="exercise_pause">Pause</string>
     <string name="exercise_media_error">The demonstration cannot be shown.</string>
+    <string name="exercise_no_media">This exercise is not in the library, so there is no video or drawing.</string>
+    <string name="exercise_one_rep_max">One-rep max (1RM)</string>
+    <string name="exercise_one_rep_max_hint">Used to work out the kg in your plan. Saved as you type.</string>
+    <string name="exercise_one_rep_max_error">Enter a weight above 0 and up to 1000 kg.</string>
     <string name="exercise_muscles">Muscles</string>
     <string name="exercise_equipment">Equipment</string>
     <string name="exercise_tips">Tips</string>

@@ -29,6 +29,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
+    sourceSets {
+        // For the starter plan.
+        getByName("main").assets.directories.add(rootDir.resolve("examples").path)
+    }
+
     testOptions {
         unitTests.isIncludeAndroidResources = true
     }

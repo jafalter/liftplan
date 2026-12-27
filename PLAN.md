@@ -29,7 +29,7 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 - Import checks the whole file first, names the exact field at fault, and asks before replacing a plan.
 
 ## Technical
-- Kotlin, Jetpack Compose, Room, Media3, kotlinx.serialization. Android 10+. No account, no network permission.
+- Kotlin, Jetpack Compose, kotlinx.serialization. The plan, 1RMs and progress are saved as small JSON files. Android 10+. No account, no network permission.
 - Rotation, deload and kg logic live in a pure Kotlin module with unit tests.
 - Code is MIT; media stays CC BY-SA 4.0. APKs are published on GitHub Releases.
 

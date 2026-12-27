@@ -1,21 +1,16 @@
 package io.github.jafalter.liftplan
 
-import android.graphics.Bitmap
 import android.provider.Settings
-import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
-import java.io.File
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -35,20 +30,22 @@ class LibraryTest {
     val compose = createAndroidComposeRule<MainActivity>()
 
     @Before
-    fun waitForLibrary() {
+    fun openLibrary() {
+        compose.waitUntilExactlyOneExists(hasText("Exercises"), timeoutMillis = 10_000)
+        compose.onNodeWithText("Exercises").performClick()
         compose.waitUntilExactlyOneExists(hasText("318 exercises"), timeoutMillis = 10_000)
     }
 
     @Test
     fun `search, open an exercise and go back`() {
-        save("library")
+        compose.save("library")
         compose.onNodeWithText("Search exercises").performTextInput("bench barbell press")
         compose.onNodeWithText("Barbell bench press").performClick()
 
         compose.onNodeWithText("Chest, Triceps, Shoulders").assertIsDisplayed()
         compose.onNodeWithText("Keep both feet planted and push through the floor").assertIsDisplayed()
         compose.onNodeWithContentDescription("Demonstration of Barbell bench press").assertIsDisplayed()
-        save("exercise-video")
+        compose.save("exercise-video")
 
         compose.onNodeWithContentDescription("Back").performClick()
         compose.onNodeWithText("bench barbell press").assertIsDisplayed()
@@ -69,7 +66,7 @@ class LibraryTest {
         compose.onNodeWithText("Barbell").performClick()
 
         compose.onNodeWithText("Standing barbell calf raise").assertIsDisplayed()
-        save("library-filtered")
+        compose.save("library-filtered")
 
         compose.onNodeWithText("Search exercises").performTextInput("nonsense")
         compose.onNodeWithText("No exercise matches your search.").assertIsDisplayed()
@@ -90,24 +87,17 @@ class LibraryTest {
 
         compose.onNodeWithText("Start each rep from a full hang").assertIsDisplayed()
         Thread.sleep(500)
-        save("exercise-drawing-dark")
+        compose.save("exercise-drawing-dark")
     }
 
     @Test
     fun `every exercise is credited`() {
         compose.onNodeWithContentDescription("Credits").performClick()
         compose.onNodeWithText("Read the licence").assertIsDisplayed()
-        save("credits")
+        compose.save("credits")
         val app = RuntimeEnvironment.getApplication() as LiftPlanApplication
         for (exercise in app.library.catalogue.exercises) {
             compose.onNode(hasScrollToNodeAction()).performScrollToNode(hasText(exercise.name))
         }
-    }
-
-    private fun save(name: String) {
-        compose.waitForIdle()
-        val file = File("build/screens/$name.png").apply { parentFile?.mkdirs() }
-        val picture = compose.onRoot().captureToImage().asAndroidBitmap()
-        file.outputStream().use { picture.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 }

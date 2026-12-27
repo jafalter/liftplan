@@ -9,6 +9,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.ui.Modifier
+import io.github.jafalter.liftplan.training.Training
 import io.github.jafalter.liftplan.ui.LiftPlanNavigation
 import io.github.jafalter.liftplan.ui.LiftPlanTheme
 import kotlinx.coroutines.Dispatchers
@@ -22,10 +23,10 @@ class MainActivity : ComponentActivity() {
         setContent {
             LiftPlanTheme {
                 Surface(Modifier.fillMaxSize()) {
-                    val library by produceState<Library?>(null) {
-                        value = withContext(Dispatchers.IO) { app.library }
+                    val training by produceState<Training?>(null) {
+                        value = withContext(Dispatchers.IO) { app.training }
                     }
-                    library?.let { LiftPlanNavigation(it) }
+                    training?.let { LiftPlanNavigation(app.library, it) }
                 }
             }
         }
