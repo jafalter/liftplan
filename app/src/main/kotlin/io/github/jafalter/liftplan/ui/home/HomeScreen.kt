@@ -1,7 +1,7 @@
 package io.github.jafalter.liftplan.ui.home
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -10,10 +10,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.Button
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -29,19 +30,13 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import io.github.jafalter.liftplan.R
-import io.github.jafalter.liftplan.core.plan.ExerciseSet
-import io.github.jafalter.liftplan.core.plan.FixedSets
-import io.github.jafalter.liftplan.core.plan.TotalReps
 import io.github.jafalter.liftplan.core.rotation.Deload
-import io.github.jafalter.liftplan.core.rotation.NextExercise
 import io.github.jafalter.liftplan.core.rotation.NextSession
-import io.github.jafalter.liftplan.core.rotation.NextSet
 import io.github.jafalter.liftplan.core.rotation.nextSession
 import io.github.jafalter.liftplan.training.Training
 import io.github.jafalter.liftplan.ui.ScreenTitleBar
@@ -51,7 +46,12 @@ import kotlinx.coroutines.delay
 private const val DOUBLE_TAP_MILLIS = 500L
 
 @Composable
-fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibrary: () -> Unit) {
+fun HomeScreen(
+    training: Training,
+    onOpenExercise: (String) -> Unit,
+    onOpenLibrary: () -> Unit,
+    onOpenImport: () -> Unit
+) {
     val progress = training.progress
     val session = remember(training.plan, progress) { nextSession(training.plan, progress) }
 
@@ -62,6 +62,7 @@ fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibra
                     Icon(painterResource(R.drawable.ic_undo), stringResource(R.string.home_undo))
                 }
                 TextButton(onClick = onOpenLibrary) { Text(stringResource(R.string.library_title)) }
+                MoreMenu(onOpenImport)
             }
         },
         bottomBar = {
@@ -72,14 +73,29 @@ fun HomeScreen(training: Training, onOpenExercise: (String) -> Unit, onOpenLibra
         key(progress.current.week, progress.current.session) {
             LazyColumn(Modifier.fillMaxWidth().padding(innerPadding)) {
                 item { SessionHeader(session, training) }
-                items(session.exercises) { exercise ->
-                    ExerciseItem(
-                        name = training.nameOf(exercise.exercise),
-                        exercise = exercise,
-                        onClick = { onOpenExercise(exercise.exercise) }
-                    )
+                items(session.session.exercises) { item ->
+                    SessionItemView(item, session, training::nameOf, onOpenExercise)
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun MoreMenu(onOpenImport: () -> Unit) {
+    var open by remember { mutableStateOf(false) }
+    Box {
+        IconButton(onClick = { open = true }) {
+            Icon(painterResource(R.drawable.ic_more), stringResource(R.string.home_more))
+        }
+        DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
+            DropdownMenuItem(
+                text = { Text(stringResource(R.string.import_title)) },
+                onClick = {
+                    open = false
+                    onOpenImport()
+                }
+            )
         }
     }
 }
@@ -91,7 +107,9 @@ private fun SessionHeader(session: NextSession, training: Training) {
         verticalArrangement = Arrangement.spacedBy(4.dp)
     ) {
         Text(session.weekName, style = MaterialTheme.typography.titleMedium)
-        Text(session.sessionName, Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
+        Text(session.session.name, Modifier.semantics { heading() }, style = MaterialTheme.typography.headlineMedium)
+        val details = describe(session.session)
+        if (details.isNotEmpty()) Text(details, style = MaterialTheme.typography.bodyMedium)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             DeloadChip(stringResource(R.string.home_comeback), Deload.COMEBACK, session.deload, training)
             DeloadChip(stringResource(R.string.home_deload_week), Deload.WEEK, session.deload, training)
@@ -114,48 +132,6 @@ private fun DeloadChip(label: String, deload: Deload, active: Deload?, training:
         label = { Text(label) },
         enabled = training.canStart(deload)
     )
-}
-
-@Composable
-private fun ExerciseItem(name: String, exercise: NextExercise, onClick: () -> Unit) {
-    ListItem(
-        supportingContent = {
-            Column {
-                for (set in exercise.sets) Text(describe(set, exercise.perSide))
-                exercise.note?.let { Text(it) }
-            }
-        },
-        modifier = Modifier.clickable(onClick = onClick)
-    ) {
-        Text(if (exercise.optional) stringResource(R.string.home_optional, name) else name)
-    }
-}
-
-@Composable
-private fun describe(next: NextSet, perSide: Boolean): String {
-    val set = next.set
-    val reps = when (set) {
-        is FixedSets -> stringResource(R.string.home_sets, set.count, set.reps)
-        is TotalReps -> pluralStringResource(R.plurals.home_total_reps, set.totalReps, set.totalReps)
-    }
-    return listOfNotNull(
-        if (perSide) stringResource(R.string.home_per_side, reps) else reps,
-        describeWeight(set, next.weightKg),
-        set.rir?.let {
-            val range = if (it.min == it.max) "${it.min}" else "${it.min}–${it.max}"
-            stringResource(R.string.home_reps_in_reserve, range)
-        }
-    ).joinToString(" · ")
-}
-
-@Composable
-private fun describeWeight(set: ExerciseSet, weightKg: Double?): String? {
-    val percent = formatNumber(set.percent ?: return null)
-    return if (weightKg == null) {
-        stringResource(R.string.home_percent, percent)
-    } else {
-        stringResource(R.string.home_weight, formatNumber(weightKg), percent)
-    }
 }
 
 @Composable

@@ -1,10 +1,12 @@
 package io.github.jafalter.liftplan.core.rotation
 
-import io.github.jafalter.liftplan.core.plan.FixedSets
+import io.github.jafalter.liftplan.core.plan.ExerciseSet
 import io.github.jafalter.liftplan.core.plan.PlanFormat
 import io.github.jafalter.liftplan.core.plan.PlanParseResult
 import io.github.jafalter.liftplan.core.plan.PlannedExercise
+import io.github.jafalter.liftplan.core.plan.Reps
 import io.github.jafalter.liftplan.core.plan.Session
+import io.github.jafalter.liftplan.core.plan.Sets
 import io.github.jafalter.liftplan.core.plan.Week
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
 import io.github.jafalter.liftplan.core.plan.parsePlan
@@ -18,7 +20,10 @@ class RotationTest {
     private fun week(sessions: Int, deload: Boolean = false) = Week(
         name = "Week",
         sessions = List(sessions) {
-            Session("Lift ${it + 1}", listOf(PlannedExercise("barbell-squat", listOf(FixedSets(3, 5)))))
+            Session(
+                "Lift ${it + 1}",
+                listOf(PlannedExercise("barbell-squat", Sets(listOf(ExerciseSet(Reps(5), count = 3)))))
+            )
         },
         deload = deload
     )
@@ -37,7 +42,7 @@ class RotationTest {
 
         val visited = generateSequence(Progress(), rotation::advance).take(25)
             .map { nextSession(plan, it) }
-            .map { it.weekName to it.sessionName }
+            .map { it.weekName to it.session.name }
             .toList()
 
         assertEquals(expected + expected.first(), visited)
@@ -115,6 +120,16 @@ class RotationTest {
         assertEquals(PlanState(2, 1), rotation.locate(PlanState(2, 1, Deload.WEEK)))
         assertEquals(PlanState(1, 1), rotation.advance(at(1, 2)).current)
         assertEquals(PlanState(0, 0), rotation.undo(Progress(PlanState(0, 1), PlanState(5, 0))).current)
+    }
+
+    @Test
+    fun `works through weeks that use a template`() {
+        val template = Week(name = "Week", template = "x")
+        val plan =
+            WorkoutPlan("Test", listOf(template, week(1), template), weekTemplates = mapOf("x" to week(2).sessions))
+        val visited = generateSequence(Progress(), Rotation(plan)::advance).take(6).map { it.current }.toList()
+        val expected = listOf(0 to 0, 0 to 1, 1 to 0, 2 to 0, 2 to 1, 0 to 0).map { PlanState(it.first, it.second) }
+        assertEquals(expected, visited)
     }
 
     @Test

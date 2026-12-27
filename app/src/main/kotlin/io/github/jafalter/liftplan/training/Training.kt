@@ -5,7 +5,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import io.github.jafalter.liftplan.Library
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
+import io.github.jafalter.liftplan.core.plan.readableId
 import io.github.jafalter.liftplan.core.rotation.Deload
+import io.github.jafalter.liftplan.core.rotation.PlanState
 import io.github.jafalter.liftplan.core.rotation.Progress
 import io.github.jafalter.liftplan.core.rotation.Rotation
 
@@ -30,9 +32,28 @@ class Training(private val files: TrainingFiles, private val library: Library, s
 
     fun stopDeload() = update(rotation.stopDeload(progress))
 
+    /** The session that [newPlan] has at the current place. Gives null if it has none. */
+    fun placeIn(newPlan: WorkoutPlan): Place? {
+        val week = newPlan.weeks.getOrNull(progress.current.week) ?: return null
+        val session = newPlan.sessionsOf(week).getOrNull(progress.current.session) ?: return null
+        return Place(week.name, session.name)
+    }
+
+    /**
+     * Replaces the plan. One-rep maxes that the new plan does not set are kept.
+     *
+     * @param keepPlace false starts at the first session.
+     */
+    fun replacePlan(newPlan: WorkoutPlan, keepPlace: Boolean) {
+        plan = newPlan.copy(oneRepMaxKg = plan.oneRepMaxKg + newPlan.oneRepMaxKg)
+        files.savePlan(plan)
+        // The last action belongs to the old plan, so it cannot be undone any more.
+        update(Progress(current = if (keepPlace) progress.current else PlanState()))
+    }
+
     /** The name from the library, or one made from the id, so that `weighted-dip` is not shown as "Dip". */
     fun nameOf(id: String): String = library.catalogue.find(id)?.takeIf { it.id == id }?.name
-        ?: id.replace('-', ' ').replaceFirstChar(Char::uppercase)
+        ?: readableId(id)
 
     /** The tips from the plan first, then the starter tips. */
     fun tipsFor(id: String): List<String> {
@@ -43,7 +64,7 @@ class Training(private val files: TrainingFiles, private val library: Library, s
     /** True if the plan has a set of this exercise with a percentage of the one-rep max. */
     fun usesOneRepMax(id: String): Boolean {
         val ids = planIdsFor(id)
-        return plannedExercises().any { it.exercise in ids && it.sets.any { set -> set.percent != null } }
+        return plan.allExercises().any { it.exercise in ids && it.usesOneRepMax }
     }
 
     fun oneRepMaxKg(id: String): Double? = planIdsFor(id).firstNotNullOfOrNull { plan.oneRepMaxKg[it] }
@@ -61,11 +82,9 @@ class Training(private val files: TrainingFiles, private val library: Library, s
      * for example `dip` and `weighted-dip`.
      */
     private fun planIdsFor(id: String): Set<String> {
-        val planIds = plannedExercises().map { it.exercise }.toSet()
+        val planIds = plan.allExercises().map { it.exercise }.toSet()
         return if (id in planIds) setOf(id) else planIds.filter { libraryId(it) == libraryId(id) }.toSet()
     }
-
-    private fun plannedExercises() = plan.weeks.flatMap { it.sessions }.flatMap { it.exercises }
 
     private fun libraryId(id: String) = library.catalogue.find(id)?.id ?: id
 
@@ -74,3 +93,6 @@ class Training(private val files: TrainingFiles, private val library: Library, s
         files.saveProgress(newProgress)
     }
 }
+
+/** The names of a week and a session in it. */
+data class Place(val week: String, val session: String)

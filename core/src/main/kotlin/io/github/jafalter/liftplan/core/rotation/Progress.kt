@@ -26,7 +26,7 @@ data class Progress(val current: PlanState = PlanState(), val previous: PlanStat
  */
 class Rotation(private val plan: WorkoutPlan) {
     init {
-        require(plan.weeks.isNotEmpty() && plan.weeks.all { it.sessions.isNotEmpty() }) {
+        require(plan.weeks.isNotEmpty() && plan.weeks.all { plan.sessionsOf(it).isNotEmpty() }) {
             "The plan needs at least one week, and a session in every week"
         }
     }
@@ -34,7 +34,7 @@ class Rotation(private val plan: WorkoutPlan) {
     /** Moves on after a session was finished or skipped. */
     fun advance(progress: Progress): Progress {
         val state = locate(progress.current)
-        val next = if (state.session < plan.weeks[state.week].sessions.lastIndex) {
+        val next = if (state.session < plan.sessionsOf(plan.weeks[state.week]).lastIndex) {
             state.copy(session = state.session + 1, deload = state.deload.takeIf { it == Deload.WEEK })
         } else {
             PlanState(week = (state.week + 1) % plan.weeks.size)
@@ -60,7 +60,7 @@ class Rotation(private val plan: WorkoutPlan) {
     /** Makes sure that [state] points to a session that exists. */
     internal fun locate(state: PlanState): PlanState {
         val week = plan.weeks.getOrNull(state.week) ?: return PlanState()
-        val located = if (state.session in week.sessions.indices) state else PlanState(week = state.week)
+        val located = if (state.session in plan.sessionsOf(week).indices) state else PlanState(week = state.week)
         return if (week.deload && located.deload == Deload.WEEK) located.copy(deload = null) else located
     }
 
