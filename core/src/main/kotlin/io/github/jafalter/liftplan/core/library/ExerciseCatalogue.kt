@@ -31,6 +31,7 @@ enum class Equipment { BARBELL, EZ_BAR, DUMBBELL, CABLE, MACHINE, SMITH_MACHINE,
 /**
  * @property aliases other ids for the same exercise, for example `weighted-dip` for `dip`.
  * @property muscles the main muscle first.
+ * @property media null for an exercise that does not come with the app.
  */
 data class Exercise(
     val id: String,
@@ -38,7 +39,7 @@ data class Exercise(
     val aliases: List<String>,
     val muscles: List<Muscle>,
     val equipment: List<Equipment>,
-    val media: Media
+    val media: Media? = null
 )
 
 /** Media files with the credit that their licence, CC BY-SA 4.0, asks for. */
@@ -47,7 +48,7 @@ data class Media(val type: Type, val files: List<String>, val source: String, va
     enum class Type { VIDEO, DRAWING }
 }
 
-/** The exercises that come with the app. */
+/** Finds exercises by id and by search. */
 class ExerciseCatalogue(val exercises: List<Exercise>) {
     private val byId = buildMap {
         for (exercise in exercises) {
@@ -82,36 +83,40 @@ class ExerciseCatalogue(val exercises: List<Exercise>) {
     }
 }
 
-private fun parseExercise(json: JsonObject): Exercise {
-    val media = json.getValue("media").jsonObject
+internal fun parseExercise(json: JsonObject): Exercise {
+    val media = json["media"]?.jsonObject
     return Exercise(
         id = json.text("id"),
         name = json.text("name"),
         aliases = json.list("aliases") { it.jsonPrimitive.content },
         muscles = json.list("muscles") { Muscle.valueOf(enumName(it.jsonPrimitive.content)) },
         equipment = json.list("equipment") { Equipment.valueOf(enumName(it.jsonPrimitive.content)) },
-        media = Media(
-            type = Media.Type.valueOf(enumName(media.text("type"))),
-            files = media.list("files") { it.jsonPrimitive.content },
-            source = media.text("source"),
-            author = media.text("author"),
-            changes = media.text("changes")
-        )
+        media = media?.let {
+            Media(
+                type = Media.Type.valueOf(enumName(it.text("type"))),
+                files = it.list("files") { file -> file.jsonPrimitive.content },
+                source = it.text("source"),
+                author = it.text("author"),
+                changes = it.text("changes")
+            )
+        }
     )
 }
 
-private fun JsonObject.text(key: String) = getValue(key).jsonPrimitive.content
+internal fun JsonObject.text(key: String) = getValue(key).jsonPrimitive.content
 
 private fun <T> JsonObject.list(key: String, item: (JsonElement) -> T) = getValue(key).jsonArray.map(item)
 
-private fun enumName(text: String) = text.uppercase().replace('-', '_')
+internal fun enumName(text: String) = text.uppercase().replace('-', '_')
 
-private val ACCENTS = Regex("\\p{Mn}+")
+internal val ACCENTS = Regex("\\p{Mn}+")
 
 /** Makes "Pull-up" and "pull up", or "plié" and "plie", the same. */
 private fun simplify(text: String) =
     Normalizer.normalize(text, Normalizer.Form.NFD).replace(ACCENTS, "").lowercase().replace('-', ' ')
 
 /** Reads the starter tips: a list of short texts per exercise id. */
-fun parseTips(json: String): Map<String, List<String>> = Json.parseToJsonElement(json).jsonObject
-    .mapValues { (_, tips) -> tips.jsonArray.map { it.jsonPrimitive.content } }
+fun parseTips(json: String): Map<String, List<String>> = parseTips(Json.parseToJsonElement(json).jsonObject)
+
+internal fun parseTips(json: JsonObject): Map<String, List<String>> =
+    json.mapValues { (_, tips) -> tips.jsonArray.map { it.jsonPrimitive.content } }

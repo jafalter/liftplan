@@ -3,20 +3,20 @@ package io.github.jafalter.liftplan.training
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
-import io.github.jafalter.liftplan.Library
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
 import io.github.jafalter.liftplan.core.plan.readableId
 import io.github.jafalter.liftplan.core.rotation.Deload
 import io.github.jafalter.liftplan.core.rotation.PlanState
 import io.github.jafalter.liftplan.core.rotation.Progress
 import io.github.jafalter.liftplan.core.rotation.Rotation
+import io.github.jafalter.liftplan.library.Library
 
 /** The current plan and where you are in it. Every change is saved right away. */
 class Training(private val files: TrainingFiles, private val library: Library, starterPlan: () -> WorkoutPlan) {
-    var plan by mutableStateOf(files.loadPlan() ?: starterPlan())
+    var plan by mutableStateOf(files.plan.load() ?: starterPlan())
         private set
 
-    var progress by mutableStateOf(files.loadProgress() ?: Progress())
+    var progress by mutableStateOf(files.progress.load() ?: Progress())
         private set
 
     private val rotation get() = Rotation(plan)
@@ -46,7 +46,7 @@ class Training(private val files: TrainingFiles, private val library: Library, s
      */
     fun replacePlan(newPlan: WorkoutPlan, keepPlace: Boolean) {
         plan = newPlan.copy(oneRepMaxKg = plan.oneRepMaxKg + newPlan.oneRepMaxKg)
-        files.savePlan(plan)
+        files.plan.save(plan)
         // The last action belongs to the old plan, so it cannot be undone any more.
         update(Progress(current = if (keepPlace) progress.current else PlanState()))
     }
@@ -55,11 +55,22 @@ class Training(private val files: TrainingFiles, private val library: Library, s
     fun nameOf(id: String): String = library.catalogue.find(id)?.takeIf { it.id == id }?.name
         ?: readableId(id)
 
-    /** The tips from the plan first, then the starter tips. */
-    fun tipsFor(id: String): List<String> {
-        val starterTips = library.tips[libraryId(id)].orEmpty()
-        return (planIdsFor(id).flatMap { plan.tips[it].orEmpty() } + starterTips).distinct()
+    /** Your own tips, or else the original ones. */
+    fun tipsFor(id: String): List<String> = library.ownTipsFor(id) ?: originalTipsFor(id)
+
+    fun hasOwnTips(id: String): Boolean = library.ownTipsFor(id) != null
+
+    /** Empty tips are left out. */
+    fun setTips(id: String, tips: List<String>) {
+        val filled = tips.map { it.trim() }.filter { it.isNotEmpty() }
+        library.setOwnTips(id, filled.takeIf { it != originalTipsFor(id) })
     }
+
+    fun resetTips(id: String) = library.setOwnTips(id, null)
+
+    /** The tips from the plan first, then the starter tips. */
+    private fun originalTipsFor(id: String): List<String> =
+        (planIdsFor(id).flatMap { plan.tips[it].orEmpty() } + library.starterTipsFor(id)).distinct()
 
     /** True if the plan has a set of this exercise with a percentage of the one-rep max. */
     fun usesOneRepMax(id: String): Boolean {
@@ -74,7 +85,7 @@ class Training(private val files: TrainingFiles, private val library: Library, s
         val ids = planIdsFor(id)
         val others = plan.oneRepMaxKg - ids
         plan = plan.copy(oneRepMaxKg = if (weightKg == null) others else others + ids.associateWith { weightKg })
-        files.savePlan(plan)
+        files.plan.save(plan)
     }
 
     /**
@@ -83,14 +94,12 @@ class Training(private val files: TrainingFiles, private val library: Library, s
      */
     private fun planIdsFor(id: String): Set<String> {
         val planIds = plan.allExercises().map { it.exercise }.toSet()
-        return if (id in planIds) setOf(id) else planIds.filter { libraryId(it) == libraryId(id) }.toSet()
+        return if (id in planIds) setOf(id) else planIds.filter { library.mainId(it) == library.mainId(id) }.toSet()
     }
-
-    private fun libraryId(id: String) = library.catalogue.find(id)?.id ?: id
 
     private fun update(newProgress: Progress) {
         progress = newProgress
-        files.saveProgress(newProgress)
+        files.progress.save(newProgress)
     }
 }
 

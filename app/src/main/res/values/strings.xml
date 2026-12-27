@@ -2,6 +2,8 @@
 <resources>
     <string name="app_name">LiftPlan</string>
     <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="more">More</string>
     <string name="kg">kg</string>
 
     <string name="home_undo">Undo last action</string>
@@ -52,7 +54,6 @@
     <string name="home_skip">Skip</string>
     <string name="home_finished">Finished</string>
 
-    <string name="home_more">More</string>
 
     <string name="import_title">Import plan</string>
     <string name="import_current">Current plan: %s</string>
@@ -97,15 +98,47 @@
     <string name="exercise_play">Play</string>
     <string name="exercise_pause">Pause</string>
     <string name="exercise_media_error">The demonstration cannot be shown.</string>
-    <string name="exercise_no_media">This exercise is not in the library, so there is no video or drawing.</string>
+    <string name="exercise_not_in_library">This exercise is not in the library, so there is no video or drawing.</string>
+    <string name="exercise_no_media">There is no video or drawing yet.</string>
+    <string name="exercise_media_own">Your own image or video</string>
+    <string name="exercise_media_add">Add image or video</string>
+    <string name="exercise_media_replace">Use my own image or video</string>
+    <string name="exercise_media_remove">Remove my image or video</string>
+    <string name="exercise_media_remove_question">Remove your image or video? The app deletes its copy. The original in your gallery stays.</string>
+    <string name="exercise_media_remove_confirm">Remove</string>
+    <string name="exercise_media_copying">Copying…</string>
+    <string name="exercise_media_too_big">The file is bigger than 200 MB. Please choose a smaller one.</string>
+    <string name="exercise_media_unusable">This file cannot be used. Please choose another image or video.</string>
+    <string name="exercise_add_to_library">Add to library</string>
+    <string name="exercise_edit">Edit exercise</string>
     <string name="exercise_one_rep_max">One-rep max (1RM)</string>
     <string name="exercise_one_rep_max_hint">Used to work out the kg in your plan. Saved as you type.</string>
     <string name="exercise_one_rep_max_error">Enter a weight above 0 and up to 1000 kg.</string>
     <string name="exercise_muscles">Muscles</string>
     <string name="exercise_equipment">Equipment</string>
     <string name="exercise_tips">Tips</string>
+    <string name="exercise_edit_tips">Edit tips</string>
     <string name="exercise_no_tips">No tips yet.</string>
     <string name="exercise_credit">Media: %1$s, CC BY-SA 4.0</string>
+
+    <string name="tips_title">Edit tips</string>
+    <string name="tips_label">Tip %d</string>
+    <string name="tips_add">Add tip</string>
+    <string name="tips_move_up">Move tip %d up</string>
+    <string name="tips_move_down">Move tip %d down</string>
+    <string name="tips_delete">Delete tip %d</string>
+    <string name="tips_reset">Bring back the original tips</string>
+    <string name="tips_reset_question">Bring back the original tips? Your changes to these tips will be lost.</string>
+    <string name="tips_reset_confirm">Bring back</string>
+
+    <string name="form_title_new">Add exercise</string>
+    <string name="form_title_edit">Edit exercise</string>
+    <string name="form_name">Name</string>
+    <string name="form_id">Id for plan files: %s</string>
+    <string name="form_save">Save</string>
+    <string name="form_delete">Delete exercise</string>
+    <string name="form_delete_question">Delete “%s” with its tips and your image or video?</string>
+    <string name="form_delete_confirm">Delete</string>
 
     <string name="credits_title">Credits</string>
     <string name="credits_intro">All videos and drawings are licensed under CC BY-SA 4.0. Tap an entry to see the original.</string>

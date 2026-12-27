@@ -330,7 +330,9 @@ Reps in reserve are not shown during a deload.
   `weeks[0].sessions[1].exercises[2].sets[0].reps: is missing`.
 - Field names that are not listed here are errors, so that typing mistakes are noticed.
 - An exercise id that is not in the app's library gives a warning only. The exercise is imported
-  and shown without a demonstration.
+  and shown without a demonstration. You can add your own image or video to it in the app.
+- Tips that you edited in the app stay as they are, also if the plan has other `tips` for the same
+  exercise. "Bring back the original tips" shows those of the plan.
 - Lists must have at least one entry, and texts must not be empty.
 
 ## Good to know

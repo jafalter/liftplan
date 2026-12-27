@@ -17,13 +17,13 @@ class ExerciseCatalogueTest {
 
     @Test
     fun `every media file exists and is used once`() {
-        val listed = catalogue.exercises.flatMap { it.media.files }
+        val listed = catalogue.exercises.flatMap { it.media?.files.orEmpty() }
         val existing = folder.list().orEmpty().toList() - "catalogue.json"
         assertEquals(existing.sorted(), listed.sorted())
         assertTrue(existing.all { File(folder, it).length() > 0 })
         for (exercise in catalogue.exercises) {
-            val expected = if (exercise.media.type == Media.Type.VIDEO) 1 else 2
-            assertEquals(expected, exercise.media.files.size, exercise.id)
+            val expected = if (exercise.media?.type == Media.Type.VIDEO) 1 else 2
+            assertEquals(expected, exercise.media?.files.orEmpty().size, exercise.id)
         }
     }
 
@@ -31,7 +31,7 @@ class ExerciseCatalogueTest {
     fun `every media file is credited`() {
         val licences = File(System.getProperty("liftplan.root"), "MEDIA_LICENSES.md").readText()
         for (exercise in catalogue.exercises) {
-            val media = exercise.media
+            val media = checkNotNull(exercise.media)
             assertTrue(media.author.isNotBlank() && media.changes.isNotBlank(), exercise.id)
             assertTrue(media.source.startsWith("https://"), exercise.id)
             for (file in media.files) {

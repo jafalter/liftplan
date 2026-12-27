@@ -39,25 +39,28 @@ fun CreditsScreen(exercises: List<Exercise>, onBack: () -> Unit) {
                     Text(stringResource(R.string.credits_license))
                 }
             }
-            credits(R.string.credits_videos, exercises.filter { it.media.type == Media.Type.VIDEO }, openLink)
-            credits(R.string.credits_drawings, exercises.filter { it.media.type == Media.Type.DRAWING }, openLink)
+            val credited = exercises.mapNotNull { exercise -> exercise.media?.let { Credit(exercise, it) } }
+            credits(R.string.credits_videos, credited.filter { it.media.type == Media.Type.VIDEO }, openLink)
+            credits(R.string.credits_drawings, credited.filter { it.media.type == Media.Type.DRAWING }, openLink)
         }
     }
 }
 
-private fun LazyListScope.credits(@StringRes title: Int, exercises: List<Exercise>, openLink: (String) -> Unit) {
+private data class Credit(val exercise: Exercise, val media: Media)
+
+private fun LazyListScope.credits(@StringRes title: Int, credits: List<Credit>, openLink: (String) -> Unit) {
     item {
         Column(Modifier.padding(16.dp)) {
             Text(stringResource(title), style = MaterialTheme.typography.titleMedium)
-            for (changes in exercises.map { it.media.changes }.distinct()) {
+            for (changes in credits.map { it.media.changes }.distinct()) {
                 Text(stringResource(R.string.credits_changes, changes), style = MaterialTheme.typography.bodySmall)
             }
         }
     }
-    items(exercises, key = { it.id }) { exercise ->
+    items(credits, key = { it.exercise.id }) { (exercise, media) ->
         ListItem(
-            supportingContent = { Text(exercise.media.author) },
-            modifier = Modifier.clickable { openLink(exercise.media.source) }
+            supportingContent = { Text(media.author) },
+            modifier = Modifier.clickable { openLink(media.source) }
         ) {
             Text(exercise.name)
         }
