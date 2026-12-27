@@ -20,8 +20,17 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      signed: ${{ steps.build.outputs.signed }}
     steps:
       - uses: actions/checkout@v7
+      - name: Check that the version has release notes
+        id: version
+        run: |
+          version=$(sed -n 's/^val appVersion = "\(.*\)"$/\1/p' app/build.gradle.kts)
+          tools/release_notes.sh "$version"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
@@ -29,6 +38,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v6
       # Pull requests from forks have no access to the key. They only get a debug APK.
       - name: Build, lint and test
+        id: build
         env:
           SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
           SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
@@ -44,6 +54,7 @@ jobs:
               app/build/outputs/apk/release/app-release.apk | tee signer.txt
             grep -q "$SIGNING_CERTIFICATE" signer.txt
             cp app/build/outputs/apk/release/app-release.apk liftplan.apk
+            echo "signed=true" >> "$GITHUB_OUTPUT"
           else
             cp app/build/outputs/apk/debug/app-debug.apk liftplan.apk
           fi
@@ -52,3 +63,33 @@ jobs:
           name: liftplan-apk
           path: liftplan.apk
           if-no-files-found: error
+
+  # Publishes a version once, when it reaches main for the first time.
+  release:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.signed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ needs.build.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check if the version is already released
+        id: existing
+        run: |
+          released=$(gh release list --limit 1000 --json tagName --jq "any(.tagName == \"v$VERSION\")")
+          echo "released=$released" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v8
+        if: steps.existing.outputs.released == 'false'
+        with:
+          name: liftplan-apk
+      - name: Publish the release
+        if: steps.existing.outputs.released == 'false'
+        run: |
+          mv liftplan.apk "liftplan-$VERSION.apk"
+          tools/release_notes.sh "$VERSION" > notes.md
+          gh release create "v$VERSION" "liftplan-$VERSION.apk" \
+            --target "$GITHUB_SHA" --title "LiftPlan $VERSION" --notes-file notes.md
