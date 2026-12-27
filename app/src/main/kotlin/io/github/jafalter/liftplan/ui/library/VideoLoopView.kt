@@ -9,10 +9,19 @@ import android.view.Surface
 import android.view.TextureView
 import java.io.IOException
 
-/** Plays a silent video from the app's assets in an endless loop. */
+/**
+ * Plays a video in an endless loop and without sound.
+ *
+ * @param setSource gives the player its file.
+ * @param onSize gets the width divided by the height, once it is known.
+ */
 @SuppressLint("ViewConstructor")
-class VideoLoopView(context: Context, private val asset: String, private val onError: () -> Unit) :
-    TextureView(context),
+class VideoLoopView(
+    context: Context,
+    private val setSource: (MediaPlayer) -> Unit,
+    private val onSize: (Float) -> Unit,
+    private val onError: () -> Unit
+) : TextureView(context),
     TextureView.SurfaceTextureListener {
 
     var playing = false
@@ -47,16 +56,18 @@ class VideoLoopView(context: Context, private val asset: String, private val onE
             it.seekTo(0)
             applyPlaying()
         }
+        newPlayer.setOnVideoSizeChangedListener { _, width, height ->
+            if (width > 0 && height > 0) onSize(width.toFloat() / height)
+        }
         newPlayer.setOnErrorListener { _, what, extra ->
             fail("error $what, $extra")
             true
         }
         try {
-            context.assets.openFd(asset).use {
-                newPlayer.setDataSource(it.fileDescriptor, it.startOffset, it.length)
-            }
+            setSource(newPlayer)
             newPlayer.setSurface(newSurface)
             newPlayer.isLooping = true
+            newPlayer.setVolume(0f, 0f)
             newPlayer.prepareAsync()
         } catch (e: IOException) {
             fail(e.toString())
@@ -82,7 +93,7 @@ class VideoLoopView(context: Context, private val asset: String, private val onE
     }
 
     private fun fail(reason: String) {
-        Log.e("VideoLoopView", "Cannot play $asset: $reason")
+        Log.e("VideoLoopView", "Cannot play the video: $reason")
         release()
         onError()
     }

@@ -6,12 +6,15 @@ import androidx.navigation.NavBackStackEntry
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import io.github.jafalter.liftplan.Library
+import androidx.navigation.navArgument
+import io.github.jafalter.liftplan.library.Library
 import io.github.jafalter.liftplan.training.Training
 import io.github.jafalter.liftplan.ui.home.HomeScreen
 import io.github.jafalter.liftplan.ui.library.CreditsScreen
+import io.github.jafalter.liftplan.ui.library.ExerciseFormScreen
 import io.github.jafalter.liftplan.ui.library.ExerciseScreen
 import io.github.jafalter.liftplan.ui.library.LibraryScreen
+import io.github.jafalter.liftplan.ui.library.TipsScreen
 import io.github.jafalter.liftplan.ui.planimport.ImportScreen
 
 private const val HOME = "home"
@@ -19,6 +22,8 @@ private const val IMPORT = "import"
 private const val LIBRARY = "library"
 private const val CREDITS = "credits"
 private const val EXERCISE = "exercise"
+private const val TIPS = "tips"
+private const val FORM = "form"
 private const val EXERCISE_ID = "id"
 
 @Composable
@@ -37,7 +42,7 @@ fun LiftPlanNavigation(library: Library, training: Training) {
         composable(IMPORT) { entry ->
             ImportScreen(
                 training = training,
-                knownExercises = library.catalogue.ids,
+                knownExercises = library.knownIds,
                 onBack = { entry.ifCurrent { navigation.popBackStack() } },
                 onImported = { entry.ifCurrent { navigation.popBackStack() } }
             )
@@ -47,6 +52,7 @@ fun LiftPlanNavigation(library: Library, training: Training) {
                 catalogue = library.catalogue,
                 onBack = { entry.ifCurrent { navigation.popBackStack() } },
                 onOpenExercise = { entry.ifCurrent { navigation.navigate("$EXERCISE/${it.id}") } },
+                onAddExercise = { entry.ifCurrent { navigation.navigate(FORM) } },
                 onOpenCredits = { entry.ifCurrent { navigation.navigate(CREDITS) } }
             )
         }
@@ -54,9 +60,39 @@ fun LiftPlanNavigation(library: Library, training: Training) {
             val id = entry.arguments?.getString(EXERCISE_ID).orEmpty()
             ExerciseScreen(
                 id = id,
-                exercise = library.catalogue.find(id),
+                library = library,
+                training = training,
+                onBack = { entry.ifCurrent { navigation.popBackStack() } },
+                onEditTips = { entry.ifCurrent { navigation.navigate("$TIPS/$id") } },
+                onEditExercise = { entry.ifCurrent { navigation.navigate("$FORM?$EXERCISE_ID=$id") } }
+            )
+        }
+        composable("$TIPS/{$EXERCISE_ID}") { entry ->
+            TipsScreen(
+                id = entry.arguments?.getString(EXERCISE_ID).orEmpty(),
                 training = training,
                 onBack = { entry.ifCurrent { navigation.popBackStack() } }
+            )
+        }
+        composable(
+            route = "$FORM?$EXERCISE_ID={$EXERCISE_ID}",
+            arguments = listOf(navArgument(EXERCISE_ID) { nullable = true })
+        ) { entry ->
+            val givenId = entry.arguments?.getString(EXERCISE_ID)
+            ExerciseFormScreen(
+                givenId = givenId,
+                library = library,
+                onBack = { entry.ifCurrent { navigation.popBackStack() } },
+                onSaved = { id ->
+                    entry.ifCurrent {
+                        navigation.popBackStack()
+                        if (givenId == null) navigation.navigate("$EXERCISE/$id")
+                    }
+                },
+                onDeleted = {
+                    // Also leaves the screen of the exercise, which no longer exists.
+                    entry.ifCurrent { navigation.popBackStack("$EXERCISE/{$EXERCISE_ID}", inclusive = true) }
+                }
             )
         }
         composable(CREDITS) { entry ->

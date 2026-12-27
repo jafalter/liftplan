@@ -45,6 +45,7 @@ fun LibraryScreen(
     catalogue: ExerciseCatalogue,
     onBack: () -> Unit,
     onOpenExercise: (Exercise) -> Unit,
+    onAddExercise: () -> Unit,
     onOpenCredits: () -> Unit
 ) {
     var query by rememberSaveable { mutableStateOf("") }
@@ -55,6 +56,9 @@ fun LibraryScreen(
     Scaffold(
         topBar = {
             ScreenTitleBar(stringResource(R.string.library_title), onBack) {
+                IconButton(onClick = onAddExercise) {
+                    Icon(painterResource(R.drawable.ic_add), stringResource(R.string.form_title_new))
+                }
                 IconButton(onClick = onOpenCredits) {
                     Icon(painterResource(R.drawable.ic_info), stringResource(R.string.credits_title))
                 }
@@ -143,7 +147,13 @@ private fun ExerciseList(exercises: List<Exercise>, onOpen: (Exercise) -> Unit) 
             val muscles = exercise.muscles.map { stringResource(it.label) }
             val equipment = exercise.equipment.map { stringResource(it.label) }
             ListItem(
-                supportingContent = { Text("${muscles.joinToString()} · ${equipment.joinToString()}") },
+                supportingContent = {
+                    Text(
+                        listOf(muscles, equipment).filter {
+                            it.isNotEmpty()
+                        }.joinToString(" · ") { it.joinToString() }
+                    )
+                },
                 modifier = Modifier.clickable { onOpen(exercise) }
             ) {
                 Text(exercise.name)

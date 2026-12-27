@@ -32,7 +32,7 @@ class PlanTypesTest {
     val savedPlan = object : ExternalResource() {
         override fun before() {
             val result = parsePlan(PLAN, PlanFormat.YAML) as PlanParseResult.Success
-            TrainingFiles(RuntimeEnvironment.getApplication().filesDir).savePlan(result.plan)
+            TrainingFiles(RuntimeEnvironment.getApplication().filesDir).plan.save(result.plan)
         }
     }
 
