@@ -5,6 +5,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import io.github.jafalter.liftplan.Library
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
+import io.github.jafalter.liftplan.core.plan.readableId
 import io.github.jafalter.liftplan.core.rotation.Deload
 import io.github.jafalter.liftplan.core.rotation.Progress
 import io.github.jafalter.liftplan.core.rotation.Rotation
@@ -32,7 +33,7 @@ class Training(private val files: TrainingFiles, private val library: Library, s
 
     /** The name from the library, or one made from the id, so that `weighted-dip` is not shown as "Dip". */
     fun nameOf(id: String): String = library.catalogue.find(id)?.takeIf { it.id == id }?.name
-        ?: id.replace('-', ' ').replaceFirstChar(Char::uppercase)
+        ?: readableId(id)
 
     /** The tips from the plan first, then the starter tips. */
     fun tipsFor(id: String): List<String> {
@@ -43,7 +44,7 @@ class Training(private val files: TrainingFiles, private val library: Library, s
     /** True if the plan has a set of this exercise with a percentage of the one-rep max. */
     fun usesOneRepMax(id: String): Boolean {
         val ids = planIdsFor(id)
-        return plannedExercises().any { it.exercise in ids && it.sets.any { set -> set.percent != null } }
+        return plan.allExercises().any { it.exercise in ids && it.usesOneRepMax }
     }
 
     fun oneRepMaxKg(id: String): Double? = planIdsFor(id).firstNotNullOfOrNull { plan.oneRepMaxKg[it] }
@@ -61,11 +62,9 @@ class Training(private val files: TrainingFiles, private val library: Library, s
      * for example `dip` and `weighted-dip`.
      */
     private fun planIdsFor(id: String): Set<String> {
-        val planIds = plannedExercises().map { it.exercise }.toSet()
+        val planIds = plan.allExercises().map { it.exercise }.toSet()
         return if (id in planIds) setOf(id) else planIds.filter { libraryId(it) == libraryId(id) }.toSet()
     }
-
-    private fun plannedExercises() = plan.weeks.flatMap { it.sessions }.flatMap { it.exercises }
 
     private fun libraryId(id: String) = library.catalogue.find(id)?.id ?: id
 

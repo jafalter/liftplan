@@ -4,8 +4,36 @@ private const val MAX_PERCENT = 200.0
 private const val MAX_WEIGHT_KG = 1000.0
 private const val MAX_REPS_IN_RESERVE = 10
 private const val MAX_COUNT = 1000
+private const val MAX_SECONDS = 86_400
+private const val MAX_METERS = 100_000
 private val EXERCISE_ID = Regex("[a-z0-9]+(-[a-z0-9]+)*")
 private val REPS_IN_RESERVE = Regex("""(\d{1,2})(?:\s*-\s*(\d{1,2}))?""")
+
+private val ITEM_KEYS = listOf(Keys.EXERCISE, Keys.ROUTINE, Keys.CHOOSE_ONE, Keys.GROUP)
+private val WORK_KEYS = listOf(Keys.SETS, Keys.INTERVAL, Keys.SCHEME)
+private val TARGET_KEYS = listOf(Keys.REPS, Keys.SECONDS, Keys.METERS, Keys.TOTAL_REPS)
+private val LOAD_KEYS = listOf(Keys.PERCENT, Keys.KG, Keys.BAND, Keys.RM)
+
+private val VERSION_2_KEYS = setOf(
+    Keys.ROUTINES,
+    Keys.WEEK_TEMPLATES,
+    Keys.TEMPLATE,
+    Keys.KIND,
+    Keys.DURATION_MINUTES,
+    Keys.SCORE,
+    Keys.ROUTINE,
+    Keys.CHOOSE_ONE,
+    Keys.GROUP,
+    Keys.INTERVAL,
+    Keys.SCHEME,
+    Keys.SECONDS,
+    Keys.METERS,
+    Keys.DROP_RULE,
+    Keys.KG,
+    Keys.BAND,
+    Keys.RM,
+    Keys.REST_SECONDS
+)
 
 /**
  * Turns plain maps and lists into a [WorkoutPlan].
@@ -17,63 +45,220 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
     private val errors = mutableListOf<PlanIssue>()
     private val warnings = mutableListOf<PlanIssue>()
     private val unknownExercises = mutableSetOf<String>()
+    private var version = PLAN_FORMAT_VERSION
+
+    /** Used ids by the path where they are used, to check them once the whole file is read. */
+    private val usedRoutines = mutableMapOf<String, String>()
+    private val usedTemplates = mutableMapOf<String, String>()
 
     fun decode(document: Any?): PlanParseResult {
         val root = Fields(document, "")
         if (!root.isObject) return PlanParseResult.Failure(errors)
 
-        val version = root.required(Keys.FORMAT_VERSION)
-        if (version != null && version != PLAN_FORMAT_VERSION) {
+        val fileVersion = root.required(Keys.FORMAT_VERSION)
+        if (fileVersion is Int && fileVersion in 1..PLAN_FORMAT_VERSION) {
+            version = fileVersion
+        } else if (fileVersion != null) {
             // Another version may have other rules, so any further errors would only mislead.
-            val message = "version $version is not supported, only $PLAN_FORMAT_VERSION"
+            val message = "version $fileVersion is not supported, only 1 to $PLAN_FORMAT_VERSION"
             return PlanParseResult.Failure(listOf(PlanIssue(Keys.FORMAT_VERSION, message)))
         }
 
         val plan = WorkoutPlan(
             name = root.text(Keys.NAME),
+            routines = root.byId(Keys.ROUTINES, ::routine),
+            weekTemplates = root.byId(Keys.WEEK_TEMPLATES) { _, value, path ->
+                decodeObject(value, path) { list(Keys.SESSIONS, ::session) }
+            },
             weeks = root.list(Keys.WEEKS, ::week),
-            tips = root.byExercise(Keys.TIPS) { value, path -> list(value, path, ::text) },
-            oneRepMaxKg = root.byExercise(Keys.ONE_REP_MAX_KG) { value, path -> positive(value, path, MAX_WEIGHT_KG) }
+            tips = root.byId(Keys.TIPS) { id, value, path ->
+                checkIsKnown(id, path)
+                list(value, path, ::text)
+            },
+            oneRepMaxKg = root.byId(Keys.ONE_REP_MAX_KG) { id, value, path ->
+                checkIsKnown(id, path)
+                positive(value, path, MAX_WEIGHT_KG)
+            }
         )
         root.rejectOthers()
+        checkIsDefined(usedRoutines, plan.routines.keys, Keys.ROUTINES)
+        checkIsDefined(usedTemplates, plan.weekTemplates.keys, Keys.WEEK_TEMPLATES)
         return if (errors.isEmpty()) PlanParseResult.Success(plan, warnings) else PlanParseResult.Failure(errors)
     }
 
     private fun week(value: Any?, path: String) = decodeObject(value, path) {
+        val template = optional(Keys.TEMPLATE)?.let { id(it, pathOf(Keys.TEMPLATE)) }
+        if (template != null) {
+            usedTemplates[pathOf(Keys.TEMPLATE)] = template
+            if (optional(Keys.SESSIONS) != null) error(path, "use either sessions or template, not both")
+        }
         Week(
             name = text(Keys.NAME),
             deload = flag(Keys.DELOAD),
-            sessions = list(Keys.SESSIONS, ::session)
+            sessions = if (template == null) list(Keys.SESSIONS, ::session) else emptyList(),
+            template = template
         )
     }
 
     private fun session(value: Any?, path: String) = decodeObject(value, path) {
-        Session(name = text(Keys.NAME), exercises = list(Keys.EXERCISES, ::plannedExercise))
-    }
-
-    private fun plannedExercise(value: Any?, path: String) = decodeObject(value, path) {
-        PlannedExercise(
-            exercise = required(Keys.EXERCISE)?.let { exerciseId(it, pathOf(Keys.EXERCISE)) }.orEmpty(),
-            optional = flag(Keys.OPTIONAL),
-            note = optional(Keys.NOTE)?.let { text(it, pathOf(Keys.NOTE)) },
-            perSide = flag(Keys.PER_SIDE),
-            sets = list(Keys.SETS, ::exerciseSet)
+        val kind = choice<SessionKind>(Keys.KIND)
+        val score = choice<Score>(Keys.SCORE)
+        if (score != null && kind != SessionKind.CHALLENGE) {
+            error(pathOf(Keys.SCORE), "is only possible with kind: challenge")
+        }
+        Session(
+            name = text(Keys.NAME),
+            exercises = list(Keys.EXERCISES, ::item),
+            kind = kind,
+            durationMinutes = optional(Keys.DURATION_MINUTES)?.let { count(it, pathOf(Keys.DURATION_MINUTES)) },
+            score = score
         )
     }
 
-    private fun exerciseSet(value: Any?, path: String) = decodeObject(value, path) {
-        val percent = optional(Keys.PERCENT)?.let { positive(it, pathOf(Keys.PERCENT), MAX_PERCENT) }
-        val rir = optional(Keys.RIR)?.let { repsInReserve(it, pathOf(Keys.RIR)) }
-        val totalReps = optional(Keys.TOTAL_REPS)
-        if (totalReps == null) {
-            FixedSets(count = count(Keys.COUNT), reps = count(Keys.REPS), percent = percent, rir = rir)
-        } else {
-            if (listOf(Keys.COUNT, Keys.REPS).mapNotNull(::optional).isNotEmpty()) {
-                error(path, "use either count and reps, or totalReps, not both")
+    private fun item(value: Any?, path: String) = decodeObject(value, path) { item() }
+
+    private fun Fields.item(): SessionItem {
+        val given = onlyOneOf(ITEM_KEYS)
+        return when (given) {
+            Keys.ROUTINE -> {
+                val routine = id(optional(Keys.ROUTINE), pathOf(Keys.ROUTINE)).orEmpty()
+                usedRoutines[pathOf(Keys.ROUTINE)] = routine
+                RoutineReference(routine, optional = flag(Keys.OPTIONAL), note = note())
             }
-            TotalReps(totalReps = count(totalReps, pathOf(Keys.TOTAL_REPS)), percent = percent, rir = rir)
+
+            Keys.CHOOSE_ONE -> {
+                val options = list(Keys.CHOOSE_ONE, ::option)
+                if (options.size == 1) error(pathOf(Keys.CHOOSE_ONE), "must have at least 2 options")
+                ChooseOne(options, optional = flag(Keys.OPTIONAL), note = note())
+            }
+
+            Keys.GROUP -> group()
+
+            else -> plannedExercise(required(Keys.EXERCISE)?.let { exerciseId(it, pathOf(Keys.EXERCISE)) }.orEmpty())
         }
     }
+
+    private fun option(value: Any?, path: String) = decodeObject(value, path) {
+        val item = item()
+        if (item is ChooseOne) error(pathOf(Keys.CHOOSE_ONE), "cannot be inside another chooseOne")
+        ChooseOne.Option(item, hint = optional(Keys.HINT)?.let { text(it, pathOf(Keys.HINT)) })
+    }
+
+    /** Without an `exercise`, the id of the routine is the exercise. */
+    private fun routine(id: String, value: Any?, path: String): RoutineContent = decodeObject(value, path) {
+        if (has(Keys.GROUP)) {
+            group()
+        } else {
+            val exercise = optional(Keys.EXERCISE)
+            plannedExercise(if (exercise == null) exerciseId(id, path) else exerciseId(exercise, pathOf(Keys.EXERCISE)))
+        }
+    }
+
+    private fun Fields.group(): ExerciseGroup {
+        val settings = Fields(optional(Keys.GROUP), pathOf(Keys.GROUP))
+        val group = ExerciseGroup(
+            type = settings.requiredChoice(Keys.TYPE, GroupType.CIRCUIT),
+            rounds = settings.count(Keys.ROUNDS),
+            restBetweenRoundsSeconds = settings.optional(Keys.REST_BETWEEN_ROUNDS)
+                ?.let { seconds(it, settings.pathOf(Keys.REST_BETWEEN_ROUNDS)) },
+            exercises = list(Keys.EXERCISES) { value, path ->
+                decodeObject(value, path) {
+                    plannedExercise(required(Keys.EXERCISE)?.let { exerciseId(it, pathOf(Keys.EXERCISE)) }.orEmpty())
+                }
+            },
+            name = optional(Keys.NAME)?.let { text(it, pathOf(Keys.NAME)) },
+            optional = flag(Keys.OPTIONAL),
+            note = note()
+        )
+        settings.rejectOthers()
+        return group
+    }
+
+    private fun Fields.plannedExercise(exercise: String) = PlannedExercise(
+        exercise = exercise,
+        optional = flag(Keys.OPTIONAL),
+        note = note(),
+        perSide = flag(Keys.PER_SIDE),
+        work = work()
+    )
+
+    private fun Fields.note() = optional(Keys.NOTE)?.let { text(it, pathOf(Keys.NOTE)) }
+
+    private fun Fields.work(): Work = when (onlyOneOf(WORK_KEYS)) {
+        Keys.INTERVAL -> decodeObject(optional(Keys.INTERVAL), pathOf(Keys.INTERVAL)) {
+            Interval(
+                workSeconds = required(Keys.WORK)?.let { seconds(it, pathOf(Keys.WORK)) } ?: 1,
+                restSeconds = required(Keys.REST)?.let { seconds(it, pathOf(Keys.REST), min = 0) } ?: 0,
+                rounds = count(Keys.ROUNDS)
+            )
+        }
+
+        Keys.SCHEME -> ladder()
+
+        else -> Sets(list(Keys.SETS, ::exerciseSet))
+    }
+
+    private fun Fields.ladder(): Ladder {
+        val scheme = optional(Keys.SCHEME)
+        if (scheme != Keys.LADDER) error(pathOf(Keys.SCHEME), "must be ladder, but is ${describe(scheme)}")
+        val steps = list(Keys.STEPS, ::count)
+        if (steps.size == 1) error(pathOf(Keys.STEPS), "must have at least 2 steps")
+
+        val restPath = pathOf(Keys.REST_SECONDS)
+        val pauses = (steps.size - 1).coerceAtLeast(0)
+        val rest = when (val value = optional(Keys.REST_SECONDS)) {
+            null -> emptyList()
+            is List<*> -> list(value, restPath, ::seconds)
+            else -> seconds(value, restPath).let { rest -> List(pauses) { rest } }
+        }
+        if (rest.isNotEmpty() && pauses > 0 && rest.size != pauses) {
+            error(restPath, "must have one rest between each two steps, so $pauses, but has ${rest.size}")
+        }
+        return Ladder(steps, load(), repsInReserve(), rest)
+    }
+
+    private fun exerciseSet(value: Any?, path: String) = decodeObject(value, path) {
+        if (version < 2 && has(Keys.PER_SIDE)) needsVersion2(pathOf(Keys.PER_SIDE))
+        val target = target(path)
+        val dropRule = optional(Keys.DROP_RULE)?.let { text(it, pathOf(Keys.DROP_RULE)) }
+        if (dropRule != null && target !is TotalReps) {
+            error(pathOf(Keys.DROP_RULE), "is only possible with totalReps")
+        }
+        ExerciseSet(
+            target = target,
+            count = if (target is TotalReps) 1 else count(Keys.COUNT),
+            load = load(),
+            rir = repsInReserve(),
+            perSide = flag(Keys.PER_SIDE),
+            restSeconds = optional(Keys.REST_SECONDS)?.let { seconds(it, pathOf(Keys.REST_SECONDS)) },
+            dropRule = dropRule
+        )
+    }
+
+    private fun Fields.target(path: String): Target {
+        if (has(Keys.TOTAL_REPS)) {
+            if (listOf(Keys.COUNT, Keys.REPS).mapNotNull(::optional).isNotEmpty()) {
+                error(path, "use either count and reps, or totalReps, not both")
+                return TotalReps(count(Keys.TOTAL_REPS))
+            }
+        }
+        return when (onlyOneOf(TARGET_KEYS)) {
+            Keys.SECONDS -> Seconds(seconds(optional(Keys.SECONDS), pathOf(Keys.SECONDS)))
+            Keys.METERS -> Meters(whole(optional(Keys.METERS), pathOf(Keys.METERS), 1..MAX_METERS))
+            Keys.TOTAL_REPS -> TotalReps(count(Keys.TOTAL_REPS))
+            else -> Reps(count(Keys.REPS))
+        }
+    }
+
+    private fun Fields.load(): Load? = when (onlyOneOf(LOAD_KEYS)) {
+        Keys.PERCENT -> Percent(positive(optional(Keys.PERCENT), pathOf(Keys.PERCENT), MAX_PERCENT))
+        Keys.KG -> Kilograms(positive(optional(Keys.KG), pathOf(Keys.KG), MAX_WEIGHT_KG))
+        Keys.BAND -> Band(requiredChoice(Keys.BAND, BandStrength.LIGHT))
+        Keys.RM -> RepMax(count(Keys.RM))
+        else -> null
+    }
+
+    private fun Fields.repsInReserve() = optional(Keys.RIR)?.let { repsInReserve(it, pathOf(Keys.RIR)) }
 
     private fun text(value: Any?, path: String): String {
         if (value is String && value.isNotBlank()) return value
@@ -81,10 +266,16 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
         return ""
     }
 
-    private fun count(value: Any?, path: String): Int {
-        if (value is Int && value in 1..MAX_COUNT) return value
-        error(path, "must be a whole number from 1 to $MAX_COUNT, but is ${describe(value)}")
-        return 1
+    private fun count(value: Any?, path: String) = whole(value, path, 1..MAX_COUNT)
+
+    private fun seconds(value: Any?, path: String) = seconds(value, path, min = 1)
+
+    private fun seconds(value: Any?, path: String, min: Int) = whole(value, path, min..MAX_SECONDS)
+
+    private fun whole(value: Any?, path: String, range: IntRange): Int {
+        if (value is Int && value in range) return value
+        error(path, "must be a whole number from ${range.first} to ${range.last}, but is ${describe(value)}")
+        return range.first
     }
 
     private fun positive(value: Any?, path: String, max: Double): Double {
@@ -108,16 +299,29 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
         return RepsInReserve(0)
     }
 
-    private fun exerciseId(value: Any?, path: String): String {
-        if (value !is String || !EXERCISE_ID.matches(value)) {
-            error(path, "must be an exercise id such as barbell-squat, but is ${describe(value)}")
-            return ""
-        }
-        if (knownExercises != null && value !in knownExercises && unknownExercises.add(value)) {
-            warnings += PlanIssue(path, "\"$value\" is not in the exercise library")
-        }
-        return value
+    private fun exerciseId(value: Any?, path: String): String =
+        id(value, path)?.also { checkIsKnown(it, path) }.orEmpty()
+
+    /** Gives null if it is not an id. */
+    private fun id(value: Any?, path: String): String? {
+        if (value is String && EXERCISE_ID.matches(value)) return value
+        error(path, "must be an id such as barbell-squat, but is ${describe(value)}")
+        return null
     }
+
+    private fun checkIsKnown(id: String, path: String) {
+        if (knownExercises != null && id !in knownExercises && unknownExercises.add(id)) {
+            warnings += PlanIssue(path, "\"$id\" is not in the exercise library")
+        }
+    }
+
+    private fun checkIsDefined(used: Map<String, String>, defined: Set<String>, section: String) {
+        for ((path, id) in used) {
+            if (id.isNotEmpty() && id !in defined) error(path, "\"$id\" is not defined in $section")
+        }
+    }
+
+    private fun needsVersion2(path: String) = error(path, "needs formatVersion: 2")
 
     private fun <T> list(value: Any?, path: String, item: (Any?, String) -> T): List<T> {
         if (value is List<*> && value.isNotEmpty()) return value.mapIndexed { i, entry -> item(entry, "$path[$i]") }
@@ -133,6 +337,9 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
     private fun error(path: String, message: String) {
         errors += PlanIssue(path, message)
     }
+
+    private fun enumerate(words: List<String>, lastWord: String) =
+        "${words.dropLast(1).joinToString()} $lastWord ${words.last()}"
 
     private fun describe(value: Any?) = when (value) {
         null -> "empty"
@@ -155,8 +362,19 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
         fun pathOf(key: Any?) = if (path.isEmpty()) "$key" else "$path.$key"
 
         fun optional(key: String): Any? {
-            expected += key
+            val isFirstUse = expected.add(key)
+            if (isFirstUse && version < 2 && key in VERSION_2_KEYS && has(key)) needsVersion2(pathOf(key))
             return entries[key]
+        }
+
+        fun has(key: String) = entries[key] != null
+
+        /** Gives the one of [keys] that is in the file, or null. More than one is an error. */
+        fun onlyOneOf(keys: List<String>): String? {
+            // Asking for all of them prevents a second error about unknown fields.
+            val given = keys.filter { optional(it) != null }
+            if (given.size > 1) error(path, "use only one of ${enumerate(keys, "and")}")
+            return given.firstOrNull()
         }
 
         fun required(key: String): Any? {
@@ -176,10 +394,24 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
             return value == true
         }
 
+        inline fun <reified E : Enum<E>> choice(key: String): E? = optional(key)?.let { value ->
+            val options = enumValues<E>()
+            val choice = options.firstOrNull { encode(it) == value }
+            if (choice == null) {
+                error(pathOf(key), "must be ${enumerate(options.map(::encode), "or")}, but is ${describe(value)}")
+            }
+            choice
+        }
+
+        inline fun <reified E : Enum<E>> requiredChoice(key: String, standIn: E): E {
+            required(key)
+            return choice<E>(key) ?: standIn
+        }
+
         fun <T> list(key: String, item: (Any?, String) -> T): List<T> =
             required(key)?.let { list(it, pathOf(key), item) }.orEmpty()
 
-        fun <T> byExercise(key: String, item: (Any?, String) -> T): Map<String, T> {
+        fun <T> byId(key: String, item: (String, Any?, String) -> T): Map<String, T> {
             val value = optional(key) ?: return emptyMap()
             if (value !is Map<*, *>) {
                 error(pathOf(key), "must be a group of fields, but is ${describe(value)}")
@@ -187,7 +419,8 @@ internal class PlanDecoder(private val knownExercises: Set<String>?) {
             }
             return value.entries.associate { (id, entry) ->
                 val entryPath = "${pathOf(key)}.$id"
-                exerciseId(id, entryPath) to item(entry, entryPath)
+                val validId = id(id, entryPath).orEmpty()
+                validId to item(validId, entry, entryPath)
             }
         }
 

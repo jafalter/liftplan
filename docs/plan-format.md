@@ -1,34 +1,59 @@
 # Workout plan format
 
 LiftPlan imports and exports workout plans as YAML or JSON. Both use the same fields and
-structure. This page describes `formatVersion: 1`.
+structure. This page describes `formatVersion: 2`.
 
-A full 8-week plan is in [`examples/sustain.yaml`](../examples/sustain.yaml) and
+[Version 1](#version-1) files stay valid. A full 8-week plan in version 1 is in
+[`examples/sustain.yaml`](../examples/sustain.yaml) and
 [`examples/sustain.json`](../examples/sustain.json).
 
 ## Example
 
 ```yaml
-formatVersion: 1
+formatVersion: 2
 name: Example plan
+routines:
+  mobility-flow:
+    group: { type: flow, rounds: 2, restBetweenRounds: 60 }
+    exercises:
+      - exercise: inchworm
+        sets:
+          - { count: 1, reps: 5 }
+      - exercise: hip-opener
+        perSide: true
+        sets:
+          - { count: 1, seconds: 30 }
+  jump-rope:
+    interval: { work: 30, rest: 30, rounds: 10 }
 weeks:
   - name: Week A
     sessions:
       - name: Lift I
+        kind: lift
         exercises:
           - exercise: barbell-squat
             sets:
               - { count: 1, reps: 5, percent: 70 }
-              - { count: 3, reps: 5, percent: 80 }
+              - { count: 3, reps: 5, percent: 80, restSeconds: 180 }
           - exercise: barbell-reverse-lunge
             perSide: true
             sets:
               - { count: 3, reps: 10, rir: 1-2 }
           - exercise: lat-pulldown
             optional: true
-            note: Race to 100
             sets:
-              - { totalReps: 100, percent: 60 }
+              - { totalReps: 100, percent: 60, dropRule: Go lighter when a set falls under 5 reps }
+      - name: Regen
+        kind: regen
+        durationMinutes: 40
+        exercises:
+          - exercise: face-pull
+            sets:
+              - { count: 3, reps: 15, band: medium }
+          - chooseOne:
+              - routine: jump-rope
+              - routine: mobility-flow
+                hint: Pick when tired
   - name: Week B
     deload: true
     sessions:
@@ -48,20 +73,35 @@ The same plan as JSON:
 
 ```json
 {
-  "formatVersion": 1,
+  "formatVersion": 2,
   "name": "Example plan",
+  "routines": {
+    "mobility-flow": {
+      "group": { "type": "flow", "rounds": 2, "restBetweenRounds": 60 },
+      "exercises": [
+        { "exercise": "inchworm", "sets": [{ "count": 1, "reps": 5 }] },
+        {
+          "exercise": "hip-opener",
+          "perSide": true,
+          "sets": [{ "count": 1, "seconds": 30 }]
+        }
+      ]
+    },
+    "jump-rope": { "interval": { "work": 30, "rest": 30, "rounds": 10 } }
+  },
   "weeks": [
     {
       "name": "Week A",
       "sessions": [
         {
           "name": "Lift I",
+          "kind": "lift",
           "exercises": [
             {
               "exercise": "barbell-squat",
               "sets": [
                 { "count": 1, "reps": 5, "percent": 70 },
-                { "count": 3, "reps": 5, "percent": 80 }
+                { "count": 3, "reps": 5, "percent": 80, "restSeconds": 180 }
               ]
             },
             {
@@ -72,8 +112,30 @@ The same plan as JSON:
             {
               "exercise": "lat-pulldown",
               "optional": true,
-              "note": "Race to 100",
-              "sets": [{ "totalReps": 100, "percent": 60 }]
+              "sets": [
+                {
+                  "totalReps": 100,
+                  "percent": 60,
+                  "dropRule": "Go lighter when a set falls under 5 reps"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Regen",
+          "kind": "regen",
+          "durationMinutes": 40,
+          "exercises": [
+            {
+              "exercise": "face-pull",
+              "sets": [{ "count": 3, "reps": 15, "band": "medium" }]
+            },
+            {
+              "chooseOne": [
+                { "routine": "jump-rope" },
+                { "routine": "mobility-flow", "hint": "Pick when tired" }
+              ]
             }
           ]
         }
@@ -95,33 +157,36 @@ The same plan as JSON:
       ]
     }
   ],
-  "tips": {
-    "barbell-squat": ["Brace before you descend"]
-  },
-  "oneRepMaxKg": {
-    "barbell-squat": 100
-  }
+  "tips": { "barbell-squat": ["Brace before you descend"] },
+  "oneRepMaxKg": { "barbell-squat": 100 }
 }
 ```
 
 ## Fields
 
+An **id** consists of lowercase letters, digits and single hyphens, for example `barbell-squat`.
+
 ### Plan
 
 | Field | Required | Meaning |
 | --- | --- | --- |
-| `formatVersion` | yes | Always `1` |
+| `formatVersion` | yes | `2` |
 | `name` | yes | Name of the plan |
 | `weeks` | yes | List of weeks. After the last one, the plan starts again from the first |
+| `routines` | no | [Routines](#routines) by id |
+| `weekTemplates` | no | [Week templates](#week-templates) by id |
 | `tips` | no | Your tips per exercise id, each a list of short texts |
 | `oneRepMaxKg` | no | Your one-rep max in kg per exercise id, above 0 and up to 1000 |
 
 ### Week
 
+Use either `sessions` or `template`.
+
 | Field | Required | Meaning |
 | --- | --- | --- |
 | `name` | yes | For example `Week A` |
-| `sessions` | yes | List of training sessions, in order. They are not tied to calendar days |
+| `sessions` | yes, or `template` | List of training sessions, in order. They are not tied to calendar days |
+| `template` | yes, or `sessions` | Id of a week template that has the sessions |
 | `deload` | no | `true` if the week is already a deload as written, so the app does not reduce it again. Default `false` |
 
 ### Session
@@ -129,31 +194,134 @@ The same plan as JSON:
 | Field | Required | Meaning |
 | --- | --- | --- |
 | `name` | yes | For example `Lift I` |
-| `exercises` | yes | List of exercises, in order |
+| `exercises` | yes | List of entries, in order. See below |
+| `kind` | no | `lift`, `regen` or `challenge` |
+| `durationMinutes` | no | About how long it takes, 1 to 1000 |
+| `score` | no | `rounds` or `time`: what to compare with last time. Only with `kind: challenge` |
+
+### Entries of a session
+
+Each entry in `exercises` is one of these:
+
+| Entry | Recognised by | More fields |
+| --- | --- | --- |
+| Exercise | `exercise` | See [Exercise](#exercise) |
+| Group | `group` | `exercises`, and optionally a `name`. See [Group](#group) |
+| Routine | `routine` | None. The id must be defined in `routines` |
+| Choice | `chooseOne` | None. See [Choice](#choice) |
+
+All of them can also have:
+
+| Field | Meaning |
+| --- | --- |
+| `optional` | `true` for something you may leave out, such as a finisher. Default `false` |
+| `note` | Short text for this entry in this session. General advice belongs in `tips` |
 
 ### Exercise
 
 | Field | Required | Meaning |
 | --- | --- | --- |
-| `exercise` | yes | Exercise id: lowercase letters, digits and single hyphens, for example `barbell-squat` |
-| `sets` | yes | List of sets |
-| `optional` | no | `true` for exercises you may leave out, such as a finisher. Default `false` |
-| `note` | no | Short text for this exercise in this session. General advice belongs in `tips` |
-| `perSide` | no | `true` if the reps are per arm or leg. Default `false` |
+| `exercise` | yes | Exercise id |
+| `perSide` | no | `true` if all work is per arm or leg. Default `false` |
 
-### Set
-
-Use either `count` and `reps`, or `totalReps`.
+It also needs exactly one of these:
 
 | Field | Meaning |
 | --- | --- |
-| `count` | Number of sets, 1 to 1000 |
-| `reps` | Reps in each set, 1 to 1000 |
-| `totalReps` | This many reps in as few sets as possible, 1 to 1000 |
-| `percent` | Optional. Percentage of your one-rep max, above 0 and up to 200 |
-| `rir` | Optional. Reps in reserve: a number from 0 to 10, or a range such as `1-2`. In JSON a range needs quotes |
+| `sets` | List of [sets](#set) |
+| `interval` | `work` and `rest` in seconds, and `rounds`. For example `{ work: 30, rest: 30, rounds: 10 }` |
+| `scheme: ladder` | One set per entry in `steps`, which are the reps. See [Ladder](#ladder) |
 
-If the weight or reps change between sets, add one entry per group of equal sets.
+### Set
+
+One entry stands for `count` equal sets. If the weight or reps change, add another entry.
+
+| Field | Meaning |
+| --- | --- |
+| `count` | Number of sets, 1 to 1000. Required, but not possible with `totalReps` |
+| `perSide` | Optional. `true` if only this set is per arm or leg |
+| `restSeconds` | Optional. Rest after each set, 1 to 86400 |
+| `rir` | Optional. Reps in reserve: a number from 0 to 10, or a range such as `1-2`. In JSON a range needs quotes |
+| `dropRule` | Optional, only with `totalReps`. Short text on what to do when the sets get too short |
+
+Exactly one target:
+
+| Field | Meaning |
+| --- | --- |
+| `reps` | Reps in each set, 1 to 1000 |
+| `seconds` | Duration of each set, 1 to 86400 |
+| `meters` | Distance of each set, 1 to 100000 |
+| `totalReps` | This many reps in as few sets as possible, 1 to 1000 |
+
+At most one load. Leave it out for bodyweight:
+
+| Field | Meaning |
+| --- | --- |
+| `percent` | Percentage of your one-rep max, above 0 and up to 200. Without a one-rep max the app shows the percentage |
+| `kg` | Fixed weight, above 0 and up to 1000 |
+| `band` | `light`, `medium` or `heavy` |
+| `rm` | The weight you could lift for this many reps, for example `15` |
+
+### Ladder
+
+```yaml
+- exercise: single-arm-row
+  scheme: ladder
+  steps: [15, 10, 5]
+  rm: 15
+  restSeconds: [60, 30]
+```
+
+`steps` needs at least 2 entries. `restSeconds` is either one number for every pause, or a list
+with one rest between each two steps. The load fields and `rir` are the same as for a set.
+
+### Group
+
+Several exercises done as one unit. `exercises` can only contain exercises.
+
+| Field in `group` | Required | Meaning |
+| --- | --- | --- |
+| `type` | yes | `circuit`, `flow` or `superset` |
+| `rounds` | yes | How many times to go through it, 1 to 1000 |
+| `restBetweenRounds` | no | Seconds, 1 to 86400 |
+
+### Choice
+
+`chooseOne` lists at least 2 entries, of which you do one. An option can be an exercise, group or
+routine, but not another choice. Each can have a `hint`, such as `Pick when tired`.
+
+### Routines
+
+A routine is defined once under `routines` and used with `routine: <id>`. It is either a group or
+an exercise. For an exercise you can leave out `exercise` if it has the same id as the routine,
+like `jump-rope` above. A `note` where the routine is used replaces the one in the routine.
+
+### Week templates
+
+```yaml
+weekTemplates:
+  rotation-x:
+    sessions:
+      - name: Lift I
+        exercises:
+          - exercise: barbell-squat
+            sets:
+              - { count: 3, reps: 5, percent: 80 }
+weeks:
+  - { name: Week 1, template: rotation-x }
+  - { name: Week 3, template: rotation-x }
+```
+
+## Deloads
+
+| | Comeback | Deload week |
+| --- | --- | --- |
+| `percent` and `kg` | × 80% | × 60% |
+| Sets, `totalReps` and interval rounds | as written | half, rounded up |
+| Groups | as written | half the rounds. With 1 round, half the sets instead |
+| Ladder steps, `band`, `rm`, `seconds`, `meters` | as written | as written |
+
+Reps in reserve are not shown during a deload.
 
 ## What happens on import
 
@@ -169,5 +337,17 @@ If the weight or reps change between sets, add one entry per group of equal sets
 
 - Comments in a YAML file are not kept when the plan is exported again. Use `note` or `tips`
   for anything you want to keep.
-- Not supported in version 1: rest times, supersets, timed sets, rep ranges and weights fixed
-  in kg.
+- Exports always use version 2, also if the plan was imported from version 1.
+- Not supported: rep ranges.
+
+## Version 1
+
+Version 1 files have `formatVersion: 1` and can only use these fields:
+
+- Plan: `name`, `weeks`, `tips`, `oneRepMaxKg`
+- Week: `name`, `sessions`, `deload`
+- Session: `name`, `exercises`
+- Exercise: `exercise`, `sets`, `optional`, `note`, `perSide`
+- Set: `count` and `reps`, or `totalReps`; `percent`, `rir`
+
+To use anything else, change the first line to `formatVersion: 2`. Nothing else has to change.
