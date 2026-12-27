@@ -3,7 +3,7 @@
 A personal, offline Android app that answers one question: **what is my next workout?**
 
 > **Status: early development.** The home screen and exercise library work. The app starts with the
-> [Sustain](examples/sustain.yaml) plan; you can import your own, but not edit plans in the app yet. See [PLAN.md](PLAN.md).
+> [Sustain](examples/sustain.yaml) plan; you can import and export plans, but not edit them in the app yet. See [PLAN.md](PLAN.md).
 
 ## Planned features
 

@@ -86,11 +86,16 @@ private val NOT_IN_ID = Regex("[^a-z0-9]+")
 
 /** Makes an id for plan files, for example `plie-squat` for "Plié squat". Adds a number if it is [taken]. */
 fun exerciseIdFor(name: String, taken: Set<String>): String {
-    val plain = Normalizer.normalize(name.replace("ß", "ss"), Normalizer.Form.NFD).replace(ACCENTS, "").lowercase()
-    val id = plain.replace(NOT_IN_ID, "-").trim('-').ifEmpty { "exercise" }
+    val id = idFrom(name).ifEmpty { "exercise" }
     return if (id !in taken) id else generateSequence(2) { it + 1 }.map { "$id-$it" }.first { it !in taken }
+}
+
+/** Only lowercase letters, digits and hyphens. Empty if [name] has no letters that can be used. */
+internal fun idFrom(name: String): String {
+    val plain = Normalizer.normalize(name.replace("ß", "ss"), Normalizer.Form.NFD).replace(ACCENTS, "").lowercase()
+    return plain.replace(NOT_IN_ID, "-").trim('-')
 }
 
 private fun textArray(texts: List<String>) = JsonArray(texts.map(::JsonPrimitive))
 
-private fun jsonName(value: Enum<*>) = value.name.lowercase().replace('_', '-')
+internal fun jsonName(value: Enum<*>): String = value.name.lowercase().replace('_', '-')

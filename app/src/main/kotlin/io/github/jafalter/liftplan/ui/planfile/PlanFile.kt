@@ -1,4 +1,4 @@
-package io.github.jafalter.liftplan.ui.planimport
+package io.github.jafalter.liftplan.ui.planfile
 
 import android.content.ContentResolver
 import android.net.Uri
@@ -34,6 +34,20 @@ fun readPlanFile(resolver: ContentResolver, uri: Uri, knownExercises: Set<String
     if (bytes.size > MAX_BYTES) return PlanFile.TooBig
     val text = bytes.decodeToString()
     return PlanFile.Checked(parsePlan(text, guessFormat(text), knownExercises))
+}
+
+/** Gives false if it did not work. Do not call it on the main thread. */
+fun writePlanFile(resolver: ContentResolver, uri: Uri, text: String): Boolean = try {
+    // "t" empties a file that is replaced, or else the end of a longer one would stay.
+    val stream = resolver.openOutputStream(uri, "wt")
+    stream?.use { it.write(text.encodeToByteArray()) }
+    stream != null
+} catch (e: IOException) {
+    Log.w("PlanFile", "Cannot save the file", e)
+    false
+} catch (e: SecurityException) {
+    Log.w("PlanFile", "No permission for the file", e)
+    false
 }
 
 private fun unreadable(e: Exception): PlanFile {

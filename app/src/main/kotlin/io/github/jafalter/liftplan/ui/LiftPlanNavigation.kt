@@ -15,10 +15,12 @@ import io.github.jafalter.liftplan.ui.library.ExerciseFormScreen
 import io.github.jafalter.liftplan.ui.library.ExerciseScreen
 import io.github.jafalter.liftplan.ui.library.LibraryScreen
 import io.github.jafalter.liftplan.ui.library.TipsScreen
-import io.github.jafalter.liftplan.ui.planimport.ImportScreen
+import io.github.jafalter.liftplan.ui.planfile.ExportScreen
+import io.github.jafalter.liftplan.ui.planfile.ImportScreen
 
 private const val HOME = "home"
 private const val IMPORT = "import"
+private const val EXPORT = "export"
 private const val LIBRARY = "library"
 private const val CREDITS = "credits"
 private const val EXERCISE = "exercise"
@@ -36,15 +38,23 @@ fun LiftPlanNavigation(library: Library, training: Training) {
                 training = training,
                 onOpenExercise = { entry.ifCurrent { navigation.navigate("$EXERCISE/$it") } },
                 onOpenLibrary = { entry.ifCurrent { navigation.navigate(LIBRARY) } },
-                onOpenImport = { entry.ifCurrent { navigation.navigate(IMPORT) } }
+                onOpenImport = { entry.ifCurrent { navigation.navigate(IMPORT) } },
+                onOpenExport = { entry.ifCurrent { navigation.navigate(EXPORT) } }
             )
         }
         composable(IMPORT) { entry ->
             ImportScreen(
                 training = training,
-                knownExercises = library.knownIds,
+                library = library,
                 onBack = { entry.ifCurrent { navigation.popBackStack() } },
                 onImported = { entry.ifCurrent { navigation.popBackStack() } }
+            )
+        }
+        composable(EXPORT) { entry ->
+            ExportScreen(
+                training = training,
+                library = library,
+                onBack = { entry.ifCurrent { navigation.popBackStack() } }
             )
         }
         composable(LIBRARY) { entry ->

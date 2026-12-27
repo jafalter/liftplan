@@ -1,18 +1,14 @@
-package io.github.jafalter.liftplan.ui.planimport
+package io.github.jafalter.liftplan.ui.planfile
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
-import androidx.compose.material3.Checkbox
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -24,27 +20,28 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import io.github.jafalter.liftplan.R
+import io.github.jafalter.liftplan.core.library.OwnLibrary
 import io.github.jafalter.liftplan.core.plan.PlanIssue
 import io.github.jafalter.liftplan.core.plan.PlanParseResult
 import io.github.jafalter.liftplan.core.plan.WorkoutPlan
+import io.github.jafalter.liftplan.library.Library
 import io.github.jafalter.liftplan.training.Training
+import io.github.jafalter.liftplan.ui.LabelledCheckbox
 import io.github.jafalter.liftplan.ui.ScreenTitleBar
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /** Checks a plan file and shows what is in it. The current plan is only replaced after confirming. */
 @Composable
-fun ImportScreen(training: Training, knownExercises: Set<String>, onBack: () -> Unit, onImported: () -> Unit) {
+fun ImportScreen(training: Training, library: Library, onBack: () -> Unit, onImported: () -> Unit) {
     val resolver = LocalContext.current.contentResolver
     var uri by rememberSaveable { mutableStateOf<Uri?>(null) }
     // Counts up so that the same file is read again after it was corrected.
@@ -57,7 +54,7 @@ fun ImportScreen(training: Training, knownExercises: Set<String>, onBack: () -> 
     }
     val file by produceState<PlanFile?>(null, uri, attempt) {
         value = null
-        value = uri?.let { withContext(Dispatchers.IO) { readPlanFile(resolver, it, knownExercises) } }
+        value = uri?.let { withContext(Dispatchers.IO) { readPlanFile(resolver, it, library.knownIds) } }
     }
 
     Scaffold(topBar = { ScreenTitleBar(stringResource(R.string.import_title), onBack) }) { innerPadding ->
@@ -82,6 +79,7 @@ fun ImportScreen(training: Training, knownExercises: Set<String>, onBack: () -> 
                     is PlanParseResult.Failure -> Errors(result.errors, choose)
 
                     is PlanParseResult.Success -> Confirmation(result, training, choose) { keepPlace ->
+                        if (result.library != OwnLibrary()) library.addFrom(result.library)
                         training.replacePlan(result.plan, keepPlace)
                         onImported()
                     }
@@ -133,18 +131,17 @@ private fun Confirmation(
         }
     }
     if (place != null) {
-        Row(
-            modifier = Modifier.fillMaxWidth().toggleable(keepPlace, role = Role.Checkbox) { keepPlace = it },
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            Checkbox(checked = keepPlace, onCheckedChange = null, modifier = Modifier.padding(vertical = 12.dp))
-            Column {
-                Text(stringResource(R.string.import_keep_place))
-                Text("${place.week} · ${place.session}", style = MaterialTheme.typography.bodySmall)
-            }
-        }
+        LabelledCheckbox(
+            checked = keepPlace,
+            onChange = { keepPlace = it },
+            label = stringResource(R.string.import_keep_place),
+            details = "${place.week} · ${place.session}"
+        )
     }
+    val exercises = result.library.exercises.size
+    val tips = result.library.tips.size
+    if (exercises > 0) Text(pluralStringResource(R.plurals.import_own_exercises, exercises, exercises))
+    if (tips > 0) Text(pluralStringResource(R.plurals.import_own_tips, tips, tips))
     Text(stringResource(R.string.import_replaces, training.plan.name))
     Button(onClick = { onConfirm(keepPlace && place != null) }) { Text(stringResource(R.string.import_confirm)) }
     ChooseAnother(onChoose)
