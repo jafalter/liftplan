@@ -14,7 +14,7 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 - Plan > weeks (A, B, C, repeating) > sessions (Lift I, II, III) > exercises with sets, reps and % of 1RM.
 - Also supported: total-rep targets, optional exercises, notes, reps per side, reps in reserve and planned deload weeks. Format version 2 adds timed and distance work, fixed kg, bands, rest times, groups, intervals, ladders, choose-one blocks, routines and week templates. Details are in `docs/plan-format.md`.
 - You enter a 1RM per exercise; the app shows kg, rounded to 2.5 (adjustable). No 1RM means it shows only the %. Bodyweight exercises can omit the %.
-- Sessions follow order, not calendar days. Plans are edited in the app or by file.
+- Sessions follow order, not calendar days. Plans are edited in their files, not in the app.
 
 ## Home screen
 - Shows the next session with sets, reps and kg. Tapping an exercise opens its detail view.
@@ -38,5 +38,5 @@ Personal, offline Android app that shows the next workout. Logging stays on pen 
 2. Schema, parser, rotation and deload logic, format README. Check: export then import gives an identical plan.
 3. Media script, library, detail view and adding your own media. Check: main lifts play in flight mode, and every file has a credit.
 4. Home screen. Check: a full A-B-C cycle with both deloads and undo, including after an app restart.
-5. Plan editor and import/export screens. Check: a plan built on the phone survives export and import.
+5. Import and export screens. Check: a plan survives export and import. An editor in the app is left out for now.
 6. Signed release APK. Check: installed and used on your phone.

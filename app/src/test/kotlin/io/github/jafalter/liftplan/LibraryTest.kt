@@ -93,6 +93,7 @@ class LibraryTest {
     @Test
     fun `every exercise is credited`() {
         compose.onNodeWithContentDescription("Credits").performClick()
+        compose.onNodeWithText("LiftPlan 1.", substring = true).assertIsDisplayed()
         compose.onNodeWithText("Read the licence").assertIsDisplayed()
         compose.save("credits")
         val app = RuntimeEnvironment.getApplication() as LiftPlanApplication

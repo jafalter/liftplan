@@ -4,6 +4,9 @@ plugins {
     alias(libs.plugins.ktlint)
 }
 
+// A new version on main is released automatically, see "Releasing" in the README.
+val appVersion = "1.0.0"
+
 android {
     namespace = "io.github.jafalter.liftplan"
     compileSdk {
@@ -16,8 +19,11 @@ android {
         applicationId = "io.github.jafalter.liftplan"
         minSdk = 29
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        // 1.2.3 becomes 10203. Android only installs updates whose number is not lower.
+        versionCode = appVersion.split(".").map { it.toInt() }.let { (major, minor, patch) ->
+            major * 10_000 + minor * 100 + patch
+        }
+        versionName = appVersion
     }
 
     // Without these variables the release APK is not signed. CI sets them, see .github/workflows/ci.yml.

@@ -1,5 +1,6 @@
 package io.github.jafalter.liftplan.ui.library
 
+import android.content.Context
 import androidx.annotation.StringRes
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
@@ -14,6 +15,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -34,6 +36,10 @@ fun CreditsScreen(exercises: List<Exercise>, onBack: () -> Unit) {
     Scaffold(topBar = { ScreenTitleBar(stringResource(R.string.credits_title), onBack) }) { innerPadding ->
         LazyColumn(contentPadding = innerPadding) {
             item {
+                Text(
+                    text = stringResource(R.string.credits_version, appVersion(LocalContext.current)),
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                )
                 Text(stringResource(R.string.credits_intro), Modifier.padding(horizontal = 16.dp))
                 TextButton(onClick = { openLink(LICENSE_URL) }, Modifier.padding(horizontal = 4.dp)) {
                     Text(stringResource(R.string.credits_license))
@@ -66,3 +72,6 @@ private fun LazyListScope.credits(@StringRes title: Int, credits: List<Credit>, 
         }
     }
 }
+
+private fun appVersion(context: Context) =
+    context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty()
